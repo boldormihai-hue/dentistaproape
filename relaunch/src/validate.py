@@ -38,4 +38,15 @@ map_data=json.loads((root/'data/openstreetmap-dentisti.json').read_text()); reco
 assert len(records)==len({r['id'] for r in records}) and len({r['city'] for r in records})>=10
 assert all(re.fullmatch(r'https://www.openstreetmap.org/(node|way|relation)/[0-9]+',r['source']) and -90<=r['lat']<=90 and -180<=r['lon']<=180 for r in records)
 assert 'ODbL' in map_data['license'] or 'odbl' in map_data['license']
+cnas=json.loads((root/'data/cnas-furnizori-20260331.json').read_text())
+assert cnas['snapshot']=='2026-03-31' and cnas['license']=='CC BY 4.0'
+assert len(cnas['records'])==len({(r['name'].casefold(),r['county']) for r in cnas['records']})==3698
+assert len({r['county'] for r in cnas['records']})==42
+assert all(set(r)<= {'name','county','profile_path'} for r in cnas['records'])
+for r in cnas['records']:
+    if r.get('profile_path'):assert (root/r['profile_path']).exists()
+assert 'nu o listă de contracte active astăzi' in (root/'cnas.html').read_text()
+assert len(list((root/'cas').glob('*.html')))==42
+assert all('Situație istorică' in f.read_text() and 'CC BY 4.0' in f.read_text() for f in (root/'cas').glob('*.html'))
+print('PASS: CNAS licensed snapshot, 42 jurisdictions, minimized fields')
 print('PASS: internal links, source fields, deduplication, schema, sitemap and preserved URLs')

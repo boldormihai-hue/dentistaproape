@@ -19,6 +19,7 @@ jobs:
       - run: node relaunch/src/test.js
       - run: node relaunch/src/test-map.js
       - run: node relaunch/src/test-map-visual.js
+      - run: node relaunch/src/test-cnas.js
       - run: php -l relaunch/site/metric.php && php -l relaunch/site/request.php
       - run: php -l relaunch/ops/maintenance.php && php relaunch/ops/maintenance.php
       - uses: actions/upload-artifact@v4

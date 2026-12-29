@@ -666,6 +666,12 @@
         "Ortodonție": "https://dentissmile.ro/echipa-medici",
         "Endodonție": "https://dentissmile.ro/echipa-medici"
       },
+      "cas_snapshot": {
+        "provider": "SC DENTIS SMILE NEW CLINIQ SRL",
+        "county": "Cluj",
+        "date": "2026-03-31",
+        "entity_source": "https://dentissmile.ro/politica-gdpr"
+      },
       "path": "dentisti/cluj/cluj-napoca/dentis-smile-cliniq-cluj-napoca.html"
     },
     {

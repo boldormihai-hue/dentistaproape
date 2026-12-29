@@ -13,3 +13,6 @@ The map directory uses a separate, deduplicated extract of 579 public mapped obj
 
 ## Competitive improvements
 Source-linked service metadata and clinic-published tariff links; local service pages require at least three documented matches. No copied competitor dataset, invented ratings or automatic CAS claims. The optional Leaflet 1.9.4 map loads CDN assets using SRI only after a click. OSM tile usage is best effort and must follow the OSM Foundation tile policy; no background prefetch. The map list functions without external tiles.
+
+## National CNAS snapshot
+Data source: https://data.gov.ro/dataset/lista-furnizori/resource/308000ab-0215-4c2a-b4c7-5ab718842437 (CNAS, Contracte STOM 31.03.2026.xls), CC BY 4.0. Extracted 3,698 distinct provider/CAS combinations in 42 jurisdictions. Do not treat it as current status, confirmed working addresses or unique clinic locations; the source has none of those fields. Only names and normalized CAS jurisdictions are published. One exact, independently identified legal-entity match is linked to an existing profile, not to a confirmed point of care. The original source includes tax and contract identifiers; do not copy them into the public dataset or repo.
