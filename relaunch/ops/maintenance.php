@@ -30,8 +30,15 @@ if (is_file($p)) {
   }
 }
 $public=dirname($dir).'/public_html/data/';
-$base=json_decode(@file_get_contents($public.'dentisti.json'),true);
-$osm=json_decode(@file_get_contents($public.'openstreetmap-dentisti.json'),true);
+if (!is_dir($public)) $public=dirname($dir).'/site/data/'; // CI build path
+function readJson(string $path): array {
+  if (!is_file($path)) return [];
+  $raw=file_get_contents($path); if ($raw===false) return [];
+  $result=json_decode($raw,true); return is_array($result)?$result:[];
+}
+$base=readJson($public.'dentisti.json');
+$osm=readJson($public.'openstreetmap-dentisti.json');
+if (empty($base['dentisti']) || empty($osm['records'])) {fwrite(STDERR, 'Missing directory data'.PHP_EOL); exit(2);}
 $report=['generated_at'=>gmdate(DATE_ATOM),'source'=>'first-party aggregate events; not unique users or bookings; QA visits may be included','last_30_days'=>$counts,'daily'=>$daily,'requests_by_type'=>$requests,'test_requests_excluded'=>$test,'official_profiles'=>count($base['dentisti']??[]),'official_cities'=>count($base['orase']??[]),'osm_objects'=>count($osm['records']??[]),'active_paid_customers'=>'not tracked; no payment system enabled'];
 $dest=$dir.'/daily-report.json';$tmp=$dest.'.'.getmypid().'.tmp';
 if (file_put_contents($tmp,json_encode($report,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE),LOCK_EX)===false)exit(1);
