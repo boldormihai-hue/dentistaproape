@@ -1,0 +1,23 @@
+name: Dentist Aproape - open data candidates
+on:
+  push:
+    branches: [relaunch-safe]
+    paths:
+      - 'relaunch/src/import_osm.py'
+      - '.github/workflows/dentist-review-import.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 relaunch/src/import_osm.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osm-review-candidates
+          path: review/osm-candidates.json
+          retention-days: 7
