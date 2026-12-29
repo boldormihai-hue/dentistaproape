@@ -7,3 +7,6 @@ Build: `python src/build.py` from repository's relaunch directory. The generated
 - Pricing is pilot-only. No online payment or confirmed bookings. Requests contain public clinic URL only, in nonpublic hosting directory. Do not collect patient data.
 - `metric.php` counts anonymous aggregate events; not unique users, not conversion attribution. Requests & counters are stored outside public_html by PHP. Check and clean old files routinely.
 - Deployment: package contents of site/ at ZIP root. Keep original backup. Test PHP separately on hosting.
+
+## OpenStreetMap section
+The map directory uses a separate, deduplicated extract of 579 public mapped objects in 12 broad urban areas, not clinic-confirmed records. `osm_map.json` is published separately under Open Database License 1.0, with © OpenStreetMap contributors attribution and original object links. It is not merged into the official clinic database. Optional location calculation happens locally in browser after permission; displayed distance is straight-line, not travel time. `node src/test-map.js` validates data filtering and simulated permission/radius behavior. The user-facing section is `/harta.html`.

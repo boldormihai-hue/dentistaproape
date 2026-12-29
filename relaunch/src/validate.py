@@ -21,4 +21,8 @@ for d in data:
     s=(root/d['path']).read_text();schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s).group(1))
     assert schema['@type']=='Dentist' and 'aggregateRating' not in schema
 ET.parse(root/'sitemap.xml')
+map_data=json.loads((root/'data/openstreetmap-dentisti.json').read_text()); records=map_data['records']
+assert len(records)==len({r['id'] for r in records}) and len({r['city'] for r in records})>=10
+assert all(re.fullmatch(r'https://www.openstreetmap.org/(node|way|relation)/[0-9]+',r['source']) and -90<=r['lat']<=90 and -180<=r['lon']<=180 for r in records)
+assert 'ODbL' in map_data['license'] or 'odbl' in map_data['license']
 print('PASS: internal links, source fields, deduplication, schema, sitemap and preserved URLs')

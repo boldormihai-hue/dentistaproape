@@ -1,0 +1,5798 @@
+{
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source_details": "https://www.openstreetmap.org/copyright",
+  "notice": "Date cartografice din OpenStreetMap; numele, localizarea și existența clinicii nu sunt confirmate separat. Ariile orașelor sunt aproximative.",
+  "records": [
+    {
+      "id": "osm-node-1670211928",
+      "name": "Dentisan",
+      "city": "Cluj-Napoca",
+      "address": "Bulevardul 21 Decembrie 1989 134",
+      "lat": 46.7763099,
+      "lon": 23.6072256,
+      "source": "https://www.openstreetmap.org/node/1670211928",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2541819695",
+      "name": "Dr. Sarhan Jawabra",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7790276,
+      "lon": 23.6132628,
+      "source": "https://www.openstreetmap.org/node/2541819695",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2671968924",
+      "name": "Dr Maghear Andrei Șfan",
+      "city": "Cluj-Napoca",
+      "address": "Strada Constantin Brâncuși 1",
+      "lat": 46.767284,
+      "lon": 23.6023034,
+      "source": "https://www.openstreetmap.org/node/2671968924",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2810933033",
+      "name": "Cabinet stomatologic StarDent",
+      "city": "Cluj-Napoca",
+      "address": "Strada București 51/ ap1",
+      "lat": 46.7807038,
+      "lon": 23.6035548,
+      "source": "https://www.openstreetmap.org/node/2810933033",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2811073192",
+      "name": "Confidens Art",
+      "city": "Cluj-Napoca",
+      "address": "Strada Florilor 192A",
+      "lat": 46.7402887,
+      "lon": 23.4900709,
+      "source": "https://www.openstreetmap.org/node/2811073192",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2817551004",
+      "name": "Prof. Dr. Câmpian Radu Septimiu",
+      "city": "Cluj-Napoca",
+      "address": "Strada Horea 43",
+      "lat": 46.7799613,
+      "lon": 23.5870795,
+      "source": "https://www.openstreetmap.org/node/2817551004",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2817551007",
+      "name": "Cabinet stomatologic Dr. Gafta Persida",
+      "city": "Cluj-Napoca",
+      "address": "Strada Horea 43",
+      "lat": 46.7800561,
+      "lon": 23.5865282,
+      "source": "https://www.openstreetmap.org/node/2817551007",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2820170737",
+      "name": "Cabinet Stomatologic Savu Natalia",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7697405,
+      "lon": 23.6235092,
+      "source": "https://www.openstreetmap.org/node/2820170737",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2820208755",
+      "name": "MyDentist",
+      "city": "Cluj-Napoca",
+      "address": "Strada Unirii 1",
+      "lat": 46.76858,
+      "lon": 23.6208274,
+      "source": "https://www.openstreetmap.org/node/2820208755",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2821560213",
+      "name": "Ortoelitte",
+      "city": "Cluj-Napoca",
+      "address": "Strada Caracal 3",
+      "lat": 46.7809056,
+      "lon": 23.5889786,
+      "source": "https://www.openstreetmap.org/node/2821560213",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2834526109",
+      "name": "Ari Dent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Horea 44",
+      "lat": 46.7784684,
+      "lon": 23.5874322,
+      "source": "https://www.openstreetmap.org/node/2834526109",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2860654010",
+      "name": "Cabinet stomatologic Marius Miclea",
+      "city": "Cluj-Napoca",
+      "address": "Strada Craiova 2",
+      "lat": 46.7821067,
+      "lon": 23.5892621,
+      "source": "https://www.openstreetmap.org/node/2860654010",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3219889307",
+      "name": "Dr. Luana Mija",
+      "city": "Cluj-Napoca",
+      "address": "Strada Constantin Brâncoveanu 28",
+      "lat": 46.7635905,
+      "lon": 23.611978,
+      "source": "https://www.openstreetmap.org/node/3219889307",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3406137493",
+      "name": "Kreativ Dental Urania",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7750871,
+      "lon": 23.5875209,
+      "source": "https://www.openstreetmap.org/node/3406137493",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3623015263",
+      "name": "BKT Dent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Fântânele",
+      "lat": 46.7674542,
+      "lon": 23.5512711,
+      "source": "https://www.openstreetmap.org/node/3623015263",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3623020489",
+      "name": "Dr. Lazar Flavia",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 15",
+      "lat": 46.7716972,
+      "lon": 23.6003506,
+      "source": "https://www.openstreetmap.org/node/3623020489",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3623024134",
+      "name": "Chor",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7695395,
+      "lon": 23.5871714,
+      "source": "https://www.openstreetmap.org/node/3623024134",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3623048022",
+      "name": "Nadelsan-Dr. Hassoun Viorica",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 25/10",
+      "lat": 46.7722207,
+      "lon": 23.6025634,
+      "source": "https://www.openstreetmap.org/node/3623048022",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3623080653",
+      "name": "Dr. Haiduc",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 55",
+      "lat": 46.7732585,
+      "lon": 23.6061992,
+      "source": "https://www.openstreetmap.org/node/3623080653",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3623128846",
+      "name": "Laborator Stomatologic Dorin Ioan Pintea",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7761331,
+      "lon": 23.608827,
+      "source": "https://www.openstreetmap.org/node/3623128846",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3667170858",
+      "name": "Smart Dental",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 105",
+      "lat": 46.7770305,
+      "lon": 23.6135159,
+      "source": "https://www.openstreetmap.org/node/3667170858",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3691936926",
+      "name": "Medicină dentară",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7757759,
+      "lon": 23.5984261,
+      "source": "https://www.openstreetmap.org/node/3691936926",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3786261957",
+      "name": "Centrul stomatologic Tudoroniu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7754792,
+      "lon": 23.5943228,
+      "source": "https://www.openstreetmap.org/node/3786261957",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3946561823",
+      "name": "Dr. Doru Hadarean",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.765477,
+      "lon": 23.5656375,
+      "source": "https://www.openstreetmap.org/node/3946561823",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3946593476",
+      "name": "Terradent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7634105,
+      "lon": 23.5636783,
+      "source": "https://www.openstreetmap.org/node/3946593476",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3996041485",
+      "name": "Estedent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7543982,
+      "lon": 23.5525085,
+      "source": "https://www.openstreetmap.org/node/3996041485",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4128061527",
+      "name": "Cabinet Ortodontic Dr. Ayman",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7528596,
+      "lon": 23.58164,
+      "source": "https://www.openstreetmap.org/node/4128061527",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4128113944",
+      "name": "Dental Center",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7530232,
+      "lon": 23.5765662,
+      "source": "https://www.openstreetmap.org/node/4128113944",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4128155960",
+      "name": "Dent Complet",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7552277,
+      "lon": 23.5759603,
+      "source": "https://www.openstreetmap.org/node/4128155960",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4128167959",
+      "name": "Dr. Chiorean Eugenia",
+      "city": "Cluj-Napoca",
+      "address": "Piața Mihai Viteazu 34-35",
+      "lat": 46.7739066,
+      "lon": 23.5903648,
+      "source": "https://www.openstreetmap.org/node/4128167959",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4128187385",
+      "name": "Dr. Aureliu Bodnariuc",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7737476,
+      "lon": 23.5922693,
+      "source": "https://www.openstreetmap.org/node/4128187385",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4128268908",
+      "name": "Amigo Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.770759,
+      "lon": 23.6052591,
+      "source": "https://www.openstreetmap.org/node/4128268908",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4366636256",
+      "name": "MedPrime",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7615594,
+      "lon": 23.612121,
+      "source": "https://www.openstreetmap.org/node/4366636256",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4379751689",
+      "name": "Q Smile",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7697555,
+      "lon": 23.5962533,
+      "source": "https://www.openstreetmap.org/node/4379751689",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4524478733",
+      "name": "Cabinet Stomatologic Dr. Oana Muntean",
+      "city": "Cluj-Napoca",
+      "address": "Strada Siretului 45",
+      "lat": 46.7768226,
+      "lon": 23.6280061,
+      "source": "https://www.openstreetmap.org/node/4524478733",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4582412092",
+      "name": "M Dent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Arieșului 102",
+      "lat": 46.7633669,
+      "lon": 23.6140731,
+      "source": "https://www.openstreetmap.org/node/4582412092",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4582412690",
+      "name": "Aesthetica - Centru Stomatologic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.765327,
+      "lon": 23.6146796,
+      "source": "https://www.openstreetmap.org/node/4582412690",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5153349774",
+      "name": "Cabinet Stomatologic - Dr. Oltean Cezara, Dr. Cuc Anca",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7700772,
+      "lon": 23.5961134,
+      "source": "https://www.openstreetmap.org/node/5153349774",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5193394821",
+      "name": "EB Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7708628,
+      "lon": 23.5847131,
+      "source": "https://www.openstreetmap.org/node/5193394821",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5973980945",
+      "name": "Dental Clinique Florești",
+      "city": "Cluj-Napoca",
+      "address": "Strada Tăuțiului 208",
+      "lat": 46.7402785,
+      "lon": 23.5063346,
+      "source": "https://www.openstreetmap.org/node/5973980945",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6337585052",
+      "name": "City Dental Surgery",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.749877,
+      "lon": 23.6062641,
+      "source": "https://www.openstreetmap.org/node/6337585052",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6345106748",
+      "name": "Dr. Gheorghiu Oana",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7733912,
+      "lon": 23.5910889,
+      "source": "https://www.openstreetmap.org/node/6345106748",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6356373118",
+      "name": "Dr. Ardelean Emil",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.777295,
+      "lon": 23.6186688,
+      "source": "https://www.openstreetmap.org/node/6356373118",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6358060268",
+      "name": "Dr. Munteanu Adrian",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7619512,
+      "lon": 23.6078964,
+      "source": "https://www.openstreetmap.org/node/6358060268",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6358060273",
+      "name": "Zâmbet Fericit",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7593576,
+      "lon": 23.6085821,
+      "source": "https://www.openstreetmap.org/node/6358060273",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6480883662",
+      "name": "Denta Smile",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.769177,
+      "lon": 23.5966506,
+      "source": "https://www.openstreetmap.org/node/6480883662",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6710371279",
+      "name": "Broni Implant",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7517961,
+      "lon": 23.5957765,
+      "source": "https://www.openstreetmap.org/node/6710371279",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6710460278",
+      "name": "DentaCare",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7584161,
+      "lon": 23.5929678,
+      "source": "https://www.openstreetmap.org/node/6710460278",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6957935387",
+      "name": "MAB Offices",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7691486,
+      "lon": 23.601068,
+      "source": "https://www.openstreetmap.org/node/6957935387",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7728644098",
+      "name": "Paris Dental Clinic",
+      "city": "Cluj-Napoca",
+      "address": "Paris 23",
+      "lat": 46.776924,
+      "lon": 23.597654,
+      "source": "https://www.openstreetmap.org/node/7728644098",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8257484111",
+      "name": "Arial Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7658433,
+      "lon": 23.6073808,
+      "source": "https://www.openstreetmap.org/node/8257484111",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8257854052",
+      "name": "Dr. Ilie-Dan Sabin",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7614073,
+      "lon": 23.6071981,
+      "source": "https://www.openstreetmap.org/node/8257854052",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8257938810",
+      "name": "Dentavision",
+      "city": "Cluj-Napoca",
+      "address": "Str. Bună Ziua 41",
+      "lat": 46.7683118,
+      "lon": 23.6089732,
+      "source": "https://www.openstreetmap.org/node/8257938810",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8261694954",
+      "name": "Dr. Câsu Mihaela Oana",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7713569,
+      "lon": 23.6249698,
+      "source": "https://www.openstreetmap.org/node/8261694954",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8261815859",
+      "name": "Dr. Barbur Amalia",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7727314,
+      "lon": 23.6169914,
+      "source": "https://www.openstreetmap.org/node/8261815859",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8263689239",
+      "name": "DentArt",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7673779,
+      "lon": 23.6012827,
+      "source": "https://www.openstreetmap.org/node/8263689239",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8266963368",
+      "name": "OrtoLife",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7669253,
+      "lon": 23.6002771,
+      "source": "https://www.openstreetmap.org/node/8266963368",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8266992965",
+      "name": "Dr. Ioviță Călin",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7672317,
+      "lon": 23.5992776,
+      "source": "https://www.openstreetmap.org/node/8266992965",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8269971168",
+      "name": "Platinum Dental Center",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7500976,
+      "lon": 23.6081276,
+      "source": "https://www.openstreetmap.org/node/8269971168",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8314921424",
+      "name": "Diacicov",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7772011,
+      "lon": 23.6145327,
+      "source": "https://www.openstreetmap.org/node/8314921424",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8345404668",
+      "name": "Family Dental Care Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7592808,
+      "lon": 23.61552,
+      "source": "https://www.openstreetmap.org/node/8345404668",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9137787918",
+      "name": "Dr. Kiss Alina Cabinet Stomatologic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7384113,
+      "lon": 23.4878506,
+      "source": "https://www.openstreetmap.org/node/9137787918",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9137926318",
+      "name": "U-Smile",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7391777,
+      "lon": 23.4842383,
+      "source": "https://www.openstreetmap.org/node/9137926318",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9240111368",
+      "name": "The Dentist",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7756563,
+      "lon": 23.6035318,
+      "source": "https://www.openstreetmap.org/node/9240111368",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9358233863",
+      "name": "Mirdent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Liviu Rebreanu 27",
+      "lat": 46.7646813,
+      "lon": 23.6207543,
+      "source": "https://www.openstreetmap.org/node/9358233863",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9734227962",
+      "name": "Borhanci Dental",
+      "city": "Cluj-Napoca",
+      "address": "Strada Bocskai István 4",
+      "lat": 46.7559853,
+      "lon": 23.623758,
+      "source": "https://www.openstreetmap.org/node/9734227962",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9919265246",
+      "name": "Denta Film",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7781979,
+      "lon": 23.6167524,
+      "source": "https://www.openstreetmap.org/node/9919265246",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958812052",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7526526,
+      "lon": 23.596015,
+      "source": "https://www.openstreetmap.org/node/9958812052",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10233017939",
+      "name": "Cabinet stomatologic Dr. Binta Vadim",
+      "city": "Cluj-Napoca",
+      "address": "Strada Grigore Alexandrescu 15",
+      "lat": 46.7563881,
+      "lon": 23.5527504,
+      "source": "https://www.openstreetmap.org/node/10233017939",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10282098385",
+      "name": "Radiodent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7754128,
+      "lon": 23.5912261,
+      "source": "https://www.openstreetmap.org/node/10282098385",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10282763364",
+      "name": "CB Smiles",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7786573,
+      "lon": 23.5918822,
+      "source": "https://www.openstreetmap.org/node/10282763364",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10565251186",
+      "name": "MegaDent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7557659,
+      "lon": 23.5605495,
+      "source": "https://www.openstreetmap.org/node/10565251186",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10594516015",
+      "name": "EXQ Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7532136,
+      "lon": 23.5645834,
+      "source": "https://www.openstreetmap.org/node/10594516015",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10610610249",
+      "name": "New York Dental",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7537195,
+      "lon": 23.5680771,
+      "source": "https://www.openstreetmap.org/node/10610610249",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10638196379",
+      "name": "Dr. Caloianu Monica",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.767055,
+      "lon": 23.550677,
+      "source": "https://www.openstreetmap.org/node/10638196379",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10653992971",
+      "name": "Dentasis",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7570244,
+      "lon": 23.5470475,
+      "source": "https://www.openstreetmap.org/node/10653992971",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10696894209",
+      "name": "Dental Image",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.754996,
+      "lon": 23.5576592,
+      "source": "https://www.openstreetmap.org/node/10696894209",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10718561402",
+      "name": "Gherman Horațiu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.753161,
+      "lon": 23.5610077,
+      "source": "https://www.openstreetmap.org/node/10718561402",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10718561403",
+      "name": "Vital Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7527788,
+      "lon": 23.5601896,
+      "source": "https://www.openstreetmap.org/node/10718561403",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10750292360",
+      "name": "Sanodent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7560115,
+      "lon": 23.5580337,
+      "source": "https://www.openstreetmap.org/node/10750292360",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10750309243",
+      "name": "Dr. Awad Andrei",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7570492,
+      "lon": 23.5559914,
+      "source": "https://www.openstreetmap.org/node/10750309243",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10870112601",
+      "name": "Community Dental",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7662174,
+      "lon": 23.5879545,
+      "source": "https://www.openstreetmap.org/node/10870112601",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11123643049",
+      "name": "Cabinet stomatologic Dr Alexa Cristina",
+      "city": "Cluj-Napoca",
+      "address": "Strada Grigore Alexandrescu 33",
+      "lat": 46.7561845,
+      "lon": 23.5501527,
+      "source": "https://www.openstreetmap.org/node/11123643049",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11299539666",
+      "name": "AnaDent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7752447,
+      "lon": 23.5899114,
+      "source": "https://www.openstreetmap.org/node/11299539666",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11353686127",
+      "name": "Nastimed Serv",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7669034,
+      "lon": 23.5809668,
+      "source": "https://www.openstreetmap.org/node/11353686127",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11357704314",
+      "name": "Dentaljoy",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.779818,
+      "lon": 23.5874892,
+      "source": "https://www.openstreetmap.org/node/11357704314",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11357704315",
+      "name": "M-Estetic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7800647,
+      "lon": 23.5875404,
+      "source": "https://www.openstreetmap.org/node/11357704315",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11491274864",
+      "name": "Dental Office Angelescu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7550681,
+      "lon": 23.5837873,
+      "source": "https://www.openstreetmap.org/node/11491274864",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11491274865",
+      "name": "Alverna Dental Studio 2",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7549513,
+      "lon": 23.5837838,
+      "source": "https://www.openstreetmap.org/node/11491274865",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11684010222",
+      "name": "Cabinet de medicină dentară Dr. Anca Artenie",
+      "city": "Cluj-Napoca",
+      "address": "Strada Iuliu Maniu 12",
+      "lat": 46.7548982,
+      "lon": 23.5488411,
+      "source": "https://www.openstreetmap.org/node/11684010222",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11699385252",
+      "name": "Rotar",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.773764,
+      "lon": 23.5991702,
+      "source": "https://www.openstreetmap.org/node/11699385252",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11951574335",
+      "name": "BeneDent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7610819,
+      "lon": 23.5663596,
+      "source": "https://www.openstreetmap.org/node/11951574335",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13269653301",
+      "name": "Cabinet medical de stomatologie Roots Dental Office srl",
+      "city": "Cluj-Napoca",
+      "address": "Strada Republicii 97",
+      "lat": 46.7583943,
+      "lon": 23.5934156,
+      "source": "https://www.openstreetmap.org/node/13269653301",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13269660201",
+      "name": "Smart Dental - clinică stomatologică",
+      "city": "Cluj-Napoca",
+      "address": "Strada Republicii 102",
+      "lat": 46.7576547,
+      "lon": 23.5935252,
+      "source": "https://www.openstreetmap.org/node/13269660201",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13334582496",
+      "name": "Dentoscop",
+      "city": "Cluj-Napoca",
+      "address": "Strada Armoniei 3",
+      "lat": 46.7509084,
+      "lon": 23.5767228,
+      "source": "https://www.openstreetmap.org/node/13334582496",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13403839753",
+      "name": "DigiRay",
+      "city": "Cluj-Napoca",
+      "address": "Bulevardul Nicolae Titulescu 18A",
+      "lat": 46.7689767,
+      "lon": 23.6084872,
+      "source": "https://www.openstreetmap.org/node/13403839753",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14252103741",
+      "name": "Dental Office Club",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7733631,
+      "lon": 23.588845,
+      "source": "https://www.openstreetmap.org/node/14252103741",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14252386282",
+      "name": "Dr. Mihoc Ioana",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7689473,
+      "lon": 23.6052397,
+      "source": "https://www.openstreetmap.org/node/14252386282",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14252386292",
+      "name": "Multident",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7688158,
+      "lon": 23.6045694,
+      "source": "https://www.openstreetmap.org/node/14252386292",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14268860842",
+      "name": "Eticall Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7683739,
+      "lon": 23.6026072,
+      "source": "https://www.openstreetmap.org/node/14268860842",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14303069373",
+      "name": "Nest Dental Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7784377,
+      "lon": 23.6042999,
+      "source": "https://www.openstreetmap.org/node/14303069373",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14303205057",
+      "name": "Jamgossian Dentistry",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7787738,
+      "lon": 23.5994358,
+      "source": "https://www.openstreetmap.org/node/14303205057",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14318431438",
+      "name": "DentalCare Sîrbu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7606476,
+      "lon": 23.6139898,
+      "source": "https://www.openstreetmap.org/node/14318431438",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14318552823",
+      "name": "Onda",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7567717,
+      "lon": 23.6236557,
+      "source": "https://www.openstreetmap.org/node/14318552823",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-316635677",
+      "name": "MB Dental",
+      "city": "Cluj-Napoca",
+      "address": "Strada Salcâmului 21",
+      "lat": 46.7649579,
+      "lon": 23.5675775,
+      "source": "https://www.openstreetmap.org/way/316635677",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-993271908",
+      "name": "Stomestet",
+      "city": "Cluj-Napoca",
+      "address": "Calea Mănăștur 68A",
+      "lat": 46.7616297,
+      "lon": 23.5649807,
+      "source": "https://www.openstreetmap.org/way/993271908",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1133084041",
+      "name": "Oral Design Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "lat": 46.7578245,
+      "lon": 23.563217,
+      "source": "https://www.openstreetmap.org/way/1133084041",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4825351151",
+      "name": "Clinicã dentarã privatã",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.0687011,
+      "lon": 21.9345055,
+      "source": "https://www.openstreetmap.org/node/4825351151",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4947636030",
+      "name": "Cabinet Dr. Romocea",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.0745193,
+      "lon": 21.9220761,
+      "source": "https://www.openstreetmap.org/node/4947636030",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9943171318",
+      "name": "Euroclinic",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.0597521,
+      "lon": 21.9396237,
+      "source": "https://www.openstreetmap.org/node/9943171318",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9943203778",
+      "name": "Dr. Oros Dorina",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.0570393,
+      "lon": 21.9334283,
+      "source": "https://www.openstreetmap.org/node/9943203778",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958798611",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.0539005,
+      "lon": 21.9145221,
+      "source": "https://www.openstreetmap.org/node/9958798611",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10166373243",
+      "name": "Rodenta Radiologie",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.074199,
+      "lon": 21.9228083,
+      "source": "https://www.openstreetmap.org/node/10166373243",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12412906265",
+      "name": "Rodenta 1 - Radiologie Dentara",
+      "city": "Oradea",
+      "address": "Strada George Enescu 22",
+      "lat": 47.0590795,
+      "lon": 21.9387556,
+      "source": "https://www.openstreetmap.org/node/12412906265",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050839",
+      "name": "Dent estet",
+      "city": "Oradea",
+      "address": "",
+      "lat": 47.0637942,
+      "lon": 21.9514289,
+      "source": "https://www.openstreetmap.org/node/13138050839",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-620034265",
+      "name": "dr. Camelia Joarză",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7860271,
+      "lon": 24.1516719,
+      "source": "https://www.openstreetmap.org/node/620034265",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-620038725",
+      "name": "Cabinetul de medicină dentară și chirurgie orală și maxilo-faciala Făgețan",
+      "city": "Sibiu",
+      "address": "Strada Axente Sever 6",
+      "lat": 45.7932518,
+      "lon": 24.1623874,
+      "source": "https://www.openstreetmap.org/node/620038725",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4312326955",
+      "name": "S.C. DENTEX SRL",
+      "city": "Sibiu",
+      "address": "Strada Mirăslău 34D",
+      "lat": 45.7838525,
+      "lon": 24.154151,
+      "source": "https://www.openstreetmap.org/node/4312326955",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4312331837",
+      "name": "Dentist Popescu Angela",
+      "city": "Sibiu",
+      "address": "Strada Mirăslău 33",
+      "lat": 45.7834457,
+      "lon": 24.1541551,
+      "source": "https://www.openstreetmap.org/node/4312331837",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9399668448",
+      "name": "Cabinet Medicină Dentară Dr.Szekely",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.774161,
+      "lon": 24.1547509,
+      "source": "https://www.openstreetmap.org/node/9399668448",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958793573",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.80121,
+      "lon": 24.159048,
+      "source": "https://www.openstreetmap.org/node/9958793573",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11056914274",
+      "name": "Endomax",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7943341,
+      "lon": 24.1220553,
+      "source": "https://www.openstreetmap.org/node/11056914274",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11056914275",
+      "name": "art & part",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7943198,
+      "lon": 24.122072,
+      "source": "https://www.openstreetmap.org/node/11056914275",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11071481962",
+      "name": "Cabinet stomatologic Dr. Scridon Marius",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7811581,
+      "lon": 24.1497716,
+      "source": "https://www.openstreetmap.org/node/11071481962",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11089452918",
+      "name": "Cabinet stomatologic Luca Marius",
+      "city": "Sibiu",
+      "address": "Strada Hațegului 3",
+      "lat": 45.7854892,
+      "lon": 24.1349586,
+      "source": "https://www.openstreetmap.org/node/11089452918",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11097774790",
+      "name": "Cabinet stomatologic Art-Dent Nicolae Bozdog",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7850101,
+      "lon": 24.1341822,
+      "source": "https://www.openstreetmap.org/node/11097774790",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11104866773",
+      "name": "Cabinet stomatologic Dr. Iulia Teșcuț",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7774962,
+      "lon": 24.1641225,
+      "source": "https://www.openstreetmap.org/node/11104866773",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11104907767",
+      "name": "Dr. Oancea Mădălina",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7775233,
+      "lon": 24.1638767,
+      "source": "https://www.openstreetmap.org/node/11104907767",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12033607253",
+      "name": "Dr. Poară (Oană) Adina",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7737553,
+      "lon": 24.1513584,
+      "source": "https://www.openstreetmap.org/node/12033607253",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12033607435",
+      "name": "Dr. Stănescu Doris",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7737597,
+      "lon": 24.1514109,
+      "source": "https://www.openstreetmap.org/node/12033607435",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050830",
+      "name": "Dent Estet 4 Kids",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7741797,
+      "lon": 24.1382477,
+      "source": "https://www.openstreetmap.org/node/13138050830",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050837",
+      "name": "Dent estet",
+      "city": "Sibiu",
+      "address": "",
+      "lat": 45.7898646,
+      "lon": 24.1396789,
+      "source": "https://www.openstreetmap.org/node/13138050837",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-431518697",
+      "name": "Dr. Lenghen Isabella Denise",
+      "city": "Sibiu",
+      "address": "Strada Plugarilor 37",
+      "lat": 45.7750518,
+      "lon": 24.1523828,
+      "source": "https://www.openstreetmap.org/way/431518697",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-431634767",
+      "name": "Doctor Gusan Ioana Anca",
+      "city": "Sibiu",
+      "address": "Strada Doctor Corneliu Diaconovici 6",
+      "lat": 45.7993359,
+      "lon": 24.1761196,
+      "source": "https://www.openstreetmap.org/way/431634767",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-431837381",
+      "name": "Cabinet Ortodontie",
+      "city": "Sibiu",
+      "address": "Strada Eroilor 25",
+      "lat": 45.7834675,
+      "lon": 24.1587154,
+      "source": "https://www.openstreetmap.org/way/431837381",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-513176180",
+      "name": "Cabinet stomatologic eudent",
+      "city": "Sibiu",
+      "address": "Calea Turnișorului 47",
+      "lat": 45.8003554,
+      "lon": 24.1318601,
+      "source": "https://www.openstreetmap.org/way/513176180",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1054221063",
+      "name": "Dr. Calin Tiberiu",
+      "city": "Sibiu",
+      "address": "Strada Țiglari 51",
+      "lat": 45.8086158,
+      "lon": 24.1415009,
+      "source": "https://www.openstreetmap.org/way/1054221063",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-475852301",
+      "name": "Help Med Stomatologie",
+      "city": "Ploiești",
+      "address": "Strada Nicolae Bălcescu",
+      "lat": 44.9390871,
+      "lon": 26.028484,
+      "source": "https://www.openstreetmap.org/node/475852301",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1784944840",
+      "name": "CharmDental Dr. Enachescu",
+      "city": "Ploiești",
+      "address": "Strada Bucegi 13",
+      "lat": 44.9462309,
+      "lon": 26.0155432,
+      "source": "https://www.openstreetmap.org/node/1784944840",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4045506686",
+      "name": "Dentoval",
+      "city": "Ploiești",
+      "address": "Strada Gheorghe Doja",
+      "lat": 44.9470739,
+      "lon": 26.0145034,
+      "source": "https://www.openstreetmap.org/node/4045506686",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6536027029",
+      "name": "CMI Dr. Popescu Raluca Ioana",
+      "city": "Ploiești",
+      "address": "Strada Branciog 3",
+      "lat": 44.9430096,
+      "lon": 25.9958693,
+      "source": "https://www.openstreetmap.org/node/6536027029",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9294652590",
+      "name": "DentEssa",
+      "city": "Ploiești",
+      "address": "",
+      "lat": 44.9464565,
+      "lon": 26.0174119,
+      "source": "https://www.openstreetmap.org/node/9294652590",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9373438406",
+      "name": "Office Dent",
+      "city": "Ploiești",
+      "address": "",
+      "lat": 44.954545,
+      "lon": 25.9882947,
+      "source": "https://www.openstreetmap.org/node/9373438406",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958809851",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Ploiești",
+      "address": "",
+      "lat": 44.938785,
+      "lon": 26.012181,
+      "source": "https://www.openstreetmap.org/node/9958809851",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11423481882",
+      "name": "Nistor Dental Clinic",
+      "city": "Ploiești",
+      "address": "Strada Rahovei 13",
+      "lat": 44.9345946,
+      "lon": 26.0240733,
+      "source": "https://www.openstreetmap.org/node/11423481882",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13006850462",
+      "name": "Simetria Kids",
+      "city": "Ploiești",
+      "address": "",
+      "lat": 44.9373716,
+      "lon": 26.0173228,
+      "source": "https://www.openstreetmap.org/node/13006850462",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13131578690",
+      "name": "Cabinet Stomatologie",
+      "city": "Ploiești",
+      "address": "",
+      "lat": 44.9366923,
+      "lon": 26.0354121,
+      "source": "https://www.openstreetmap.org/node/13131578690",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050833",
+      "name": "Dent estet",
+      "city": "Ploiești",
+      "address": "",
+      "lat": 44.9343624,
+      "lon": 26.0229484,
+      "source": "https://www.openstreetmap.org/node/13138050833",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-643290319",
+      "name": "ProSmile Med - Clinică de Medicină Dentară",
+      "city": "Ploiești",
+      "address": "Strada Bobâlna 81A",
+      "lat": 44.9291405,
+      "lon": 26.0248401,
+      "source": "https://www.openstreetmap.org/way/643290319",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-790226858",
+      "name": "Arusydent",
+      "city": "Ploiești",
+      "address": "Strada Gheorghe Doja 147",
+      "lat": 44.9457378,
+      "lon": 26.0265587,
+      "source": "https://www.openstreetmap.org/way/790226858",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-922739832",
+      "name": "Ethic Dent",
+      "city": "Ploiești",
+      "address": "Strada Gheorghe Grigore Cantacuzino",
+      "lat": 44.9379764,
+      "lon": 26.002914,
+      "source": "https://www.openstreetmap.org/way/922739832",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-767947332",
+      "name": "Dr.Barbuti Jimmy",
+      "city": "Arad",
+      "address": "",
+      "lat": 46.1756479,
+      "lon": 21.3160086,
+      "source": "https://www.openstreetmap.org/node/767947332",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1222869663",
+      "name": "Cabinet Stomatologic Drijman",
+      "city": "Arad",
+      "address": "Strada Mircea Stănescu 6",
+      "lat": 46.1808033,
+      "lon": 21.3198146,
+      "source": "https://www.openstreetmap.org/node/1222869663",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5838912685",
+      "name": "CMI Dr. Pantelimon",
+      "city": "Arad",
+      "address": "Strada Crasna 21-23",
+      "lat": 46.1897784,
+      "lon": 21.3317199,
+      "source": "https://www.openstreetmap.org/node/5838912685",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8283569518",
+      "name": "Vivas Dent Mc Sent 24",
+      "city": "Arad",
+      "address": "Strada Octavian Goga 21",
+      "lat": 46.1754488,
+      "lon": 21.3114296,
+      "source": "https://www.openstreetmap.org/node/8283569518",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8286532117",
+      "name": "Superdent Laborator tehnica dentara Henț Marius",
+      "city": "Arad",
+      "address": "Strada Stupilor 7",
+      "lat": 46.2019214,
+      "lon": 21.2999949,
+      "source": "https://www.openstreetmap.org/node/8286532117",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8647605517",
+      "name": "Dr. Corina Lupu",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "lat": 46.1937558,
+      "lon": 21.3051654,
+      "source": "https://www.openstreetmap.org/node/8647605517",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8647745919",
+      "name": "Dr. Milincovici Petronela",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "lat": 46.1993605,
+      "lon": 21.2955758,
+      "source": "https://www.openstreetmap.org/node/8647745919",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8655091117",
+      "name": "Dr. Bîrlea Alina Cornelia",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "lat": 46.1934671,
+      "lon": 21.3042797,
+      "source": "https://www.openstreetmap.org/node/8655091117",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8655091218",
+      "name": "Dr. Ban Ramona",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "lat": 46.1932344,
+      "lon": 21.3048207,
+      "source": "https://www.openstreetmap.org/node/8655091218",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8662714819",
+      "name": "Cabinete dentiști",
+      "city": "Arad",
+      "address": "Bulevardul Revoluției",
+      "lat": 46.1864485,
+      "lon": 21.3251848,
+      "source": "https://www.openstreetmap.org/node/8662714819",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8668509218",
+      "name": "Dr. Răzvan Purcărea",
+      "city": "Arad",
+      "address": "Bulevardul Revoluției",
+      "lat": 46.1849515,
+      "lon": 21.324437,
+      "source": "https://www.openstreetmap.org/node/8668509218",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8671930819",
+      "name": "Dr. Fărcuțiu Adrian",
+      "city": "Arad",
+      "address": "Strada Porumbiței",
+      "lat": 46.1939564,
+      "lon": 21.3322027,
+      "source": "https://www.openstreetmap.org/node/8671930819",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8671930820",
+      "name": "Trident JB",
+      "city": "Arad",
+      "address": "Strada Porumbiței 21",
+      "lat": 46.1950502,
+      "lon": 21.3294143,
+      "source": "https://www.openstreetmap.org/node/8671930820",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8671931118",
+      "name": "Vezuviu Dent",
+      "city": "Arad",
+      "address": "Strada Vezuviu 65",
+      "lat": 46.2022461,
+      "lon": 21.3254867,
+      "source": "https://www.openstreetmap.org/node/8671931118",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8672184717",
+      "name": "Dr. Toduța Eduard Sebastian",
+      "city": "Arad",
+      "address": "Strada Petru Rareș 41",
+      "lat": 46.1949894,
+      "lon": 21.3337106,
+      "source": "https://www.openstreetmap.org/node/8672184717",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8728639518",
+      "name": "DemiDent",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "lat": 46.1958888,
+      "lon": 21.2988892,
+      "source": "https://www.openstreetmap.org/node/8728639518",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10173669779",
+      "name": "Radiologie dentară",
+      "city": "Arad",
+      "address": "",
+      "lat": 46.1817475,
+      "lon": 21.3235887,
+      "source": "https://www.openstreetmap.org/node/10173669779",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12949046901",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Arad",
+      "address": "",
+      "lat": 46.1956217,
+      "lon": 21.3008594,
+      "source": "https://www.openstreetmap.org/node/12949046901",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050835",
+      "name": "Dent estet",
+      "city": "Arad",
+      "address": "",
+      "lat": 46.1694846,
+      "lon": 21.2977518,
+      "source": "https://www.openstreetmap.org/node/13138050835",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13756295858",
+      "name": "Urgențe Stomatologice Non Stop",
+      "city": "Arad",
+      "address": "Strada Andrényi Károly 2-4",
+      "lat": 46.1828382,
+      "lon": 21.3076753,
+      "source": "https://www.openstreetmap.org/node/13756295858",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-305044234",
+      "name": "Complex Stomatologic",
+      "city": "Arad",
+      "address": "Strada Călărașilor 3",
+      "lat": 46.1977306,
+      "lon": 21.2990881,
+      "source": "https://www.openstreetmap.org/way/305044234",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-450620631",
+      "name": "Dental Center Băneasa",
+      "city": "București",
+      "address": "Strada Belizarie 23",
+      "lat": 44.4931519,
+      "lon": 26.0833652,
+      "source": "https://www.openstreetmap.org/node/450620631",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-603036714",
+      "name": "Dentimed",
+      "city": "Iași",
+      "address": "6",
+      "lat": 47.1742627,
+      "lon": 27.5836353,
+      "source": "https://www.openstreetmap.org/node/603036714",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-603891979",
+      "name": "Aestetica",
+      "city": "Iași",
+      "address": "52",
+      "lat": 47.1705018,
+      "lon": 27.5629223,
+      "source": "https://www.openstreetmap.org/node/603891979",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-677511734",
+      "name": "Cabinet Stomatologic dr G. Costin",
+      "city": "Iași",
+      "address": "Strada Vasile Stroescu 16",
+      "lat": 47.1656355,
+      "lon": 27.5871486,
+      "source": "https://www.openstreetmap.org/node/677511734",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-697667621",
+      "name": "Clinica dentara 3D",
+      "city": "București",
+      "address": "",
+      "lat": 44.42437,
+      "lon": 26.1290078,
+      "source": "https://www.openstreetmap.org/node/697667621",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-701185995",
+      "name": "Oral Dent S.R.L.",
+      "city": "București",
+      "address": "",
+      "lat": 44.4521186,
+      "lon": 26.1039409,
+      "source": "https://www.openstreetmap.org/node/701185995",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-920666570",
+      "name": "Estetic Dental",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1624748,
+      "lon": 27.6045527,
+      "source": "https://www.openstreetmap.org/node/920666570",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1233509116",
+      "name": "White Dent",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1444175,
+      "lon": 27.5758273,
+      "source": "https://www.openstreetmap.org/node/1233509116",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1291427862",
+      "name": "Perio Care",
+      "city": "Timișoara",
+      "address": "Calea Bogdăneștilor 42",
+      "lat": 45.7588782,
+      "lon": 21.201902,
+      "source": "https://www.openstreetmap.org/node/1291427862",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1352806751",
+      "name": "Bucurdent",
+      "city": "Iași",
+      "address": "Strada Octav Mayer 3",
+      "lat": 47.150217,
+      "lon": 27.5973132,
+      "source": "https://www.openstreetmap.org/node/1352806751",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1490607730",
+      "name": "DentoKinetic Groupe",
+      "city": "Constanța",
+      "address": "Strada Mircea cel Bătrân 52A",
+      "lat": 44.1919106,
+      "lon": 28.6406377,
+      "source": "https://www.openstreetmap.org/node/1490607730",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1495075539",
+      "name": "Cabinet stomatologic Dr. Zarioiu",
+      "city": "Pitești",
+      "address": "",
+      "lat": 44.8623699,
+      "lon": 24.8656139,
+      "source": "https://www.openstreetmap.org/node/1495075539",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1495075641",
+      "name": "Stomatech",
+      "city": "Pitești",
+      "address": "",
+      "lat": 44.864502,
+      "lon": 24.8662143,
+      "source": "https://www.openstreetmap.org/node/1495075641",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1722794531",
+      "name": "Semendent",
+      "city": "București",
+      "address": "Șoseaua Colentina 37",
+      "lat": 44.4585671,
+      "lon": 26.1306092,
+      "source": "https://www.openstreetmap.org/node/1722794531",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1748926356",
+      "name": "Clinica Doctor Mahdi",
+      "city": "București",
+      "address": "",
+      "lat": 44.4544204,
+      "lon": 26.0528139,
+      "source": "https://www.openstreetmap.org/node/1748926356",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1748926435",
+      "name": "Stomatologie Nova-San",
+      "city": "București",
+      "address": "",
+      "lat": 44.4540427,
+      "lon": 26.0520277,
+      "source": "https://www.openstreetmap.org/node/1748926435",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1756131618",
+      "name": "CMI Dr.Costin Radu",
+      "city": "București",
+      "address": "Șoseaua Colentina 38",
+      "lat": 44.4642809,
+      "lon": 26.1349573,
+      "source": "https://www.openstreetmap.org/node/1756131618",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1808646522",
+      "name": "Imagedent Stomatologie-Radiologie",
+      "city": "București",
+      "address": "Calea 13 Septembrie 197",
+      "lat": 44.4213335,
+      "lon": 26.0682348,
+      "source": "https://www.openstreetmap.org/node/1808646522",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1820022993",
+      "name": "Delta Medical",
+      "city": "București",
+      "address": "",
+      "lat": 44.4556682,
+      "lon": 26.1296384,
+      "source": "https://www.openstreetmap.org/node/1820022993",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1820023259",
+      "name": "Elveto Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4550939,
+      "lon": 26.1300284,
+      "source": "https://www.openstreetmap.org/node/1820023259",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1820023292",
+      "name": "rth-exim Cabinet Stomatologic",
+      "city": "București",
+      "address": "",
+      "lat": 44.4553795,
+      "lon": 26.1295669,
+      "source": "https://www.openstreetmap.org/node/1820023292",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1904008749",
+      "name": "Cabinet Stomatologic Lux Star Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4322683,
+      "lon": 26.1246805,
+      "source": "https://www.openstreetmap.org/node/1904008749",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-1935441493",
+      "name": "Alia Dent for Kids",
+      "city": "București",
+      "address": "",
+      "lat": 44.4677978,
+      "lon": 26.1402574,
+      "source": "https://www.openstreetmap.org/node/1935441493",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2267927361",
+      "name": "DentaField Clinic",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu 18",
+      "lat": 44.3907924,
+      "lon": 26.1096167,
+      "source": "https://www.openstreetmap.org/node/2267927361",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2288470853",
+      "name": "Qmed",
+      "city": "București",
+      "address": "Strada Reșița 37",
+      "lat": 44.3880586,
+      "lon": 26.1041081,
+      "source": "https://www.openstreetmap.org/node/2288470853",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2315916360",
+      "name": "Clinica dentară Dr. Leahu",
+      "city": "București",
+      "address": "",
+      "lat": 44.4600054,
+      "lon": 26.0995377,
+      "source": "https://www.openstreetmap.org/node/2315916360",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2435204457",
+      "name": "Persi Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4709415,
+      "lon": 26.0532332,
+      "source": "https://www.openstreetmap.org/node/2435204457",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2443466774",
+      "name": "Dental Style",
+      "city": "București",
+      "address": "Bulevardul General Paul Teodorescu 8",
+      "lat": 44.4276153,
+      "lon": 26.0544674,
+      "source": "https://www.openstreetmap.org/node/2443466774",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2451403781",
+      "name": "Biostom",
+      "city": "București",
+      "address": "Bulevardul Gheorghe Șincai 1",
+      "lat": 44.4148633,
+      "lon": 26.1055481,
+      "source": "https://www.openstreetmap.org/node/2451403781",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2492133640",
+      "name": "Cabinet Stomatologie",
+      "city": "București",
+      "address": "",
+      "lat": 44.4213786,
+      "lon": 26.0218306,
+      "source": "https://www.openstreetmap.org/node/2492133640",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2496353024",
+      "name": "Dentotal",
+      "city": "București",
+      "address": "Bulevardul Mircea Vodă 24D",
+      "lat": 44.42896,
+      "lon": 26.1113444,
+      "source": "https://www.openstreetmap.org/node/2496353024",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2530783072",
+      "name": "Gogoneață Dan",
+      "city": "Craiova",
+      "address": "Calea București 57",
+      "lat": 44.319088,
+      "lon": 23.8068451,
+      "source": "https://www.openstreetmap.org/node/2530783072",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2614716083",
+      "name": "Biodentix - cabinet stomatologic",
+      "city": "București",
+      "address": "Strada Alunișului 74",
+      "lat": 44.3958018,
+      "lon": 26.1050047,
+      "source": "https://www.openstreetmap.org/node/2614716083",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2615974504",
+      "name": "Omnia Dental",
+      "city": "București",
+      "address": "Strada Grigore Cobălcescu 42",
+      "lat": 44.4389182,
+      "lon": 26.0835744,
+      "source": "https://www.openstreetmap.org/node/2615974504",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2671045009",
+      "name": "Dentcof",
+      "city": "Timișoara",
+      "address": "Bulevardul Simion Bărnuțiu 62",
+      "lat": 45.764054,
+      "lon": 21.2576971,
+      "source": "https://www.openstreetmap.org/node/2671045009",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2688242423",
+      "name": "Cabinet de medicina dentara Dr. Rosca Marcela",
+      "city": "Timișoara",
+      "address": "Strada Căpitan Damșescu 40, Ap. 1",
+      "lat": 45.7409533,
+      "lon": 21.1993999,
+      "source": "https://www.openstreetmap.org/node/2688242423",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2702340279",
+      "name": "Clinica 32",
+      "city": "București",
+      "address": "Strada Scărlătescu 3",
+      "lat": 44.4525714,
+      "lon": 26.0788445,
+      "source": "https://www.openstreetmap.org/node/2702340279",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2720476636",
+      "name": "Cabinet stomatologic Dr. Osman Mohamad",
+      "city": "Timișoara",
+      "address": "Bulevardul Sudului 2",
+      "lat": 45.736152,
+      "lon": 21.2496331,
+      "source": "https://www.openstreetmap.org/node/2720476636",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2860786411",
+      "name": "XDENT - radiologie dentara",
+      "city": "București",
+      "address": "",
+      "lat": 44.4608374,
+      "lon": 26.0793751,
+      "source": "https://www.openstreetmap.org/node/2860786411",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2865886739",
+      "name": "Happy Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4432429,
+      "lon": 26.0774985,
+      "source": "https://www.openstreetmap.org/node/2865886739",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2907494535",
+      "name": "Dr. Codrea Evghenia",
+      "city": "București",
+      "address": "",
+      "lat": 44.3947125,
+      "lon": 26.1181018,
+      "source": "https://www.openstreetmap.org/node/2907494535",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-2912416960",
+      "name": "Dr. Popa Ruxandra",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 158",
+      "lat": 44.4348341,
+      "lon": 26.0161252,
+      "source": "https://www.openstreetmap.org/node/2912416960",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3069844972",
+      "name": "NoaDent",
+      "city": "București",
+      "address": "Șoseaua Pipera 42",
+      "lat": 44.4801254,
+      "lon": 26.1035942,
+      "source": "https://www.openstreetmap.org/node/3069844972",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3220411079",
+      "name": "FDent - Adriana Feier",
+      "city": "București",
+      "address": "Strada Traian 57",
+      "lat": 44.4298235,
+      "lon": 26.1199256,
+      "source": "https://www.openstreetmap.org/node/3220411079",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3321036144",
+      "name": "Cabinet stomatologic Dr. Huidan Daniela",
+      "city": "București",
+      "address": "",
+      "lat": 44.3877717,
+      "lon": 26.104484,
+      "source": "https://www.openstreetmap.org/node/3321036144",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3423250862",
+      "name": "Magic Dent",
+      "city": "Craiova",
+      "address": "Strada George Enescu",
+      "lat": 44.3335316,
+      "lon": 23.7806801,
+      "source": "https://www.openstreetmap.org/node/3423250862",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3707528309",
+      "name": "F.M. Medident - Piața Victoriei",
+      "city": "București",
+      "address": "Bulevardul Iancu de Hunedoara 6",
+      "lat": 44.4520372,
+      "lon": 26.089003,
+      "source": "https://www.openstreetmap.org/node/3707528309",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3733496685",
+      "name": "COLOR DENT SRL",
+      "city": "București",
+      "address": "Strada Câmpia Libertății 42",
+      "lat": 44.4291848,
+      "lon": 26.146721,
+      "source": "https://www.openstreetmap.org/node/3733496685",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3789998538",
+      "name": "Dental Harmony",
+      "city": "Constanța",
+      "address": "Aleea Garofiței",
+      "lat": 44.1798387,
+      "lon": 28.6371712,
+      "source": "https://www.openstreetmap.org/node/3789998538",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3822715360",
+      "name": "Elle Dent",
+      "city": "Craiova",
+      "address": "",
+      "lat": 44.3160575,
+      "lon": 23.811909,
+      "source": "https://www.openstreetmap.org/node/3822715360",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3822715386",
+      "name": "iSmile",
+      "city": "Craiova",
+      "address": "",
+      "lat": 44.31174,
+      "lon": 23.7972556,
+      "source": "https://www.openstreetmap.org/node/3822715386",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3845741014",
+      "name": "Centru reabilitare oro-dentară",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.2000472,
+      "lon": 28.6278968,
+      "source": "https://www.openstreetmap.org/node/3845741014",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3875082433",
+      "name": "Dentall Pro",
+      "city": "București",
+      "address": "",
+      "lat": 44.4303418,
+      "lon": 26.1089285,
+      "source": "https://www.openstreetmap.org/node/3875082433",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3877013765",
+      "name": "Dristor Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4136505,
+      "lon": 26.1420536,
+      "source": "https://www.openstreetmap.org/node/3877013765",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3895794764",
+      "name": "Lozan Dent",
+      "city": "Brașov",
+      "address": "Strada Eftimie Murgu 1",
+      "lat": 45.6384028,
+      "lon": 25.6117841,
+      "source": "https://www.openstreetmap.org/node/3895794764",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3895802588",
+      "name": "FIRST Ortho Dent",
+      "city": "Brașov",
+      "address": "Bulevardul Muncii 36",
+      "lat": 45.6392224,
+      "lon": 25.6102657,
+      "source": "https://www.openstreetmap.org/node/3895802588",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3932107833",
+      "name": "Imperial Dent",
+      "city": "București",
+      "address": "Strada Turturelelor 11B",
+      "lat": 44.4275952,
+      "lon": 26.1251608,
+      "source": "https://www.openstreetmap.org/node/3932107833",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3947252936",
+      "name": "YTS-Dental View",
+      "city": "București",
+      "address": "Șoseaua Mihai Bravu 223",
+      "lat": 44.4316843,
+      "lon": 26.1396886,
+      "source": "https://www.openstreetmap.org/node/3947252936",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-3994866010",
+      "name": "Cabinet stomatologic - Dr. Alexandru Necula",
+      "city": "București",
+      "address": "Bulevardul Mareșal Alexandru Averescu 40",
+      "lat": 44.4642565,
+      "lon": 26.0753366,
+      "source": "https://www.openstreetmap.org/node/3994866010",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4001262141",
+      "name": "Dental Expert Image",
+      "city": "Constanța",
+      "address": "Bulevardul Tomis 297",
+      "lat": 44.202573,
+      "lon": 28.6230635,
+      "source": "https://www.openstreetmap.org/node/4001262141",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4002226411",
+      "name": "Uzina de zambete",
+      "city": "Iași",
+      "address": "Bulevardul Nicolae Iorga 6",
+      "lat": 47.1480789,
+      "lon": 27.5816843,
+      "source": "https://www.openstreetmap.org/node/4002226411",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4090008724",
+      "name": "SADIGHIAN Dental Clinic",
+      "city": "București",
+      "address": "Strada Erou Pritopescu Constantin 38",
+      "lat": 44.5049215,
+      "lon": 26.1369167,
+      "source": "https://www.openstreetmap.org/node/4090008724",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4100370846",
+      "name": "DipaDent",
+      "city": "București",
+      "address": "Strada Sfântul Elefterie 47-49",
+      "lat": 44.4317904,
+      "lon": 26.0720395,
+      "source": "https://www.openstreetmap.org/node/4100370846",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4108864189",
+      "name": "Dental Class",
+      "city": "București",
+      "address": "",
+      "lat": 44.4296887,
+      "lon": 26.1031695,
+      "source": "https://www.openstreetmap.org/node/4108864189",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4119279693",
+      "name": "SymetriqueDent",
+      "city": "București",
+      "address": "Strada Viitorului",
+      "lat": 44.4470195,
+      "lon": 26.1136718,
+      "source": "https://www.openstreetmap.org/node/4119279693",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4132672399",
+      "name": "Excel Dent",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu",
+      "lat": 44.3891134,
+      "lon": 26.1103189,
+      "source": "https://www.openstreetmap.org/node/4132672399",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4171860536",
+      "name": "Teddy Care",
+      "city": "Pitești",
+      "address": "Strada Smeurei 58",
+      "lat": 44.8550761,
+      "lon": 24.862345,
+      "source": "https://www.openstreetmap.org/node/4171860536",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4195666989",
+      "name": "Pastel Dent",
+      "city": "Timișoara",
+      "address": "Bulevardul Sudului 45",
+      "lat": 45.7317505,
+      "lon": 21.2476776,
+      "source": "https://www.openstreetmap.org/node/4195666989",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4209266192",
+      "name": "CMI Dr. Mihai Andrei Cațan",
+      "city": "București",
+      "address": "Strada Căpitan Gheorghe Preoțescu 6",
+      "lat": 44.4214544,
+      "lon": 26.096353,
+      "source": "https://www.openstreetmap.org/node/4209266192",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4255898991",
+      "name": "Blue Dental Clinic",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.167003,
+      "lon": 27.5756986,
+      "source": "https://www.openstreetmap.org/node/4255898991",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4260504156",
+      "name": "Dentrix Stomatologie",
+      "city": "Brașov",
+      "address": "Strada Olteț 6",
+      "lat": 45.665273,
+      "lon": 25.6069905,
+      "source": "https://www.openstreetmap.org/node/4260504156",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4260551060",
+      "name": "Dentrix",
+      "city": "Brașov",
+      "address": "Strada Egretei 16",
+      "lat": 45.6645874,
+      "lon": 25.55809,
+      "source": "https://www.openstreetmap.org/node/4260551060",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4305977350",
+      "name": "Cabinet stomatologic Sanexpert",
+      "city": "București",
+      "address": "",
+      "lat": 44.3870368,
+      "lon": 26.1166778,
+      "source": "https://www.openstreetmap.org/node/4305977350",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4307150993",
+      "name": "Cabinet Stomatologic Dr Marcu Liviu Marius",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1385283,
+      "lon": 27.5792287,
+      "source": "https://www.openstreetmap.org/node/4307150993",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4323138677",
+      "name": "Radiologie dentară",
+      "city": "București",
+      "address": "",
+      "lat": 44.4481254,
+      "lon": 26.124009,
+      "source": "https://www.openstreetmap.org/node/4323138677",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4340098891",
+      "name": "Dr. Virgil Koszegi Dental Studio",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7598378,
+      "lon": 21.2485493,
+      "source": "https://www.openstreetmap.org/node/4340098891",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4341332913",
+      "name": "Gandrabur Dent",
+      "city": "București",
+      "address": "Strada Sergent Nițu Vasile 53A",
+      "lat": 44.3876797,
+      "lon": 26.1131088,
+      "source": "https://www.openstreetmap.org/node/4341332913",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4342799492",
+      "name": "Dr. Moldoveanu Coralia-Mina",
+      "city": "Iași",
+      "address": "Strada Eternitate",
+      "lat": 47.1672689,
+      "lon": 27.5951076,
+      "source": "https://www.openstreetmap.org/node/4342799492",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4353586307",
+      "name": "Life Dental Spa Victoriei - Clinica Dentara Laser",
+      "city": "București",
+      "address": "Strada Frumoasă 42A",
+      "lat": 44.44865,
+      "lon": 26.0869046,
+      "source": "https://www.openstreetmap.org/node/4353586307",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4370305896",
+      "name": "Cabinet Stomatologic Deodent",
+      "city": "Timișoara",
+      "address": "Strada Versului, nr. 8, sc. A, ap. 1",
+      "lat": 45.7336123,
+      "lon": 21.2406222,
+      "source": "https://www.openstreetmap.org/node/4370305896",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4379426592",
+      "name": "Dr. Vladau Studio",
+      "city": "Brașov",
+      "address": "Strada Hărmanului 24",
+      "lat": 45.652485,
+      "lon": 25.6125824,
+      "source": "https://www.openstreetmap.org/node/4379426592",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4397493694",
+      "name": "DENTAPPLE",
+      "city": "Timișoara",
+      "address": "Calea Bogdăneștilor",
+      "lat": 45.7576551,
+      "lon": 21.2109639,
+      "source": "https://www.openstreetmap.org/node/4397493694",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4422913689",
+      "name": "Dr. Mohamad Ag Almuzain",
+      "city": "București",
+      "address": "Aleea Circului",
+      "lat": 44.4531997,
+      "lon": 26.1089145,
+      "source": "https://www.openstreetmap.org/node/4422913689",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4434318792",
+      "name": "SensoDento",
+      "city": "București",
+      "address": "Strada Dristorului 112",
+      "lat": 44.4203579,
+      "lon": 26.1391143,
+      "source": "https://www.openstreetmap.org/node/4434318792",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4434319190",
+      "name": "No Pain",
+      "city": "București",
+      "address": "Bulevardul Chișinău 75",
+      "lat": 44.4365859,
+      "lon": 26.1599778,
+      "source": "https://www.openstreetmap.org/node/4434319190",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4470940789",
+      "name": "Cabinet stomatologic, laborator",
+      "city": "București",
+      "address": "Strada Locotenent Victor Manu 71A",
+      "lat": 44.4374551,
+      "lon": 26.1419304,
+      "source": "https://www.openstreetmap.org/node/4470940789",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4475578536",
+      "name": "Clinică stomatologică, radiologie dentară",
+      "city": "București",
+      "address": "Șoseaua Berceni",
+      "lat": 44.3891298,
+      "lon": 26.1253294,
+      "source": "https://www.openstreetmap.org/node/4475578536",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4502812489",
+      "name": "Era Dent",
+      "city": "București",
+      "address": "Strada Locotenent Aviator Radu Beller 33",
+      "lat": 44.4639832,
+      "lon": 26.0953701,
+      "source": "https://www.openstreetmap.org/node/4502812489",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4620877287",
+      "name": "Chic Smile",
+      "city": "București",
+      "address": "",
+      "lat": 44.4248818,
+      "lon": 26.0177397,
+      "source": "https://www.openstreetmap.org/node/4620877287",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4672680390",
+      "name": "Dorobanti Dental clinic",
+      "city": "București",
+      "address": "Strada Muzeul Zambaccian 34",
+      "lat": 44.4605702,
+      "lon": 26.0936377,
+      "source": "https://www.openstreetmap.org/node/4672680390",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4695667491",
+      "name": "Oral Care",
+      "city": "București",
+      "address": "Bulevardul Eroii Sanitari 65",
+      "lat": 44.4340073,
+      "lon": 26.0705539,
+      "source": "https://www.openstreetmap.org/node/4695667491",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4774928422",
+      "name": "Karies Dent",
+      "city": "București",
+      "address": "Șoseaua Ștefan cel Mare 232",
+      "lat": 44.4509874,
+      "lon": 26.1216196,
+      "source": "https://www.openstreetmap.org/node/4774928422",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4818368652",
+      "name": "Implant & Esthetic Center",
+      "city": "București",
+      "address": "Strada Lujerului 50",
+      "lat": 44.430321,
+      "lon": 26.0323316,
+      "source": "https://www.openstreetmap.org/node/4818368652",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4890187665",
+      "name": "Spektra Dent",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu",
+      "lat": 44.3907992,
+      "lon": 26.1095477,
+      "source": "https://www.openstreetmap.org/node/4890187665",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4890280185",
+      "name": "Ava Clinique Stomatologie",
+      "city": "București",
+      "address": "Șoseaua Olteniței 87-99",
+      "lat": 44.393415,
+      "lon": 26.1228928,
+      "source": "https://www.openstreetmap.org/node/4890280185",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4890280186",
+      "name": "YTS Dental View - radiologie dentară",
+      "city": "București",
+      "address": "Șoseaua Olteniței 87-99",
+      "lat": 44.3933462,
+      "lon": 26.1228032,
+      "source": "https://www.openstreetmap.org/node/4890280186",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-4890442570",
+      "name": "Perfect Smyle",
+      "city": "București",
+      "address": "",
+      "lat": 44.3883133,
+      "lon": 26.1051274,
+      "source": "https://www.openstreetmap.org/node/4890442570",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5042322023",
+      "name": "UpDent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4329695,
+      "lon": 26.0338486,
+      "source": "https://www.openstreetmap.org/node/5042322023",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5063575678",
+      "name": "Alpha Dent",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7402937,
+      "lon": 21.2381656,
+      "source": "https://www.openstreetmap.org/node/5063575678",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5105402220",
+      "name": "Favorit Dental Clinic",
+      "city": "București",
+      "address": "Bulevardul Drumul Taberei 27",
+      "lat": 44.4229681,
+      "lon": 26.045673,
+      "source": "https://www.openstreetmap.org/node/5105402220",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5114880036",
+      "name": "Excel Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4575171,
+      "lon": 26.1058118,
+      "source": "https://www.openstreetmap.org/node/5114880036",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5115177766",
+      "name": "Smile Center",
+      "city": "București",
+      "address": "",
+      "lat": 44.4535483,
+      "lon": 26.1045585,
+      "source": "https://www.openstreetmap.org/node/5115177766",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5119114902",
+      "name": "iDentity",
+      "city": "București",
+      "address": "Șoseaua București-Ploiești 17",
+      "lat": 44.4916238,
+      "lon": 26.0788298,
+      "source": "https://www.openstreetmap.org/node/5119114902",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5168799239",
+      "name": "LLL Dental",
+      "city": "București",
+      "address": "",
+      "lat": 44.4458197,
+      "lon": 26.1221725,
+      "source": "https://www.openstreetmap.org/node/5168799239",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5174380488",
+      "name": "Cabinet stomatologic Dr. Aurora Paraschiv",
+      "city": "București",
+      "address": "Șoseaua Berceni 11",
+      "lat": 44.3907011,
+      "lon": 26.1246661,
+      "source": "https://www.openstreetmap.org/node/5174380488",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5207849399",
+      "name": "Clinica Stomatologică Smile Experts",
+      "city": "București",
+      "address": "",
+      "lat": 44.4658115,
+      "lon": 26.0905541,
+      "source": "https://www.openstreetmap.org/node/5207849399",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5212513955",
+      "name": "New Dental",
+      "city": "București",
+      "address": "Strada Pictor Daniel Rosenthal 41",
+      "lat": 44.4665738,
+      "lon": 26.0882588,
+      "source": "https://www.openstreetmap.org/node/5212513955",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5253609472",
+      "name": "Dent Estet",
+      "city": "București",
+      "address": "",
+      "lat": 44.4695486,
+      "lon": 26.0879319,
+      "source": "https://www.openstreetmap.org/node/5253609472",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5348741448",
+      "name": "Biodentarium",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7713394,
+      "lon": 21.2232918,
+      "source": "https://www.openstreetmap.org/node/5348741448",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5425460737",
+      "name": "EMMA DENTAL CARE",
+      "city": "București",
+      "address": "Bulevardul Basarabia 90",
+      "lat": 44.4328891,
+      "lon": 26.1510246,
+      "source": "https://www.openstreetmap.org/node/5425460737",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5548760096",
+      "name": "Q Med Radiologie",
+      "city": "București",
+      "address": "Strada Petrolului 2A",
+      "lat": 44.3881823,
+      "lon": 26.1082313,
+      "source": "https://www.openstreetmap.org/node/5548760096",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5550906912",
+      "name": "Dent Clinica Dentară",
+      "city": "București",
+      "address": "Bulevardul Dimitrie Cantemir 20",
+      "lat": 44.4176601,
+      "lon": 26.1039505,
+      "source": "https://www.openstreetmap.org/node/5550906912",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5579997520",
+      "name": "Omnia Dental",
+      "city": "București",
+      "address": "",
+      "lat": 44.4217298,
+      "lon": 26.1055746,
+      "source": "https://www.openstreetmap.org/node/5579997520",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5694525325",
+      "name": "Mall Dental",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7670637,
+      "lon": 21.2293238,
+      "source": "https://www.openstreetmap.org/node/5694525325",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5722816421",
+      "name": "Intermedica",
+      "city": "București",
+      "address": "Calea Vitan",
+      "lat": 44.4206297,
+      "lon": 26.1248968,
+      "source": "https://www.openstreetmap.org/node/5722816421",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5864909347",
+      "name": "Sanodent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6466681,
+      "lon": 25.5963086,
+      "source": "https://www.openstreetmap.org/node/5864909347",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5926488536",
+      "name": "Dr. Dan-Andrei Aldeș",
+      "city": "Constanța",
+      "address": "Strada Timișanei 61",
+      "lat": 44.1943074,
+      "lon": 28.6453535,
+      "source": "https://www.openstreetmap.org/node/5926488536",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5935692585",
+      "name": "Dentist-Tim",
+      "city": "Timișoara",
+      "address": "Strada Ion Heliade Rădulescu 9",
+      "lat": 45.7441774,
+      "lon": 21.2162224,
+      "source": "https://www.openstreetmap.org/node/5935692585",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5971142164",
+      "name": "Dent Cups",
+      "city": "București",
+      "address": "",
+      "lat": 44.4143226,
+      "lon": 26.1135916,
+      "source": "https://www.openstreetmap.org/node/5971142164",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-5995269699",
+      "name": "Onyssdent 2000",
+      "city": "București",
+      "address": "Strada Gârniței",
+      "lat": 44.3870208,
+      "lon": 26.1288416,
+      "source": "https://www.openstreetmap.org/node/5995269699",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6027209908",
+      "name": "CopouDent",
+      "city": "Iași",
+      "address": "Strada Oastei",
+      "lat": 47.1792103,
+      "lon": 27.5693957,
+      "source": "https://www.openstreetmap.org/node/6027209908",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6053537389",
+      "name": "Dentisan Denta",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 71",
+      "lat": 44.4335966,
+      "lon": 26.0134834,
+      "source": "https://www.openstreetmap.org/node/6053537389",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6053554486",
+      "name": "Dental Campus",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 69",
+      "lat": 44.4335458,
+      "lon": 26.0162219,
+      "source": "https://www.openstreetmap.org/node/6053554486",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6054061722",
+      "name": "Twin Dent",
+      "city": "București",
+      "address": "Calea 13 Septembrie 81",
+      "lat": 44.4248278,
+      "lon": 26.0801597,
+      "source": "https://www.openstreetmap.org/node/6054061722",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6210177889",
+      "name": "Denta Clinica",
+      "city": "București",
+      "address": "",
+      "lat": 44.4513821,
+      "lon": 26.1223593,
+      "source": "https://www.openstreetmap.org/node/6210177889",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6231288029",
+      "name": "Biodental Clinic",
+      "city": "București",
+      "address": "Splaiul Independenței 2H",
+      "lat": 44.4298021,
+      "lon": 26.0981956,
+      "source": "https://www.openstreetmap.org/node/6231288029",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6237011306",
+      "name": "Smilemed",
+      "city": "București",
+      "address": "Strada Doctor Joseph Lister 15",
+      "lat": 44.4323333,
+      "lon": 26.0767616,
+      "source": "https://www.openstreetmap.org/node/6237011306",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6276348387",
+      "name": "Natasha Nina Marin",
+      "city": "Constanța",
+      "address": "Strada George Enescu 26",
+      "lat": 44.1784343,
+      "lon": 28.6447822,
+      "source": "https://www.openstreetmap.org/node/6276348387",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6300805150",
+      "name": "Dental Corner",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7293785,
+      "lon": 21.2274778,
+      "source": "https://www.openstreetmap.org/node/6300805150",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6320945546",
+      "name": "Clinica de stomatologie Dr. Laufer",
+      "city": "București",
+      "address": "Drumul Pădurea Neagră 24",
+      "lat": 44.5325755,
+      "lon": 26.0979959,
+      "source": "https://www.openstreetmap.org/node/6320945546",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6330514627",
+      "name": "Onufriciuc Sorin",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.143748,
+      "lon": 27.5769033,
+      "source": "https://www.openstreetmap.org/node/6330514627",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6330547694",
+      "name": "RASTOMED",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1382755,
+      "lon": 27.5765093,
+      "source": "https://www.openstreetmap.org/node/6330547694",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6389495575",
+      "name": "Dr. Bâldea Dental Clinic",
+      "city": "Timișoara",
+      "address": "Strada Liniștei 5",
+      "lat": 45.72329,
+      "lon": 21.3011537,
+      "source": "https://www.openstreetmap.org/node/6389495575",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6472846939",
+      "name": "Alp Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6509762,
+      "lon": 25.607506,
+      "source": "https://www.openstreetmap.org/node/6472846939",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6513700354",
+      "name": "Dental Pallace",
+      "city": "București",
+      "address": "Bulevardul General Gheorghe Magheru 43",
+      "lat": 44.446253,
+      "lon": 26.0968388,
+      "source": "https://www.openstreetmap.org/node/6513700354",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6542387077",
+      "name": "Michelangelo",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6363744,
+      "lon": 25.621929,
+      "source": "https://www.openstreetmap.org/node/6542387077",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6614650194",
+      "name": "Dental Alex",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6461194,
+      "lon": 25.6193929,
+      "source": "https://www.openstreetmap.org/node/6614650194",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6633095347",
+      "name": "AliDent",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.164912,
+      "lon": 27.5615149,
+      "source": "https://www.openstreetmap.org/node/6633095347",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6643478522",
+      "name": "Atelierul de zâmbete",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7370996,
+      "lon": 21.2488806,
+      "source": "https://www.openstreetmap.org/node/6643478522",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6682097463",
+      "name": "Camand Stom",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1618593,
+      "lon": 27.568369,
+      "source": "https://www.openstreetmap.org/node/6682097463",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6819965739",
+      "name": "Ortho Institute",
+      "city": "București",
+      "address": "",
+      "lat": 44.455983,
+      "lon": 26.0942924,
+      "source": "https://www.openstreetmap.org/node/6819965739",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6879839633",
+      "name": "Dent Plus",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 69",
+      "lat": 44.433549,
+      "lon": 26.0163822,
+      "source": "https://www.openstreetmap.org/node/6879839633",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-6925079092",
+      "name": "C.M.I Rusu A. Elena",
+      "city": "Constanța",
+      "address": "Strada Adamclisi 2",
+      "lat": 44.2033535,
+      "lon": 28.6268272,
+      "source": "https://www.openstreetmap.org/node/6925079092",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7016341079",
+      "name": "Centrul medical Ortokinetic",
+      "city": "București",
+      "address": "",
+      "lat": 44.412993,
+      "lon": 26.1144902,
+      "source": "https://www.openstreetmap.org/node/7016341079",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7038758299",
+      "name": "Implant Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4610231,
+      "lon": 26.0998507,
+      "source": "https://www.openstreetmap.org/node/7038758299",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7160001393",
+      "name": "Imperial Dent Clinic",
+      "city": "Timișoara",
+      "address": "Strada Arieș 5",
+      "lat": 45.743204,
+      "lon": 21.2375408,
+      "source": "https://www.openstreetmap.org/node/7160001393",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7160001395",
+      "name": "Centru de medicină dentară dr. Tăpălagă Gianina",
+      "city": "Timișoara",
+      "address": "Strada Arieș 3",
+      "lat": 45.7433369,
+      "lon": 21.237463,
+      "source": "https://www.openstreetmap.org/node/7160001395",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7160005714",
+      "name": "Dental Point Clinic",
+      "city": "Timișoara",
+      "address": "Calea Martirilor 1989 5",
+      "lat": 45.7399376,
+      "lon": 21.2386545,
+      "source": "https://www.openstreetmap.org/node/7160005714",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7176838285",
+      "name": "Dr. Liliana Panfil",
+      "city": "Iași",
+      "address": "Strada General Henri Mathias Berthelot",
+      "lat": 47.1740833,
+      "lon": 27.5759684,
+      "source": "https://www.openstreetmap.org/node/7176838285",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7214053711",
+      "name": "Dr. Cristina Davidean",
+      "city": "Timișoara",
+      "address": "Strada Piatra Craiului 3",
+      "lat": 45.7530108,
+      "lon": 21.224147,
+      "source": "https://www.openstreetmap.org/node/7214053711",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7216196077",
+      "name": "Serviciul de asistență medicală școlară - Centrul stomatologic pentru elevi",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7553258,
+      "lon": 21.2290256,
+      "source": "https://www.openstreetmap.org/node/7216196077",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7296719726",
+      "name": "Dentology",
+      "city": "București",
+      "address": "Șoseaua Virtuții 13",
+      "lat": 44.4395572,
+      "lon": 26.0349508,
+      "source": "https://www.openstreetmap.org/node/7296719726",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7614908251",
+      "name": "Laser Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.3916587,
+      "lon": 26.1270646,
+      "source": "https://www.openstreetmap.org/node/7614908251",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7811968281",
+      "name": "Cabinet Stomatologic Dr. Taerel",
+      "city": "București",
+      "address": "Intrarea Cuza Voda 2",
+      "lat": 44.4536912,
+      "lon": 26.1816544,
+      "source": "https://www.openstreetmap.org/node/7811968281",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-7902296391",
+      "name": "Zircomed Dental",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1778101,
+      "lon": 28.6103734,
+      "source": "https://www.openstreetmap.org/node/7902296391",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8026539582",
+      "name": "Q-Dent",
+      "city": "București",
+      "address": "Bulevardul Ion Mihalache 329",
+      "lat": 44.4698924,
+      "lon": 26.0554557,
+      "source": "https://www.openstreetmap.org/node/8026539582",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8026543707",
+      "name": "Soladent",
+      "city": "București",
+      "address": "Bulevardul Ion Mihalache 150",
+      "lat": 44.4679542,
+      "lon": 26.0627595,
+      "source": "https://www.openstreetmap.org/node/8026543707",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8026546047",
+      "name": "Dental Wizz",
+      "city": "București",
+      "address": "",
+      "lat": 44.4700631,
+      "lon": 26.0571911,
+      "source": "https://www.openstreetmap.org/node/8026546047",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8033206634",
+      "name": "Domenii Dental Clinic",
+      "city": "București",
+      "address": "Strada Dumitru Zosima 86",
+      "lat": 44.4645673,
+      "lon": 26.068227,
+      "source": "https://www.openstreetmap.org/node/8033206634",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8142502038",
+      "name": "Biodent",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1943443,
+      "lon": 28.6320295,
+      "source": "https://www.openstreetmap.org/node/8142502038",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8210476378",
+      "name": "Corident",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1686404,
+      "lon": 27.5798935,
+      "source": "https://www.openstreetmap.org/node/8210476378",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8244726591",
+      "name": "Dr. Alina Botezat",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1932961,
+      "lon": 28.6394675,
+      "source": "https://www.openstreetmap.org/node/8244726591",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8251031767",
+      "name": "DOLCE DENTA",
+      "city": "Constanța",
+      "address": "Bulevardul I. C. Brătianu 60",
+      "lat": 44.1717408,
+      "lon": 28.6197969,
+      "source": "https://www.openstreetmap.org/node/8251031767",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8290432794",
+      "name": "tudent",
+      "city": "Constanța",
+      "address": "Strada Crișana 2",
+      "lat": 44.1944495,
+      "lon": 28.6491103,
+      "source": "https://www.openstreetmap.org/node/8290432794",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8290498976",
+      "name": "ToldiMED Dental Center",
+      "city": "Constanța",
+      "address": "Bulevardul Mamaia 222",
+      "lat": 44.2028067,
+      "lon": 28.6456531,
+      "source": "https://www.openstreetmap.org/node/8290498976",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8440455117",
+      "name": "Paro Dent",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1764768,
+      "lon": 28.6109009,
+      "source": "https://www.openstreetmap.org/node/8440455117",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8655177320",
+      "name": "Dent Art",
+      "city": "București",
+      "address": "",
+      "lat": 44.4155716,
+      "lon": 26.1040489,
+      "source": "https://www.openstreetmap.org/node/8655177320",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8900374310",
+      "name": "Dental Alex",
+      "city": "Brașov",
+      "address": "Strada Prunului 39",
+      "lat": 45.622591,
+      "lon": 25.635421,
+      "source": "https://www.openstreetmap.org/node/8900374310",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-8992519519",
+      "name": "cabinet stomatologic dr. Emma Pencu",
+      "city": "Craiova",
+      "address": "",
+      "lat": 44.317001,
+      "lon": 23.8094711,
+      "source": "https://www.openstreetmap.org/node/8992519519",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9016620155",
+      "name": "Good Vibes Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.3820837,
+      "lon": 26.1159069,
+      "source": "https://www.openstreetmap.org/node/9016620155",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9016681899",
+      "name": "Stomatologie dr. Miroiu Gabriela",
+      "city": "București",
+      "address": "",
+      "lat": 44.3844516,
+      "lon": 26.1157914,
+      "source": "https://www.openstreetmap.org/node/9016681899",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9131565976",
+      "name": "Dentist Dr. Aristide Dan",
+      "city": "București",
+      "address": "",
+      "lat": 44.4433491,
+      "lon": 26.0864098,
+      "source": "https://www.openstreetmap.org/node/9131565976",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9197426042",
+      "name": "Clasic Dent",
+      "city": "Brașov",
+      "address": "Bulevardul Saturn 12",
+      "lat": 45.6472023,
+      "lon": 25.628326,
+      "source": "https://www.openstreetmap.org/node/9197426042",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9212281594",
+      "name": "5Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.3983594,
+      "lon": 26.1104225,
+      "source": "https://www.openstreetmap.org/node/9212281594",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9232523600",
+      "name": "Dr. Mihai Irina",
+      "city": "Constanța",
+      "address": "Strada Pictor Nicolae Grigorescu 55",
+      "lat": 44.1969442,
+      "lon": 28.6344722,
+      "source": "https://www.openstreetmap.org/node/9232523600",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9399607708",
+      "name": "Dr. Chirițescu Mihaela",
+      "city": "București",
+      "address": "",
+      "lat": 44.4183648,
+      "lon": 26.0049203,
+      "source": "https://www.openstreetmap.org/node/9399607708",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9526779359",
+      "name": "Clinica Dr. M",
+      "city": "Craiova",
+      "address": "Strada Păstorului 18",
+      "lat": 44.322704,
+      "lon": 23.8155824,
+      "source": "https://www.openstreetmap.org/node/9526779359",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9626674502",
+      "name": "Dental32- Stomatologie Copii si Adulti",
+      "city": "Craiova",
+      "address": "Strada Împăratul Traian 10",
+      "lat": 44.3167901,
+      "lon": 23.802621,
+      "source": "https://www.openstreetmap.org/node/9626674502",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9711519978",
+      "name": "dentID",
+      "city": "Iași",
+      "address": "Șoseaua Arcu 9",
+      "lat": 47.1679552,
+      "lon": 27.5722289,
+      "source": "https://www.openstreetmap.org/node/9711519978",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9717522069",
+      "name": "Dentist Who",
+      "city": "București",
+      "address": "Șoseaua Ștefan cel Mare 39",
+      "lat": 44.4506078,
+      "lon": 26.12379,
+      "source": "https://www.openstreetmap.org/node/9717522069",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9735808244",
+      "name": "Verodent",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7755267,
+      "lon": 21.2374748,
+      "source": "https://www.openstreetmap.org/node/9735808244",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9836492999",
+      "name": "Stomacare",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1657962,
+      "lon": 27.5587686,
+      "source": "https://www.openstreetmap.org/node/9836492999",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9843242562",
+      "name": "Medident",
+      "city": "București",
+      "address": "",
+      "lat": 44.4308612,
+      "lon": 26.1081128,
+      "source": "https://www.openstreetmap.org/node/9843242562",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9843258625",
+      "name": "Complet Dental",
+      "city": "București",
+      "address": "Strada Matei Basarab",
+      "lat": 44.4306332,
+      "lon": 26.1101467,
+      "source": "https://www.openstreetmap.org/node/9843258625",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9843287090",
+      "name": "Columna Dental Clinic",
+      "city": "București",
+      "address": "",
+      "lat": 44.4307434,
+      "lon": 26.1119882,
+      "source": "https://www.openstreetmap.org/node/9843287090",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9917151865",
+      "name": "Dental Medical",
+      "city": "București",
+      "address": "Bulevardul Ion Ionescu de la Brad 5",
+      "lat": 44.4968828,
+      "lon": 26.0745476,
+      "source": "https://www.openstreetmap.org/node/9917151865",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9930968374",
+      "name": "SmileLab",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.632849,
+      "lon": 25.6056363,
+      "source": "https://www.openstreetmap.org/node/9930968374",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9942780671",
+      "name": "Identica",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1719861,
+      "lon": 27.5582492,
+      "source": "https://www.openstreetmap.org/node/9942780671",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9943494835",
+      "name": "FM Dental Clinic",
+      "city": "București",
+      "address": "Șoseaua Banatului 14",
+      "lat": 44.502526,
+      "lon": 25.9913479,
+      "source": "https://www.openstreetmap.org/node/9943494835",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958753709",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7403359,
+      "lon": 21.2354457,
+      "source": "https://www.openstreetmap.org/node/9958753709",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958777752",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1574396,
+      "lon": 27.6230316,
+      "source": "https://www.openstreetmap.org/node/9958777752",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958778180",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6450225,
+      "lon": 25.5974145,
+      "source": "https://www.openstreetmap.org/node/9958778180",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958794658",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1841764,
+      "lon": 28.6393145,
+      "source": "https://www.openstreetmap.org/node/9958794658",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958795700",
+      "name": "Regina Maria Dental Clinics",
+      "city": "București",
+      "address": "Strada Nicolae G. Caramfil 41",
+      "lat": 44.4794224,
+      "lon": 26.0922455,
+      "source": "https://www.openstreetmap.org/node/9958795700",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958795701",
+      "name": "Regina Maria Dental Clinics",
+      "city": "București",
+      "address": "",
+      "lat": 44.3986837,
+      "lon": 26.1434242,
+      "source": "https://www.openstreetmap.org/node/9958795701",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958807696",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Pitești",
+      "address": "",
+      "lat": 44.8541062,
+      "lon": 24.8662716,
+      "source": "https://www.openstreetmap.org/node/9958807696",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9958811424",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Craiova",
+      "address": "",
+      "lat": 44.3169733,
+      "lon": 23.8026684,
+      "source": "https://www.openstreetmap.org/node/9958811424",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9998922748",
+      "name": "M Dental",
+      "city": "București",
+      "address": "",
+      "lat": 44.4174372,
+      "lon": 26.1039397,
+      "source": "https://www.openstreetmap.org/node/9998922748",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-9999021742",
+      "name": "DentaLife",
+      "city": "București",
+      "address": "",
+      "lat": 44.4250859,
+      "lon": 26.1048441,
+      "source": "https://www.openstreetmap.org/node/9999021742",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10111319246",
+      "name": "Dr. Stoicescu Iuliana",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1669046,
+      "lon": 28.6359883,
+      "source": "https://www.openstreetmap.org/node/10111319246",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10135285072",
+      "name": "Glamour Dentexpert",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7698626,
+      "lon": 21.2407444,
+      "source": "https://www.openstreetmap.org/node/10135285072",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10168955382",
+      "name": "New Dent",
+      "city": "București",
+      "address": "Bulevardul Bucureștii Noi 50A",
+      "lat": 44.4807075,
+      "lon": 26.0439469,
+      "source": "https://www.openstreetmap.org/node/10168955382",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10182384626",
+      "name": "YTS Dental View",
+      "city": "București",
+      "address": "Bulevardul Bucureștii Noi 53",
+      "lat": 44.4836211,
+      "lon": 26.0399776,
+      "source": "https://www.openstreetmap.org/node/10182384626",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10209533723",
+      "name": "W&H Dent",
+      "city": "Craiova",
+      "address": "",
+      "lat": 44.3145689,
+      "lon": 23.8334468,
+      "source": "https://www.openstreetmap.org/node/10209533723",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10210369418",
+      "name": "DigiRX - radiologie dentară",
+      "city": "București",
+      "address": "Șoseaua Mihai Bravu",
+      "lat": 44.4451733,
+      "lon": 26.1277646,
+      "source": "https://www.openstreetmap.org/node/10210369418",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10538980782",
+      "name": "Dr. Maciu Diana",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.771974,
+      "lon": 21.2348731,
+      "source": "https://www.openstreetmap.org/node/10538980782",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10539063019",
+      "name": "Premier Dental",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7738299,
+      "lon": 21.2278202,
+      "source": "https://www.openstreetmap.org/node/10539063019",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10576230744",
+      "name": "Neoclinique Nord",
+      "city": "București",
+      "address": "Șoseaua București-Ploiești 89A",
+      "lat": 44.5084284,
+      "lon": 26.0810982,
+      "source": "https://www.openstreetmap.org/node/10576230744",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10618572800",
+      "name": "Implantodent Constanța",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.177561,
+      "lon": 28.6412007,
+      "source": "https://www.openstreetmap.org/node/10618572800",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10678176406",
+      "name": "Dr. Victor",
+      "city": "București",
+      "address": "",
+      "lat": 44.4880855,
+      "lon": 26.0510418,
+      "source": "https://www.openstreetmap.org/node/10678176406",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10681181905",
+      "name": "Catri Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4526652,
+      "lon": 26.1050222,
+      "source": "https://www.openstreetmap.org/node/10681181905",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10682736394",
+      "name": "BeautySmile",
+      "city": "București",
+      "address": "",
+      "lat": 44.4225918,
+      "lon": 26.0716755,
+      "source": "https://www.openstreetmap.org/node/10682736394",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10697897715",
+      "name": "Clinica Dr. Andrei Capră",
+      "city": "București",
+      "address": "Intrarea Vlad Județul 62",
+      "lat": 44.4228463,
+      "lon": 26.1304532,
+      "source": "https://www.openstreetmap.org/node/10697897715",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10736968950",
+      "name": "Albi Dent",
+      "city": "București",
+      "address": "Calea Ferentari 23",
+      "lat": 44.4079056,
+      "lon": 26.0787057,
+      "source": "https://www.openstreetmap.org/node/10736968950",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10743323643",
+      "name": "Clever Dental",
+      "city": "București",
+      "address": "Strada Jiului 17",
+      "lat": 44.4837543,
+      "lon": 26.042543,
+      "source": "https://www.openstreetmap.org/node/10743323643",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10769049803",
+      "name": "Ciso Medical",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 14",
+      "lat": 44.4345332,
+      "lon": 26.0388397,
+      "source": "https://www.openstreetmap.org/node/10769049803",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10792282418",
+      "name": "Regina Maria Dental Clinics",
+      "city": "București",
+      "address": "Piața Alba Iulia 3",
+      "lat": 44.4259027,
+      "lon": 26.1302825,
+      "source": "https://www.openstreetmap.org/node/10792282418",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10936678889",
+      "name": "DentalClinica",
+      "city": "București",
+      "address": "",
+      "lat": 44.4373622,
+      "lon": 26.1337937,
+      "source": "https://www.openstreetmap.org/node/10936678889",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10951647273",
+      "name": "Dental As",
+      "city": "București",
+      "address": "Șoseaua Nicolae Titulescu 3",
+      "lat": 44.451802,
+      "lon": 26.08253,
+      "source": "https://www.openstreetmap.org/node/10951647273",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-10979153221",
+      "name": "Cabinet Stomatologic Svecla Marcela",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7641625,
+      "lon": 21.2598699,
+      "source": "https://www.openstreetmap.org/node/10979153221",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11135970145",
+      "name": "Adenta",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7644441,
+      "lon": 21.2604647,
+      "source": "https://www.openstreetmap.org/node/11135970145",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11135970149",
+      "name": "Dentomania",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7631942,
+      "lon": 21.2604573,
+      "source": "https://www.openstreetmap.org/node/11135970149",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11222883619",
+      "name": "Happy Clinic",
+      "city": "București",
+      "address": "",
+      "lat": 44.4796246,
+      "lon": 26.0956645,
+      "source": "https://www.openstreetmap.org/node/11222883619",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11222883627",
+      "name": "Mident Style",
+      "city": "București",
+      "address": "",
+      "lat": 44.4846432,
+      "lon": 26.0907487,
+      "source": "https://www.openstreetmap.org/node/11222883627",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11235299431",
+      "name": "Royal Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6769652,
+      "lon": 25.6126341,
+      "source": "https://www.openstreetmap.org/node/11235299431",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11250523133",
+      "name": "@dental.com",
+      "city": "București",
+      "address": "",
+      "lat": 44.430143,
+      "lon": 26.1397813,
+      "source": "https://www.openstreetmap.org/node/11250523133",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11252430881",
+      "name": "Visi Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.431504,
+      "lon": 26.137467,
+      "source": "https://www.openstreetmap.org/node/11252430881",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11267274266",
+      "name": "Flower Dent",
+      "city": "Constanța",
+      "address": "Bulevardul Tomis 218",
+      "lat": 44.1921796,
+      "lon": 28.6392654,
+      "source": "https://www.openstreetmap.org/node/11267274266",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11268886876",
+      "name": "C.M.I. de Medicină dentară Dr. Gavril Elena",
+      "city": "Brașov",
+      "address": "Strada Nicolae Labiș 9B",
+      "lat": 45.6789792,
+      "lon": 25.6096628,
+      "source": "https://www.openstreetmap.org/node/11268886876",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11337818133",
+      "name": "Smile Up",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6748124,
+      "lon": 25.6110562,
+      "source": "https://www.openstreetmap.org/node/11337818133",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11337818147",
+      "name": "Unident",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6725301,
+      "lon": 25.6110597,
+      "source": "https://www.openstreetmap.org/node/11337818147",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11371604070",
+      "name": "Dent Estet 4 Kids",
+      "city": "București",
+      "address": "",
+      "lat": 44.4684496,
+      "lon": 26.0696689,
+      "source": "https://www.openstreetmap.org/node/11371604070",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11377630425",
+      "name": "Modent Concept",
+      "city": "București",
+      "address": "",
+      "lat": 44.4112549,
+      "lon": 26.0066503,
+      "source": "https://www.openstreetmap.org/node/11377630425",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11469047869",
+      "name": "Sanadent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4472222,
+      "lon": 26.128572,
+      "source": "https://www.openstreetmap.org/node/11469047869",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11472519469",
+      "name": "Ino Dental",
+      "city": "București",
+      "address": "",
+      "lat": 44.4471125,
+      "lon": 26.1331938,
+      "source": "https://www.openstreetmap.org/node/11472519469",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11573016846",
+      "name": "Simetria",
+      "city": "București",
+      "address": "",
+      "lat": 44.4654308,
+      "lon": 26.1030255,
+      "source": "https://www.openstreetmap.org/node/11573016846",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11601704712",
+      "name": "Clinica Sociala de Stomatologie Sf. Ioan",
+      "city": "București",
+      "address": "",
+      "lat": 44.4532448,
+      "lon": 26.0887129,
+      "source": "https://www.openstreetmap.org/node/11601704712",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11630102974",
+      "name": "Dental Harmony",
+      "city": "București",
+      "address": "",
+      "lat": 44.4531093,
+      "lon": 26.108462,
+      "source": "https://www.openstreetmap.org/node/11630102974",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11653857586",
+      "name": "C.M.I. Stomatologic Dr. Vasarhelyi Andrei-Traian",
+      "city": "Brașov",
+      "address": "Strada Carpaților 13",
+      "lat": 45.6444815,
+      "lon": 25.6184818,
+      "source": "https://www.openstreetmap.org/node/11653857586",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11727115795",
+      "name": "Dr. Ardeleanu",
+      "city": "București",
+      "address": "Strada Progresului 1",
+      "lat": 44.4266314,
+      "lon": 26.0632594,
+      "source": "https://www.openstreetmap.org/node/11727115795",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11780207769",
+      "name": "Dent Park",
+      "city": "București",
+      "address": "",
+      "lat": 44.4341206,
+      "lon": 26.0749667,
+      "source": "https://www.openstreetmap.org/node/11780207769",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11793072270",
+      "name": "Dentarbre Dental Clinic",
+      "city": "București",
+      "address": "Șoseaua Colentina 16",
+      "lat": 44.4581713,
+      "lon": 26.131593,
+      "source": "https://www.openstreetmap.org/node/11793072270",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11884051167",
+      "name": "Dent Expert",
+      "city": "București",
+      "address": "",
+      "lat": 44.3930873,
+      "lon": 26.110863,
+      "source": "https://www.openstreetmap.org/node/11884051167",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11917782832",
+      "name": "GH Dent",
+      "city": "Brașov",
+      "address": "Strada Uranus 5",
+      "lat": 45.6421416,
+      "lon": 25.6272306,
+      "source": "https://www.openstreetmap.org/node/11917782832",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11926947101",
+      "name": "Dr Ivan Marcela Cabinet Stomatologic",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6506535,
+      "lon": 25.6042147,
+      "source": "https://www.openstreetmap.org/node/11926947101",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11928211354",
+      "name": "DentalMed",
+      "city": "București",
+      "address": "",
+      "lat": 44.4658149,
+      "lon": 26.0877861,
+      "source": "https://www.openstreetmap.org/node/11928211354",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11928802311",
+      "name": "White Dentistry",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.642811,
+      "lon": 25.6204989,
+      "source": "https://www.openstreetmap.org/node/11928802311",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11928886729",
+      "name": "Kron Dental Clinic",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6451459,
+      "lon": 25.6304891,
+      "source": "https://www.openstreetmap.org/node/11928886729",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11929170248",
+      "name": "Viziodent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6524049,
+      "lon": 25.6092223,
+      "source": "https://www.openstreetmap.org/node/11929170248",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11929170251",
+      "name": "Medimvest",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6539592,
+      "lon": 25.6107424,
+      "source": "https://www.openstreetmap.org/node/11929170251",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11929632716",
+      "name": "Dental West",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6516215,
+      "lon": 25.614679,
+      "source": "https://www.openstreetmap.org/node/11929632716",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11952018345",
+      "name": "Dr. Corina Bașceauș",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6610144,
+      "lon": 25.6080571,
+      "source": "https://www.openstreetmap.org/node/11952018345",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11952133832",
+      "name": "Happy Smile",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6461613,
+      "lon": 25.600425,
+      "source": "https://www.openstreetmap.org/node/11952133832",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-11958177009",
+      "name": "ConfiDent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6524878,
+      "lon": 25.615957,
+      "source": "https://www.openstreetmap.org/node/11958177009",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12010558625",
+      "name": "Cosdent",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7623769,
+      "lon": 21.2602609,
+      "source": "https://www.openstreetmap.org/node/12010558625",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12040378630",
+      "name": "Abra Dent",
+      "city": "București",
+      "address": "Strada Mărțișor",
+      "lat": 44.3978648,
+      "lon": 26.1162887,
+      "source": "https://www.openstreetmap.org/node/12040378630",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12042045634",
+      "name": "Medic Dentist Dobrescu",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6497825,
+      "lon": 25.612109,
+      "source": "https://www.openstreetmap.org/node/12042045634",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12042045637",
+      "name": "Centru Stomatologic Johansson",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6503763,
+      "lon": 25.6118017,
+      "source": "https://www.openstreetmap.org/node/12042045637",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12042408788",
+      "name": "Vera Med",
+      "city": "București",
+      "address": "Strada Moinești 2",
+      "lat": 44.4330778,
+      "lon": 26.0198617,
+      "source": "https://www.openstreetmap.org/node/12042408788",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12042408794",
+      "name": "Dr. Radutiu Bogdan",
+      "city": "București",
+      "address": "Strada Moinești 8",
+      "lat": 44.4321178,
+      "lon": 26.0189744,
+      "source": "https://www.openstreetmap.org/node/12042408794",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12042408796",
+      "name": "Zambet Dent",
+      "city": "București",
+      "address": "Strada Moinești 8",
+      "lat": 44.4321849,
+      "lon": 26.0190314,
+      "source": "https://www.openstreetmap.org/node/12042408796",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12042408797",
+      "name": "Dr. Mihaela Camelia Bondoc",
+      "city": "București",
+      "address": "Strada Moinești 8",
+      "lat": 44.4323155,
+      "lon": 26.0191426,
+      "source": "https://www.openstreetmap.org/node/12042408797",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12057549642",
+      "name": "AleDent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4367522,
+      "lon": 26.0341716,
+      "source": "https://www.openstreetmap.org/node/12057549642",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12057549651",
+      "name": "Stomatologie SkyDent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4381367,
+      "lon": 26.0323046,
+      "source": "https://www.openstreetmap.org/node/12057549651",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12064862182",
+      "name": "Diamond Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6182596,
+      "lon": 25.6371143,
+      "source": "https://www.openstreetmap.org/node/12064862182",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12066482673",
+      "name": "Dental C",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6438336,
+      "lon": 25.6218883,
+      "source": "https://www.openstreetmap.org/node/12066482673",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12075967109",
+      "name": "Clinica Implant Eladent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4943955,
+      "lon": 26.0307909,
+      "source": "https://www.openstreetmap.org/node/12075967109",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12086831241",
+      "name": "Dental Elite",
+      "city": "Brașov",
+      "address": "Strada Mihai Viteazul 22",
+      "lat": 45.653287,
+      "lon": 25.6017695,
+      "source": "https://www.openstreetmap.org/node/12086831241",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12128443366",
+      "name": "Advanced Dentistry",
+      "city": "București",
+      "address": "",
+      "lat": 44.4240981,
+      "lon": 26.0912911,
+      "source": "https://www.openstreetmap.org/node/12128443366",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12132351081",
+      "name": "Eurosmile",
+      "city": "București",
+      "address": "Drumul Valea Doftanei 121-125",
+      "lat": 44.417924,
+      "lon": 26.0028516,
+      "source": "https://www.openstreetmap.org/node/12132351081",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12134264660",
+      "name": "Dr. Geanta Daniela",
+      "city": "București",
+      "address": "Bulevardul Timișoara 101P",
+      "lat": 44.4189364,
+      "lon": 26.0000356,
+      "source": "https://www.openstreetmap.org/node/12134264660",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12137134304",
+      "name": "Unique Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6420079,
+      "lon": 25.6236254,
+      "source": "https://www.openstreetmap.org/node/12137134304",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12153938103",
+      "name": "Dentago",
+      "city": "București",
+      "address": "Bulevardul Timișoara 17B",
+      "lat": 44.4281555,
+      "lon": 26.0507175,
+      "source": "https://www.openstreetmap.org/node/12153938103",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12153938105",
+      "name": "A2 Dental",
+      "city": "București",
+      "address": "Bulevardul Timișoara 19",
+      "lat": 44.4280136,
+      "lon": 26.0490832,
+      "source": "https://www.openstreetmap.org/node/12153938105",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12167982587",
+      "name": "Laser Dent Medical",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.171784,
+      "lon": 27.5601675,
+      "source": "https://www.openstreetmap.org/node/12167982587",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12196791051",
+      "name": "Nicodent",
+      "city": "București",
+      "address": "Strada Serg. Alexandru Cutieru 25A",
+      "lat": 44.4300162,
+      "lon": 26.037396,
+      "source": "https://www.openstreetmap.org/node/12196791051",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12214811165",
+      "name": "Stephanie's Dental Clinic",
+      "city": "București",
+      "address": "Strada Poiana Câmpina 1",
+      "lat": 44.4277501,
+      "lon": 26.0539554,
+      "source": "https://www.openstreetmap.org/node/12214811165",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12214811169",
+      "name": "Orizont Dental Clinic",
+      "city": "București",
+      "address": "Strada Mihaela Ruxandra Marcu 4",
+      "lat": 44.4271874,
+      "lon": 26.0521207,
+      "source": "https://www.openstreetmap.org/node/12214811169",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12214811170",
+      "name": "Dr. Roșca",
+      "city": "București",
+      "address": "Drumul Taberei 14",
+      "lat": 44.4261423,
+      "lon": 26.0533239,
+      "source": "https://www.openstreetmap.org/node/12214811170",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12214811174",
+      "name": "Dentaimplant",
+      "city": "București",
+      "address": "Strada Mihaela Ruxandra Marcu 2",
+      "lat": 44.4259232,
+      "lon": 26.0524381,
+      "source": "https://www.openstreetmap.org/node/12214811174",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12214811180",
+      "name": "Bereș Dent",
+      "city": "București",
+      "address": "Drumul Taberei 20",
+      "lat": 44.4253421,
+      "lon": 26.0490646,
+      "source": "https://www.openstreetmap.org/node/12214811180",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12300368242",
+      "name": "Sanus Dentes",
+      "city": "București",
+      "address": "Bulevardul Gheorghe Duca 10-22",
+      "lat": 44.4487338,
+      "lon": 26.0775052,
+      "source": "https://www.openstreetmap.org/node/12300368242",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12313916136",
+      "name": "MeliDent",
+      "city": "Brașov",
+      "address": "Strada 13 Decembrie 90",
+      "lat": 45.6614555,
+      "lon": 25.6081986,
+      "source": "https://www.openstreetmap.org/node/12313916136",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12318869854",
+      "name": "Lyrdent",
+      "city": "București",
+      "address": "Șoseaua Orhideelor 19",
+      "lat": 44.4464325,
+      "lon": 26.0594517,
+      "source": "https://www.openstreetmap.org/node/12318869854",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12320402684",
+      "name": "Barbu Dental Clinic",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 6R C4",
+      "lat": 44.435553,
+      "lon": 26.0495353,
+      "source": "https://www.openstreetmap.org/node/12320402684",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12320402685",
+      "name": "Clinica Victoria",
+      "city": "București",
+      "address": "Bulevardul Doina Cornea 4",
+      "lat": 44.4357192,
+      "lon": 26.0540934,
+      "source": "https://www.openstreetmap.org/node/12320402685",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12323225520",
+      "name": "Regina Maria",
+      "city": "București",
+      "address": "Bulevardul Theodor Pallady 49A",
+      "lat": 44.4080795,
+      "lon": 26.1940672,
+      "source": "https://www.openstreetmap.org/node/12323225520",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12324393254",
+      "name": "Princess Cabinet",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 69",
+      "lat": 44.4336837,
+      "lon": 26.0179767,
+      "source": "https://www.openstreetmap.org/node/12324393254",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12324393268",
+      "name": "Pars Dent",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 166",
+      "lat": 44.4341935,
+      "lon": 26.0153314,
+      "source": "https://www.openstreetmap.org/node/12324393268",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12324393272",
+      "name": "Clinica Dentara Militari",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 71",
+      "lat": 44.4336463,
+      "lon": 26.0147198,
+      "source": "https://www.openstreetmap.org/node/12324393272",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12324393278",
+      "name": "Geo Dentist",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 160",
+      "lat": 44.434215,
+      "lon": 26.0144558,
+      "source": "https://www.openstreetmap.org/node/12324393278",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12329486901",
+      "name": "YTS Dental View",
+      "city": "București",
+      "address": "Șoseaua Colentina 23, bl. 1B",
+      "lat": 44.4554485,
+      "lon": 26.1285268,
+      "source": "https://www.openstreetmap.org/node/12329486901",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12546067060",
+      "name": "LC Dental",
+      "city": "București",
+      "address": "Strada Viorele 51",
+      "lat": 44.4141702,
+      "lon": 26.1104187,
+      "source": "https://www.openstreetmap.org/node/12546067060",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12601558574",
+      "name": "Laser Dent Medical",
+      "city": "Brașov",
+      "address": "Strada Decebal 81",
+      "lat": 45.6467636,
+      "lon": 25.6259967,
+      "source": "https://www.openstreetmap.org/node/12601558574",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12616232010",
+      "name": "Dental Diamonds Studio – Clinică Dentară",
+      "city": "București",
+      "address": "Strada Alexandru Constantinescu 20",
+      "lat": 44.4666533,
+      "lon": 26.0695772,
+      "source": "https://www.openstreetmap.org/node/12616232010",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12631706629",
+      "name": "Dental Turism Clinic",
+      "city": "București",
+      "address": "Bulevardul Decebal 18",
+      "lat": 44.4301228,
+      "lon": 26.1361591,
+      "source": "https://www.openstreetmap.org/node/12631706629",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12637268230",
+      "name": "Dr Girleanu Cristina Luiza",
+      "city": "Craiova",
+      "address": "Strada Toporași 27",
+      "lat": 44.331976,
+      "lon": 23.7747934,
+      "source": "https://www.openstreetmap.org/node/12637268230",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12638014801",
+      "name": "Jikodent",
+      "city": "București",
+      "address": "Drumul Taberei 21, Bloc 1S14",
+      "lat": 44.4237786,
+      "lon": 26.0475338,
+      "source": "https://www.openstreetmap.org/node/12638014801",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12657476784",
+      "name": "Dental Zen Estetic",
+      "city": "București",
+      "address": "",
+      "lat": 44.3854764,
+      "lon": 26.1357026,
+      "source": "https://www.openstreetmap.org/node/12657476784",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12809373991",
+      "name": "Dentcof",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7653322,
+      "lon": 21.2297235,
+      "source": "https://www.openstreetmap.org/node/12809373991",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12823256103",
+      "name": "Smile Vision",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7582393,
+      "lon": 21.2227064,
+      "source": "https://www.openstreetmap.org/node/12823256103",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12836363918",
+      "name": "German Dentist",
+      "city": "București",
+      "address": "",
+      "lat": 44.4628317,
+      "lon": 26.0926241,
+      "source": "https://www.openstreetmap.org/node/12836363918",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12861558073",
+      "name": "Dr. Narcisa Borceacu",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7632654,
+      "lon": 21.2101939,
+      "source": "https://www.openstreetmap.org/node/12861558073",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12892376839",
+      "name": "Elveto Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.441096,
+      "lon": 26.1319564,
+      "source": "https://www.openstreetmap.org/node/12892376839",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12892520199",
+      "name": "Dental Studio",
+      "city": "București",
+      "address": "",
+      "lat": 44.4372647,
+      "lon": 26.1357697,
+      "source": "https://www.openstreetmap.org/node/12892520199",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12922602228",
+      "name": "HDC Dental",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu",
+      "lat": 44.3852248,
+      "lon": 26.1102141,
+      "source": "https://www.openstreetmap.org/node/12922602228",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12964827742",
+      "name": "Regina Maria Dental Clinics (Academia Spațială)",
+      "city": "București",
+      "address": "Strada Louis Blanc 19B",
+      "lat": 44.4541288,
+      "lon": 26.0885646,
+      "source": "https://www.openstreetmap.org/node/12964827742",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12971753817",
+      "name": "Dentmar",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7620159,
+      "lon": 21.2099453,
+      "source": "https://www.openstreetmap.org/node/12971753817",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-12986459028",
+      "name": "Elite Dental Spa",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7628478,
+      "lon": 21.208193,
+      "source": "https://www.openstreetmap.org/node/12986459028",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13006606811",
+      "name": "Leahu Dental Center",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.2062333,
+      "lon": 28.6441979,
+      "source": "https://www.openstreetmap.org/node/13006606811",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13008507488",
+      "name": "Dinfinity",
+      "city": "București",
+      "address": "Drumul Dealu Bradului ",
+      "lat": 44.3592627,
+      "lon": 26.1342876,
+      "source": "https://www.openstreetmap.org/node/13008507488",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13061756169",
+      "name": "Orthoconcept",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7303032,
+      "lon": 21.2242422,
+      "source": "https://www.openstreetmap.org/node/13061756169",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13073801816",
+      "name": "Clinica 32",
+      "city": "Brașov",
+      "address": "Strada Mihai Viteazul 1 (Sc A)",
+      "lat": 45.6532168,
+      "lon": 25.6011339,
+      "source": "https://www.openstreetmap.org/node/13073801816",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13077563710",
+      "name": "Dr. Kubaji Laiali",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.766049,
+      "lon": 21.1938815,
+      "source": "https://www.openstreetmap.org/node/13077563710",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13089090795",
+      "name": "B&CC",
+      "city": "Timișoara",
+      "address": "Strada Paris 2A",
+      "lat": 45.7546878,
+      "lon": 21.2235348,
+      "source": "https://www.openstreetmap.org/node/13089090795",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13113959872",
+      "name": "Younis Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4817074,
+      "lon": 26.092783,
+      "source": "https://www.openstreetmap.org/node/13113959872",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050829",
+      "name": "Dent estet",
+      "city": "București",
+      "address": "Splaiul Unirii",
+      "lat": 44.4255437,
+      "lon": 26.1049211,
+      "source": "https://www.openstreetmap.org/node/13138050829",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050831",
+      "name": "Dent estet",
+      "city": "Craiova",
+      "address": "",
+      "lat": 44.3229961,
+      "lon": 23.7933799,
+      "source": "https://www.openstreetmap.org/node/13138050831",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050832",
+      "name": "Green Dental",
+      "city": "București",
+      "address": "",
+      "lat": 44.4511238,
+      "lon": 26.0892329,
+      "source": "https://www.openstreetmap.org/node/13138050832",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050834",
+      "name": "Dent estet 4 Kids",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.73969,
+      "lon": 21.2253312,
+      "source": "https://www.openstreetmap.org/node/13138050834",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050836",
+      "name": "Dent estet",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6414491,
+      "lon": 25.5938288,
+      "source": "https://www.openstreetmap.org/node/13138050836",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13138050838",
+      "name": "Dent estet 4 teens",
+      "city": "București",
+      "address": "",
+      "lat": 44.4619006,
+      "lon": 26.0856682,
+      "source": "https://www.openstreetmap.org/node/13138050838",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13152675015",
+      "name": "Nerva Dental Clinic",
+      "city": "București",
+      "address": "",
+      "lat": 44.4190743,
+      "lon": 26.1151984,
+      "source": "https://www.openstreetmap.org/node/13152675015",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13169562547",
+      "name": "Elegance Clinic",
+      "city": "București",
+      "address": "",
+      "lat": 44.4193674,
+      "lon": 26.1160328,
+      "source": "https://www.openstreetmap.org/node/13169562547",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13194540761",
+      "name": "Liv Dental Clinic",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7615467,
+      "lon": 21.2018341,
+      "source": "https://www.openstreetmap.org/node/13194540761",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13203647411",
+      "name": "Dr. Mirela Koncz",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7608992,
+      "lon": 21.2039749,
+      "source": "https://www.openstreetmap.org/node/13203647411",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13203804514",
+      "name": "Dr. Claudia Isac",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7607252,
+      "lon": 21.1947063,
+      "source": "https://www.openstreetmap.org/node/13203804514",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13226794043",
+      "name": "Dental Promed",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7616169,
+      "lon": 21.2149303,
+      "source": "https://www.openstreetmap.org/node/13226794043",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13227504529",
+      "name": "Ortho Select",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.752734,
+      "lon": 21.225957,
+      "source": "https://www.openstreetmap.org/node/13227504529",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13232308142",
+      "name": "Cora - Dent",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7596776,
+      "lon": 21.1973047,
+      "source": "https://www.openstreetmap.org/node/13232308142",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13238352213",
+      "name": "Vivenda Smile",
+      "city": "București",
+      "address": "",
+      "lat": 44.4384936,
+      "lon": 26.1644817,
+      "source": "https://www.openstreetmap.org/node/13238352213",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13240848307",
+      "name": "Pru-Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6516263,
+      "lon": 25.625809,
+      "source": "https://www.openstreetmap.org/node/13240848307",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13242919366",
+      "name": "Cristadent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6543217,
+      "lon": 25.6236,
+      "source": "https://www.openstreetmap.org/node/13242919366",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13285575942",
+      "name": "Dental Kasia",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1876489,
+      "lon": 28.6445465,
+      "source": "https://www.openstreetmap.org/node/13285575942",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13285575945",
+      "name": "Dentaris",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1878873,
+      "lon": 28.6439738,
+      "source": "https://www.openstreetmap.org/node/13285575945",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13353336760",
+      "name": "Dentist Opriș Camelia",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7329084,
+      "lon": 21.2135227,
+      "source": "https://www.openstreetmap.org/node/13353336760",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13361403220",
+      "name": "Dental Plus B.M.",
+      "city": "București",
+      "address": "Strada V. V. Stanciu 16",
+      "lat": 44.4125026,
+      "lon": 26.1120466,
+      "source": "https://www.openstreetmap.org/node/13361403220",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13383328277",
+      "name": "Dali's Dentech",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7568823,
+      "lon": 21.2384031,
+      "source": "https://www.openstreetmap.org/node/13383328277",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13426856007",
+      "name": "Artisdenta",
+      "city": "București",
+      "address": "",
+      "lat": 44.3838868,
+      "lon": 26.1312518,
+      "source": "https://www.openstreetmap.org/node/13426856007",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13429496922",
+      "name": "Ava Smile",
+      "city": "București",
+      "address": "",
+      "lat": 44.4548335,
+      "lon": 26.097529,
+      "source": "https://www.openstreetmap.org/node/13429496922",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13544497941",
+      "name": "Smile Dent Team",
+      "city": "București",
+      "address": "",
+      "lat": 44.486248,
+      "lon": 26.0923498,
+      "source": "https://www.openstreetmap.org/node/13544497941",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13547226683",
+      "name": "Life Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4446843,
+      "lon": 26.1364181,
+      "source": "https://www.openstreetmap.org/node/13547226683",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13598128410",
+      "name": "Upgrade Dental",
+      "city": "București",
+      "address": "Strada Buzești",
+      "lat": 44.4512753,
+      "lon": 26.0846554,
+      "source": "https://www.openstreetmap.org/node/13598128410",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13607657782",
+      "name": "Dental Estetica",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6505969,
+      "lon": 25.6210991,
+      "source": "https://www.openstreetmap.org/node/13607657782",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13607657785",
+      "name": "Denta nova",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.65065,
+      "lon": 25.6202458,
+      "source": "https://www.openstreetmap.org/node/13607657785",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13607657786",
+      "name": "IntelDent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.650704,
+      "lon": 25.6200575,
+      "source": "https://www.openstreetmap.org/node/13607657786",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13626316401",
+      "name": "Dental Premier",
+      "city": "București",
+      "address": "Strada Maria Rosetti 26A",
+      "lat": 44.4418821,
+      "lon": 26.1101951,
+      "source": "https://www.openstreetmap.org/node/13626316401",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13647017701",
+      "name": "MEDICAL DENT",
+      "city": "Constanța",
+      "address": "Bulevardul 1 Decembrie 1918 27",
+      "lat": 44.1754473,
+      "lon": 28.6358676,
+      "source": "https://www.openstreetmap.org/node/13647017701",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13647327034",
+      "name": "Clarisse Estetica Dentala",
+      "city": "București",
+      "address": "",
+      "lat": 44.4626103,
+      "lon": 26.0796043,
+      "source": "https://www.openstreetmap.org/node/13647327034",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13652902801",
+      "name": "Clinica PARA-LUXADENT",
+      "city": "Timișoara",
+      "address": "Bulevardul Cetății 77",
+      "lat": 45.7677903,
+      "lon": 21.2161451,
+      "source": "https://www.openstreetmap.org/node/13652902801",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13665113301",
+      "name": "Cabinet Stomatologic Dr. Stochescu Hogea Cristina",
+      "city": "Timișoara",
+      "address": "Strada Ciprian Porumbescu 5",
+      "lat": 45.740813,
+      "lon": 21.2242243,
+      "source": "https://www.openstreetmap.org/node/13665113301",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13688881967",
+      "name": "YTS Dental View",
+      "city": "București",
+      "address": "",
+      "lat": 44.4521592,
+      "lon": 26.0474103,
+      "source": "https://www.openstreetmap.org/node/13688881967",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13723240040",
+      "name": "Zento",
+      "city": "București",
+      "address": "",
+      "lat": 44.3598972,
+      "lon": 26.1530586,
+      "source": "https://www.openstreetmap.org/node/13723240040",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13735495154",
+      "name": "Symphony Eatet",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7790142,
+      "lon": 21.2141694,
+      "source": "https://www.openstreetmap.org/node/13735495154",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13749308611",
+      "name": "DentoCare",
+      "city": "București",
+      "address": "Șoseaua Virtuții 2C",
+      "lat": 44.4357961,
+      "lon": 26.0354152,
+      "source": "https://www.openstreetmap.org/node/13749308611",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13752990949",
+      "name": "CMDR",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6598752,
+      "lon": 25.6247935,
+      "source": "https://www.openstreetmap.org/node/13752990949",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13755587334",
+      "name": "Timușdent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6511702,
+      "lon": 25.6183684,
+      "source": "https://www.openstreetmap.org/node/13755587334",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13755587335",
+      "name": "Ortho Studio",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6511406,
+      "lon": 25.6180531,
+      "source": "https://www.openstreetmap.org/node/13755587335",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13755587346",
+      "name": "Cornescu Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6528085,
+      "lon": 25.6215527,
+      "source": "https://www.openstreetmap.org/node/13755587346",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13755587349",
+      "name": "Paul Dent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6520886,
+      "lon": 25.6210695,
+      "source": "https://www.openstreetmap.org/node/13755587349",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13755604394",
+      "name": "Basadent",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6531938,
+      "lon": 25.6221062,
+      "source": "https://www.openstreetmap.org/node/13755604394",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13763570865",
+      "name": "Dr. Macovei",
+      "city": "Brașov",
+      "address": "",
+      "lat": 45.6745749,
+      "lon": 25.6035867,
+      "source": "https://www.openstreetmap.org/node/13763570865",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13794727052",
+      "name": "ROOTS DENTAL CLINIC Iasi",
+      "city": "Iași",
+      "address": "Strada Silvestru 2",
+      "lat": 47.1647911,
+      "lon": 27.5712507,
+      "source": "https://www.openstreetmap.org/node/13794727052",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13826423951",
+      "name": "HM Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.4521738,
+      "lon": 26.1138163,
+      "source": "https://www.openstreetmap.org/node/13826423951",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-13983535461",
+      "name": "Diadentis",
+      "city": "Constanța",
+      "address": "",
+      "lat": 44.1769576,
+      "lon": 28.6404749,
+      "source": "https://www.openstreetmap.org/node/13983535461",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14016715801",
+      "name": "DigiRay - Radiologie si tomografie dentara",
+      "city": "București",
+      "address": "Strada Sergent Ilie Petre 87",
+      "lat": 44.4421234,
+      "lon": 25.9809022,
+      "source": "https://www.openstreetmap.org/node/14016715801",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14022215888",
+      "name": "3Dentists",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7323103,
+      "lon": 21.2223431,
+      "source": "https://www.openstreetmap.org/node/14022215888",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14022263649",
+      "name": "SmileVictory",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7298286,
+      "lon": 21.2188549,
+      "source": "https://www.openstreetmap.org/node/14022263649",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14086877843",
+      "name": "Northo",
+      "city": "București",
+      "address": "",
+      "lat": 44.4683856,
+      "lon": 26.0884074,
+      "source": "https://www.openstreetmap.org/node/14086877843",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14095056463",
+      "name": "Dental Catted",
+      "city": "București",
+      "address": "Strada Emil Racoviță 26",
+      "lat": 44.4922826,
+      "lon": 26.1322658,
+      "source": "https://www.openstreetmap.org/node/14095056463",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14124734655",
+      "name": "Geodent Smile",
+      "city": "Pitești",
+      "address": "Aleea Poieniței 2",
+      "lat": 44.8477071,
+      "lon": 24.8458829,
+      "source": "https://www.openstreetmap.org/node/14124734655",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14210106801",
+      "name": "Dental Planet",
+      "city": "București",
+      "address": "Strada Țărăncuței 10B",
+      "lat": 44.427913,
+      "lon": 26.1494958,
+      "source": "https://www.openstreetmap.org/node/14210106801",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14273925019",
+      "name": "Popești Dent",
+      "city": "București",
+      "address": "",
+      "lat": 44.3635306,
+      "lon": 26.1530726,
+      "source": "https://www.openstreetmap.org/node/14273925019",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14338182229",
+      "name": "Gadban Dent",
+      "city": "Iași",
+      "address": "",
+      "lat": 47.1588109,
+      "lon": 27.571008,
+      "source": "https://www.openstreetmap.org/node/14338182229",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14378699331",
+      "name": "Esmile by Dr. Eidelman",
+      "city": "București",
+      "address": "Strada Argentina 34",
+      "lat": 44.4543227,
+      "lon": 26.0895231,
+      "source": "https://www.openstreetmap.org/node/14378699331",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14391900759",
+      "name": "EsthetiX Dental",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7533984,
+      "lon": 21.2143995,
+      "source": "https://www.openstreetmap.org/node/14391900759",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14413930167",
+      "name": "Tinka Smile",
+      "city": "București",
+      "address": "",
+      "lat": 44.4444155,
+      "lon": 26.1434743,
+      "source": "https://www.openstreetmap.org/node/14413930167",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14455799501",
+      "name": "Dredenta",
+      "city": "Iași",
+      "address": "Aleea Mihail Sadoveanu 46",
+      "lat": 47.2022093,
+      "lon": 27.5351147,
+      "source": "https://www.openstreetmap.org/node/14455799501",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14475628675",
+      "name": "StomaArt",
+      "city": "Craiova",
+      "address": "Bulevardul 1 Mai 48",
+      "lat": 44.308327,
+      "lon": 23.7921965,
+      "source": "https://www.openstreetmap.org/node/14475628675",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14495646704",
+      "name": "Neoclinique Unirii",
+      "city": "București",
+      "address": "Strada Theodor D. Speranția 14",
+      "lat": 44.4246674,
+      "lon": 26.1250893,
+      "source": "https://www.openstreetmap.org/node/14495646704",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-node-14521013039",
+      "name": "Dental Aria",
+      "city": "București",
+      "address": "",
+      "lat": 44.4598992,
+      "lon": 26.0990714,
+      "source": "https://www.openstreetmap.org/node/14521013039",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-135848533",
+      "name": "Radius Dent",
+      "city": "Constanța",
+      "address": "Bulevardul Ferdinand 47",
+      "lat": 44.1746766,
+      "lon": 28.6443207,
+      "source": "https://www.openstreetmap.org/way/135848533",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-136269217",
+      "name": "Cabinet Marinescu",
+      "city": "Pitești",
+      "address": "",
+      "lat": 44.8647141,
+      "lon": 24.872973,
+      "source": "https://www.openstreetmap.org/way/136269217",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-207087399",
+      "name": "Clinica Acatrinei",
+      "city": "Iași",
+      "address": "Strada Teodor Codrescu 6C",
+      "lat": 47.1790752,
+      "lon": 27.5724435,
+      "source": "https://www.openstreetmap.org/way/207087399",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-223648893",
+      "name": "Casa Denti",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7503593,
+      "lon": 21.2388819,
+      "source": "https://www.openstreetmap.org/way/223648893",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-242526618",
+      "name": "Dent Estet",
+      "city": "București",
+      "address": "",
+      "lat": 44.4608194,
+      "lon": 26.0855311,
+      "source": "https://www.openstreetmap.org/way/242526618",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-319485735",
+      "name": "Clinica Trambitas",
+      "city": "Pitești",
+      "address": "Strada Pictor Nicolae Grigorescu 36",
+      "lat": 44.8626622,
+      "lon": 24.8733899,
+      "source": "https://www.openstreetmap.org/way/319485735",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-334681247",
+      "name": "Dentist Iasi",
+      "city": "Iași",
+      "address": "Strada Sfântul Andrei 6C",
+      "lat": 47.1553624,
+      "lon": 27.5839256,
+      "source": "https://www.openstreetmap.org/way/334681247",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-375814088",
+      "name": "Tratadent",
+      "city": "Constanța",
+      "address": "Strada I. Gh. Duca 55",
+      "lat": 44.1790595,
+      "lon": 28.6388496,
+      "source": "https://www.openstreetmap.org/way/375814088",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-389742014",
+      "name": "Dent Estet 4 Kids",
+      "city": "București",
+      "address": "",
+      "lat": 44.4674154,
+      "lon": 26.0673398,
+      "source": "https://www.openstreetmap.org/way/389742014",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-405553984",
+      "name": "Clinica 32",
+      "city": "București",
+      "address": "Bulevardul Banu Manta 79A",
+      "lat": 44.4559207,
+      "lon": 26.0786323,
+      "source": "https://www.openstreetmap.org/way/405553984",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-458962206",
+      "name": "Clinica stomatologică Dr. Toma Adrian",
+      "city": "București",
+      "address": "Șoseaua Giurgiului",
+      "lat": 44.3810546,
+      "lon": 26.0920481,
+      "source": "https://www.openstreetmap.org/way/458962206",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-519539661",
+      "name": "Dental Experts",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.7385233,
+      "lon": 21.2258506,
+      "source": "https://www.openstreetmap.org/way/519539661",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-533495365",
+      "name": "Clinica de stomatologie dr. Scurtu",
+      "city": "Timișoara",
+      "address": "Strada Saturn 35",
+      "lat": 45.7893041,
+      "lon": 21.2445912,
+      "source": "https://www.openstreetmap.org/way/533495365",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-685179037",
+      "name": "Future Dental Clinic",
+      "city": "Timișoara",
+      "address": "Strada Coriolan Brediceanu 31A",
+      "lat": 45.7562542,
+      "lon": 21.2191292,
+      "source": "https://www.openstreetmap.org/way/685179037",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-786337214",
+      "name": "Crystal Dental Clinic",
+      "city": "București",
+      "address": "Strada Olteni 10",
+      "lat": 44.4288671,
+      "lon": 26.1099185,
+      "source": "https://www.openstreetmap.org/way/786337214",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-846625671",
+      "name": "Happy Smile Laboratory Dental Clinic",
+      "city": "București",
+      "address": "Strada Aviator Adrian Iovan 5",
+      "lat": 44.5331238,
+      "lon": 26.0478124,
+      "source": "https://www.openstreetmap.org/way/846625671",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-876449564",
+      "name": "Dental City Griviței",
+      "city": "Constanța",
+      "address": "Strada Gheorghe Lazăr 17",
+      "lat": 44.178041,
+      "lon": 28.6426346,
+      "source": "https://www.openstreetmap.org/way/876449564",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-889567915",
+      "name": "Dental Hospital Romania",
+      "city": "București",
+      "address": "Strada Răcari 5",
+      "lat": 44.4146384,
+      "lon": 26.1367348,
+      "source": "https://www.openstreetmap.org/way/889567915",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-905092661",
+      "name": "Dental Hospital Romania Militari",
+      "city": "București",
+      "address": "Intrarea Caravanei 9",
+      "lat": 44.4331586,
+      "lon": 26.0166949,
+      "source": "https://www.openstreetmap.org/way/905092661",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-943854736",
+      "name": "Dental Design",
+      "city": "Timișoara",
+      "address": "",
+      "lat": 45.738871,
+      "lon": 21.2351478,
+      "source": "https://www.openstreetmap.org/way/943854736",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1100701113",
+      "name": "M3 Dent",
+      "city": "București",
+      "address": "Bulevardul Expoziției 4C",
+      "lat": 44.4745772,
+      "lon": 26.056214,
+      "source": "https://www.openstreetmap.org/way/1100701113",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1107771586",
+      "name": "Plaza Dent",
+      "city": "București",
+      "address": "Strada Fruntaș Gheorghe Rostogolea 1",
+      "lat": 44.4292834,
+      "lon": 26.0374617,
+      "source": "https://www.openstreetmap.org/way/1107771586",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1155017816",
+      "name": "Dental City Poporului",
+      "city": "Constanța",
+      "address": "Strada Poporului 76",
+      "lat": 44.1849481,
+      "lon": 28.6332376,
+      "source": "https://www.openstreetmap.org/way/1155017816",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1474132490",
+      "name": "InGenio Dent",
+      "city": "București",
+      "address": "Bulevardul Chișinău 9",
+      "lat": 44.4410979,
+      "lon": 26.1582761,
+      "source": "https://www.openstreetmap.org/way/1474132490",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1545459472",
+      "name": "DeltaSmile",
+      "city": "București",
+      "address": "Bulevardul Basarabia 170-176",
+      "lat": 44.4348409,
+      "lon": 26.1622787,
+      "source": "https://www.openstreetmap.org/way/1545459472",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "osm-way-1572183990",
+      "name": "Denterra",
+      "city": "Brașov",
+      "address": "Bulevardul 15 Noiembrie 102",
+      "lat": 45.6503618,
+      "lon": 25.6162209,
+      "source": "https://www.openstreetmap.org/way/1572183990",
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -16,6 +16,7 @@ jobs:
       - run: python3 relaunch/src/build.py
       - run: python3 relaunch/src/validate.py
       - run: node relaunch/src/test.js
+      - run: node relaunch/src/test-map.js
       - run: php -l relaunch/site/metric.php && php -l relaunch/site/request.php
       - uses: actions/upload-artifact@v4
         with:
