@@ -1284,5 +1284,310 @@
     "service_sources": {
       "Implantologie": "https://clinica.megadentcluj.ro/"
     }
+  },
+  {
+    "id": "dr-andrei-stan-implant-dentar-cluj-dinti-ficsi-in-24-ore",
+    "name": "Dr. Andrei Stan – Full Arch Clinic",
+    "city": "Cluj-Napoca",
+    "address": "Str. Republicii 97",
+    "phone": "0750 444 125",
+    "website": "https://drandreistan.ro/contact",
+    "source": "https://drandreistan.ro/contact",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Implantologie"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 08:00–16:00, numai cu programare",
+    "service_sources": {
+      "Implantologie": "https://drandreistan.ro/"
+    }
+  },
+  {
+    "id": "alverna-dental-studio-cluj",
+    "name": "Alverna Dental Studio",
+    "city": "Cluj-Napoca",
+    "address": "Str. Alverna 33",
+    "phone": "0748 085 933",
+    "website": "https://alvernadental.com/",
+    "source": "https://alvernadental.com/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Implantologie",
+      "Chirurgie dentară"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 09:00–21:00",
+    "service_sources": {
+      "Implantologie": "https://alvernadental.com/",
+      "Chirurgie dentară": "https://alvernadental.com/"
+    }
+  },
+  {
+    "id": "stomestet-cluj",
+    "name": "STOMESTET",
+    "city": "Cluj-Napoca",
+    "address": "Calea Mănăștur 68A",
+    "phone": "0740 084 459",
+    "website": "https://stomestet.ro/contact/",
+    "source": "https://stomestet.ro/contact/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Urgențe stomatologice"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–14:00, programări și urgențe",
+    "service_sources": {
+      "Urgențe stomatologice": "https://stomestet.ro/contact/"
+    }
+  },
+  {
+    "id": "angelescu-dental-clinic-cluj",
+    "name": "Angelescu Dental Clinic",
+    "city": "Cluj-Napoca",
+    "address": "Str. Viilor 52B, et. 2",
+    "phone": "0746 229 968",
+    "website": "https://www.angelescudentalclinic.ro/contact",
+    "source": "https://www.angelescudentalclinic.ro/contact",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Urgențe stomatologice"
+    ],
+    "status": "sourced",
+    "service_sources": {
+      "Urgențe stomatologice": "https://www.angelescudentalclinic.ro/contact"
+    },
+    "emergency_phone": "0746 229 968"
+  },
+  {
+    "id": "smile-central-cluj-napoca",
+    "name": "Smile Central",
+    "city": "Cluj-Napoca",
+    "address": "Str. Horea 40, et. 3",
+    "phone": "0364 137 137",
+    "website": "https://smilecentral.ro/tarife-smile-central/",
+    "source": "https://smilecentral.ro/tarife-smile-central/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Protetică"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 10:00–19:00, pauză 14:00–14:30",
+    "service_sources": {
+      "Protetică": "https://smilecentral.ro/doctor/dr-mihai-vidican/"
+    },
+    "price_source": "https://smilecentral.ro/tarife-smile-central/"
+  },
+  {
+    "id": "dentaljoy-cluj-napoca",
+    "name": "Dentaljoy",
+    "city": "Cluj-Napoca",
+    "address": "Str. Horea 56–58, ap. 6",
+    "phone": "0751 164 568",
+    "website": "https://dentaljoy.ro/book-appointment/",
+    "source": "https://dentaljoy.ro/book-appointment/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Chirurgie dentară",
+      "Ortodonție",
+      "Implantologie",
+      "Stomatologie copii",
+      "Endodonție",
+      "Protetică",
+      "Parodontologie",
+      "Urgențe stomatologice",
+      "Albire dentară"
+    ],
+    "status": "sourced",
+    "hours": "Luni, miercuri și joi 12:00–20:00; marți și vineri 08:00–16:00",
+    "service_sources": {
+      "Chirurgie dentară": "https://dentaljoy.ro/",
+      "Ortodonție": "https://dentaljoy.ro/",
+      "Implantologie": "https://dentaljoy.ro/",
+      "Stomatologie copii": "https://dentaljoy.ro/",
+      "Endodonție": "https://dentaljoy.ro/",
+      "Protetică": "https://dentaljoy.ro/",
+      "Parodontologie": "https://dentaljoy.ro/",
+      "Urgențe stomatologice": "https://dentaljoy.ro/",
+      "Albire dentară": "https://dentaljoy.ro/"
+    }
+  },
+  {
+    "id": "smile-dental-clinic-zorilor-cluj",
+    "name": "Smile Dental Clinic",
+    "city": "Cluj-Napoca",
+    "address": "Str. Louis Pasteur 74",
+    "phone": "0746 466 461",
+    "website": "https://www.smiledentalclinic.ro/contact-clinica-dentara-cluj-stomatologie-dental-clinic/",
+    "source": "https://www.smiledentalclinic.ro/contact-clinica-dentara-cluj-stomatologie-dental-clinic/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Urgențe stomatologice"
+    ],
+    "status": "sourced",
+    "service_sources": {
+      "Urgențe stomatologice": "https://www.smiledentalclinic.ro/contact-clinica-dentara-cluj-stomatologie-dental-clinic/"
+    },
+    "emergency_phone": "0730 952 884"
+  },
+  {
+    "id": "crinadent-cluj",
+    "name": "CrinaDent",
+    "city": "Cluj-Napoca",
+    "address": "Str. Craiova 2–4",
+    "phone": "0740 224 935",
+    "website": "https://crinadent.ro/",
+    "source": "https://crinadent.ro/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Implantologie",
+      "Endodonție",
+      "Ortodonție",
+      "Tratament carii",
+      "Igienizare dentară",
+      "Protetică",
+      "Chirurgie dentară",
+      "Urgențe stomatologice"
+    ],
+    "status": "sourced",
+    "hours": "Luni, marți și joi 13:00–20:00; miercuri 09:00–16:00; vineri 10:00–16:00 (orientativ)",
+    "service_sources": {
+      "Implantologie": "https://crinadent.ro/",
+      "Endodonție": "https://crinadent.ro/",
+      "Ortodonție": "https://crinadent.ro/",
+      "Tratament carii": "https://crinadent.ro/",
+      "Igienizare dentară": "https://crinadent.ro/",
+      "Protetică": "https://crinadent.ro/",
+      "Chirurgie dentară": "https://crinadent.ro/",
+      "Urgențe stomatologice": "https://crinadent.ro/"
+    },
+    "emergency_phone": "0740 224 935"
+  },
+  {
+    "id": "stomatologie-cluj-motilor",
+    "name": "Stomatologie Cluj – Calea Moților",
+    "city": "Cluj-Napoca",
+    "address": "Calea Moților 20",
+    "phone": "0745 559 584",
+    "website": "https://stomatologiecluj.com/contact/",
+    "source": "https://stomatologiecluj.com/contact/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Urgențe stomatologice",
+      "Implantologie"
+    ],
+    "status": "sourced",
+    "hours": "Luni–duminică 08:00–22:00",
+    "service_sources": {
+      "Urgențe stomatologice": "https://stomatologiecluj.com/contact/",
+      "Implantologie": "https://stomatologiecluj.com/contact/"
+    }
+  },
+  {
+    "id": "dentoscop-cluj",
+    "name": "Dentoscop",
+    "city": "Cluj-Napoca",
+    "address": "Str. Armoniei 3",
+    "phone": "0754 322 232",
+    "website": "https://www.dentoscop.ro/",
+    "source": "https://www.dentoscop.ro/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Igienizare dentară",
+      "Radiologie dentară",
+      "Tratament carii",
+      "Albire dentară"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 08:00–20:00",
+    "service_sources": {
+      "Igienizare dentară": "https://www.dentoscop.ro/servicii",
+      "Radiologie dentară": "https://www.dentoscop.ro/servicii",
+      "Tratament carii": "https://www.dentoscop.ro/servicii",
+      "Albire dentară": "https://www.dentoscop.ro/servicii"
+    },
+    "price_source": "https://www.dentoscop.ro/servicii"
+  },
+  {
+    "id": "alb-studio-cluj",
+    "name": "Alb Studio",
+    "city": "Cluj-Napoca",
+    "address": "Str. Ion Meșter 12",
+    "phone": "0751 155 749",
+    "website": "https://www.albstudio.ro/",
+    "source": "https://www.albstudio.ro/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Ortodonție",
+      "Stomatologie copii"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 08:00–22:00; sâmbătă 10:00–14:00",
+    "service_sources": {
+      "Ortodonție": "https://www.albstudio.ro/",
+      "Stomatologie copii": "https://www.albstudio.ro/"
+    }
+  },
+  {
+    "id": "stadent-cluj-napoca",
+    "name": "Stadent",
+    "city": "Cluj-Napoca",
+    "address": "Str. Baba Novac 28",
+    "phone": "0746 268 095",
+    "website": "https://stadent.ro/contact/",
+    "source": "https://stadent.ro/contact/",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Chirurgie dentară",
+      "Endodonție",
+      "Stomatologie copii",
+      "Protetică",
+      "Ortodonție",
+      "Igienizare dentară",
+      "Tratament carii"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 09:00–20:00",
+    "service_sources": {
+      "Chirurgie dentară": "https://stadent.ro/",
+      "Endodonție": "https://stadent.ro/",
+      "Stomatologie copii": "https://stadent.ro/",
+      "Protetică": "https://stadent.ro/",
+      "Ortodonție": "https://stadent.ro/",
+      "Igienizare dentară": "https://stadent.ro/",
+      "Tratament carii": "https://stadent.ro/"
+    }
+  },
+  {
+    "id": "arteeth-cluj",
+    "name": "ARTeeth",
+    "city": "Cluj-Napoca",
+    "address": "Str. Bună Ziua 41B, bl. M7D",
+    "phone": "0773 988 959",
+    "website": "https://arteethcluj.ro/contact",
+    "source": "https://arteethcluj.ro/contact",
+    "source_type": "official",
+    "checked": "2026-12-29",
+    "services": [
+      "Urgențe stomatologice"
+    ],
+    "status": "sourced",
+    "hours": "Luni–vineri 08:00–20:00; clinica declară servicii de urgență 24/7",
+    "service_sources": {
+      "Urgențe stomatologice": "https://arteethcluj.ro/contact"
+    },
+    "emergency_phone": "0773 988 959"
   }
 ]
