@@ -20,6 +20,7 @@ jobs:
       - run: node relaunch/src/test-map.js
       - run: node relaunch/src/test-map-visual.js
       - run: node relaunch/src/test-cnas.js
+      - run: node relaunch/src/test_analytics.js
       - run: python3 relaunch/src/test_review_queue.py && python3 relaunch/src/review_queue.py --output /tmp/dentist-editorial-queue.json
       - run: php -l relaunch/site/metric.php && php -l relaunch/site/request.php
       - run: php -l relaunch/ops/maintenance.php && php relaunch/ops/maintenance.php
