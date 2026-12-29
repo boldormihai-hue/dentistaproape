@@ -20,7 +20,20 @@ assert all(d['source'].startswith('https://') and d['phone'] and d['address'] an
 for d in data:
     s=(root/d['path']).read_text();schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',s).group(1))
     assert schema['@type']=='Dentist' and 'aggregateRating' not in schema
-ET.parse(root/'sitemap.xml')
+for d in data:
+    assert all(v.startswith('https://') and k in d['services'] for k,v in d.get('service_sources',{}).items())
+    assert not d.get('price_source') or d['price_source'].startswith('https://')
+    assert not d.get('hours_note') or d.get('hours_note_source','').startswith('https://')
+    assert not d.get('emergency_phone') or len(re.sub(r'[^0-9]','',d['emergency_phone'])) in (10,11,12)
+tree=ET.parse(root/'sitemap.xml')
+locs=[n.text for n in tree.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+assert len(locs)==len(set(locs))
+for url in locs:
+    file=root/(urlparse(url).path.strip('/') or 'index.html')
+    assert file.exists() and 'content="index,follow"' in file.read_text()
+for f in root.glob('orase/*/*.html'):
+    assert f.read_text().count('data-clinic ')>=3
+assert (root/'tarife.html').is_file()
 map_data=json.loads((root/'data/openstreetmap-dentisti.json').read_text()); records=map_data['records']
 assert len(records)==len({r['id'] for r in records}) and len({r['city'] for r in records})>=10
 assert all(re.fullmatch(r'https://www.openstreetmap.org/(node|way|relation)/[0-9]+',r['source']) and -90<=r['lat']<=90 and -180<=r['lon']<=180 for r in records)

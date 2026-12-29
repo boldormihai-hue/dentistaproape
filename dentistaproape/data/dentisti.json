@@ -483,9 +483,27 @@
       "source": "https://asmile.ro/contact-clinica-dentara-cluj-stomatologie-zorilor-cluj/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Implantologie",
+        "Chirurgie dentară",
+        "Protetică",
+        "Endodonție",
+        "Ortodonție",
+        "Stomatologie copii",
+        "Parodontologie"
+      ],
       "status": "sourced",
       "hours": "Luni–vineri 09:00–20:00",
+      "service_sources": {
+        "Implantologie": "https://asmile.ro/tratamente/",
+        "Chirurgie dentară": "https://asmile.ro/tratamente/",
+        "Protetică": "https://asmile.ro/tratamente/",
+        "Endodonție": "https://asmile.ro/tratamente/",
+        "Ortodonție": "https://asmile.ro/tratamente/",
+        "Stomatologie copii": "https://asmile.ro/tratamente/",
+        "Parodontologie": "https://asmile.ro/tratamente/"
+      },
+      "price_source": "https://asmile.ro/tarife-stomatologie-zorilor-cluj-pret-tratamente/",
       "path": "dentisti/cluj/cluj-napoca/a-smile-implant-dentar-cluj.html"
     },
     {
@@ -498,10 +516,83 @@
       "source": "https://aio-dental.com/contact/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Igienizare dentară",
+        "Tratament carii",
+        "Protetică",
+        "Endodonție",
+        "Stomatologie copii"
+      ],
       "status": "sourced",
       "hours": "Luni–vineri 10:00–18:00; sâmbătă 09:00–13:00",
+      "service_sources": {
+        "Igienizare dentară": "https://aio-dental.com/preturi/",
+        "Tratament carii": "https://aio-dental.com/preturi/",
+        "Protetică": "https://aio-dental.com/preturi/",
+        "Endodonție": "https://aio-dental.com/preturi/",
+        "Stomatologie copii": "https://aio-dental.com/preturi/"
+      },
+      "price_source": "https://aio-dental.com/preturi/",
       "path": "dentisti/cluj/cluj-napoca/aio-dental-clinic-cluj-napoca.html"
+    },
+    {
+      "id": "alexadent-cluj-napoca",
+      "name": "AlexaDent",
+      "city": "Cluj-Napoca",
+      "address": "Str. Mărășești 40",
+      "phone": "0770 242 484",
+      "website": "https://alexadent.ro/contact/",
+      "source": "https://alexadent.ro/contact/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Urgențe stomatologice",
+        "Endodonție"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă–duminică 10:00–19:00 (urgențe)",
+      "service_sources": {
+        "Urgențe stomatologice": "https://alexadent.ro/contact/",
+        "Endodonție": "https://alexadent.ro/"
+      },
+      "path": "dentisti/cluj/cluj-napoca/alexadent-cluj-napoca.html"
+    },
+    {
+      "id": "anadent-cluj-napoca",
+      "name": "AnaDent",
+      "city": "Cluj-Napoca",
+      "address": "Str. Nicolae Bălcescu 1",
+      "phone": "0744 144 097",
+      "website": "https://ana-dent.ro/contact/",
+      "source": "https://ana-dent.ro/contact/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [],
+      "status": "sourced",
+      "hours": "Luni–vineri 08:00–20:00; sâmbătă 09:00–12:00",
+      "price_source": "https://ana-dent.ro/tarife-servicii-stomatologice/",
+      "path": "dentisti/cluj/cluj-napoca/anadent-cluj-napoca.html"
+    },
+    {
+      "id": "anadent-kids-cluj",
+      "name": "AnaDent Kids",
+      "city": "Cluj-Napoca",
+      "address": "Piața Mihai Viteazu 9",
+      "phone": "0755 144 097",
+      "website": "https://ana-dent.ro/contact/",
+      "source": "https://ana-dent.ro/contact/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Stomatologie copii"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 08:00–20:00; sâmbătă 09:00–12:00",
+      "service_sources": {
+        "Stomatologie copii": "https://ana-dent.ro/contact/"
+      },
+      "price_source": "https://ana-dent.ro/tarife-servicii-stomatologice/",
+      "path": "dentisti/cluj-napoca/cluj-napoca/anadent-kids-cluj.html"
     },
     {
       "id": "betadent-clinic-cluj-napoca",
@@ -513,9 +604,45 @@
       "source": "https://www.betadentclinic.ro/contact/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Implantologie",
+        "Protetică",
+        "Ortodonție",
+        "Endodonție",
+        "Chirurgie dentară",
+        "Igienizare dentară"
+      ],
       "status": "sourced",
+      "service_sources": {
+        "Implantologie": "https://www.betadentclinic.ro/despre-noi/",
+        "Protetică": "https://www.betadentclinic.ro/despre-noi/",
+        "Ortodonție": "https://www.betadentclinic.ro/despre-noi/",
+        "Endodonție": "https://www.betadentclinic.ro/despre-noi/",
+        "Chirurgie dentară": "https://www.betadentclinic.ro/despre-noi/",
+        "Igienizare dentară": "https://www.betadentclinic.ro/despre-noi/"
+      },
+      "price_source": "https://www.betadentclinic.ro/preturi/",
       "path": "dentisti/cluj/cluj-napoca/betadent-clinic-cluj-napoca.html"
+    },
+    {
+      "id": "dentalcare-sirbu-cluj",
+      "name": "DentalCare Sîrbu",
+      "city": "Cluj-Napoca",
+      "address": "Str. Constantin Brâncuși 149, et. 2–3",
+      "phone": "0740 765 262",
+      "website": "https://www.dentalcaresirbu.ro/contact",
+      "source": "https://www.dentalcaresirbu.ro/contact",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Urgențe stomatologice"
+      ],
+      "status": "sourced",
+      "hours": "Program anunțat din 4 ianuarie 2027: luni și miercuri 12:00–20:30; marți, joi, vineri și sâmbătă 10:00–18:30. Confirmă programul actual.",
+      "service_sources": {
+        "Urgențe stomatologice": "https://www.dentalcaresirbu.ro/contact"
+      },
+      "path": "dentisti/cluj-napoca/cluj-napoca/dentalcare-sirbu-cluj.html"
     },
     {
       "id": "dentis-smile-cliniq-cluj-napoca",
@@ -527,9 +654,18 @@
       "source": "https://dentissmile.ro/contact",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Implantologie",
+        "Ortodonție",
+        "Endodonție"
+      ],
       "status": "sourced",
       "hours": "Luni–vineri 10:00–20:00",
+      "service_sources": {
+        "Implantologie": "https://dentissmile.ro/echipa-medici",
+        "Ortodonție": "https://dentissmile.ro/echipa-medici",
+        "Endodonție": "https://dentissmile.ro/echipa-medici"
+      },
       "path": "dentisti/cluj/cluj-napoca/dentis-smile-cliniq-cluj-napoca.html"
     },
     {
@@ -543,11 +679,46 @@
       "source_type": "official",
       "checked": "2026-12-29",
       "services": [
-        "Urgențe stomatologice"
+        "Urgențe stomatologice",
+        "Endodonție",
+        "Stomatologie copii"
       ],
       "status": "sourced",
       "hours": "Serviciu de urgență declarat 24/7; contactează înainte.",
+      "service_sources": {
+        "Urgențe stomatologice": "https://dentocalm.ro/urgente-stomatologice-cluj-stomatologie-non-stop/",
+        "Endodonție": "https://dentocalm.ro/en/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/",
+        "Stomatologie copii": "https://dentocalm.ro/en/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/"
+      },
+      "price_source": "https://dentocalm.ro/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/",
       "path": "dentisti/cluj/cluj-napoca/dentocalm-cluj-napoca.html"
+    },
+    {
+      "id": "dentosan-med-cluj",
+      "name": "Dentosan Med",
+      "city": "Cluj-Napoca",
+      "address": "Str. Fabricii 2, sc. 4, ap. 99–100",
+      "phone": "0264 447 906",
+      "website": "https://dentosanmed.ro/informatii-contact-localizare-clinica-stomatologica-dentosan-cluj/",
+      "source": "https://dentosanmed.ro/informatii-contact-localizare-clinica-stomatologica-dentosan-cluj/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Urgențe stomatologice",
+        "Implantologie",
+        "Ortodonție",
+        "Albire dentară"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–20:00",
+      "service_sources": {
+        "Urgențe stomatologice": "https://dentosanmed.ro/informatii-contact-localizare-clinica-stomatologica-dentosan-cluj/",
+        "Implantologie": "https://dentosanmed.ro/",
+        "Ortodonție": "https://dentosanmed.ro/",
+        "Albire dentară": "https://dentosanmed.ro/"
+      },
+      "emergency_phone": "0733 974 497",
+      "path": "dentisti/cluj-napoca/cluj-napoca/dentosan-med-cluj.html"
     },
     {
       "id": "deos-dental-cluj-napoca",
@@ -559,9 +730,24 @@
       "source": "https://deosdental.ro/locatii/deos-dental-cluj-napoca/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Parodontologie",
+        "Endodonție",
+        "Protetică",
+        "Chirurgie dentară",
+        "Ortodonție",
+        "Implantologie"
+      ],
       "status": "sourced",
       "hours": "Luni–vineri 08:00–21:00",
+      "service_sources": {
+        "Parodontologie": "https://deosdental.ro/despre-noi/",
+        "Endodonție": "https://deosdental.ro/despre-noi/",
+        "Protetică": "https://deosdental.ro/despre-noi/",
+        "Chirurgie dentară": "https://deosdental.ro/despre-noi/",
+        "Ortodonție": "https://deosdental.ro/despre-noi/",
+        "Implantologie": "https://deosdental.ro/reabilitari-complexe-laser/implanturi-dentare-asistate-laser/"
+      },
       "path": "dentisti/cluj/cluj-napoca/deos-dental-cluj-napoca.html"
     },
     {
@@ -585,6 +771,43 @@
       "path": "dentisti/cluj/cluj-napoca/eb-dent-cluj-napoca.html"
     },
     {
+      "id": "empire-dental-cluj-napoca",
+      "name": "Empire Dental",
+      "city": "Cluj-Napoca",
+      "address": "Str. Clinicilor 37",
+      "phone": "0787 352 770",
+      "website": "https://empiredental.ro/contact/",
+      "source": "https://empiredental.ro/contact/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Implantologie",
+        "Radiologie dentară"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–20:00 (conform site-ului)",
+      "service_sources": {
+        "Implantologie": "https://empiredental.ro/en/rezerva-online/",
+        "Radiologie dentară": "https://empiredental.ro/en/rezerva-online/"
+      },
+      "path": "dentisti/cluj/cluj-napoca/empire-dental-cluj-napoca.html"
+    },
+    {
+      "id": "family-dental-care-cluj",
+      "name": "Family Dental Care Clinic",
+      "city": "Cluj-Napoca",
+      "address": "Str. Constantin Brâncuși 176, et. 1",
+      "phone": "0770 832 313",
+      "website": "https://familydentalcareclinic.ro/contact/",
+      "source": "https://familydentalcareclinic.ro/contact/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–21:00",
+      "path": "dentisti/cluj-napoca/cluj-napoca/family-dental-care-cluj.html"
+    },
+    {
       "id": "gawe-dental-boutique-cluj-napoca",
       "name": "Gawe Dental Boutique",
       "city": "Cluj-Napoca",
@@ -594,9 +817,27 @@
       "source": "https://gawedental.ro/contacte/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Endodonție",
+        "Chirurgie dentară",
+        "Protetică",
+        "Ortodonție",
+        "Radiologie dentară",
+        "Albire dentară",
+        "Igienizare dentară"
+      ],
       "status": "sourced",
       "hours": "Luni–vineri 08:00–18:00",
+      "service_sources": {
+        "Endodonție": "https://gawedental.ro/tarife/",
+        "Chirurgie dentară": "https://gawedental.ro/tarife/",
+        "Protetică": "https://gawedental.ro/tarife/",
+        "Ortodonție": "https://gawedental.ro/tarife/",
+        "Radiologie dentară": "https://gawedental.ro/tarife/",
+        "Albire dentară": "https://gawedental.ro/tarife/",
+        "Igienizare dentară": "https://gawedental.ro/tarife/"
+      },
+      "price_source": "https://gawedental.ro/tarife/",
       "path": "dentisti/cluj/cluj-napoca/gawe-dental-boutique-cluj-napoca.html"
     },
     {
@@ -609,8 +850,18 @@
       "source": "https://iddentalhouse.ro/contact/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Igienizare dentară",
+        "Tratament carii",
+        "Endodonție"
+      ],
       "status": "sourced",
+      "service_sources": {
+        "Igienizare dentară": "https://iddentalhouse.ro/tarife/",
+        "Tratament carii": "https://iddentalhouse.ro/tarife/",
+        "Endodonție": "https://iddentalhouse.ro/tarife/"
+      },
+      "price_source": "https://iddentalhouse.ro/tarife/",
       "path": "dentisti/cluj/cluj-napoca/id-dental-house-cluj-napoca.html"
     },
     {
@@ -623,9 +874,73 @@
       "source": "https://www.lifedentalspa.ro/cluj/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Implantologie",
+        "Ortodonție",
+        "Stomatologie copii",
+        "Endodonție",
+        "Protetică",
+        "Parodontologie",
+        "Chirurgie dentară",
+        "Albire dentară",
+        "Igienizare dentară",
+        "Tratament carii"
+      ],
       "status": "sourced",
+      "service_sources": {
+        "Implantologie": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Ortodonție": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Stomatologie copii": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Endodonție": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Protetică": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Parodontologie": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Chirurgie dentară": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Albire dentară": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Igienizare dentară": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+        "Tratament carii": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/"
+      },
+      "price_source": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
       "path": "dentisti/cluj/cluj-napoca/life-dental-spa-cluj-napoca.html"
+    },
+    {
+      "id": "megadent-cluj-izlazului",
+      "name": "MegaDent – Izlazului",
+      "city": "Cluj-Napoca",
+      "address": "Str. Izlazului 10",
+      "phone": "0745 779 900",
+      "website": "https://megadentcluj.ro/contact",
+      "source": "https://megadentcluj.ro/contact",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Implantologie"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă cu programare",
+      "service_sources": {
+        "Implantologie": "https://clinica.megadentcluj.ro/"
+      },
+      "path": "dentisti/cluj-napoca/cluj-napoca/megadent-cluj-izlazului.html"
+    },
+    {
+      "id": "megadent-cluj-primaverii",
+      "name": "MegaDent – Primăverii",
+      "city": "Cluj-Napoca",
+      "address": "Str. Primăverii 11A",
+      "phone": "0745 779 900",
+      "website": "https://megadentcluj.ro/contact",
+      "source": "https://megadentcluj.ro/contact",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Implantologie"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă cu programare",
+      "service_sources": {
+        "Implantologie": "https://clinica.megadentcluj.ro/"
+      },
+      "path": "dentisti/cluj-napoca/cluj-napoca/megadent-cluj-primaverii.html"
     },
     {
       "id": "nest-dental-clinic-cluj-napoca",
@@ -646,6 +961,45 @@
       "path": "dentisti/cluj/cluj-napoca/nest-dental-clinic-cluj-napoca.html"
     },
     {
+      "id": "onda-dental-cluj-napoca",
+      "name": "Onda Dental",
+      "city": "Cluj-Napoca",
+      "address": "Str. Borhanciului 26",
+      "phone": "0756 192 021",
+      "website": "https://ondadental.ro/programare/",
+      "source": "https://ondadental.ro/programare/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Urgențe stomatologice",
+        "Stomatologie copii"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 10:00–22:00; weekend la cerere; urgențe zilnic 10:00–22:00",
+      "service_sources": {
+        "Urgențe stomatologice": "https://ondadental.ro/programare/",
+        "Stomatologie copii": "https://ondadental.ro/"
+      },
+      "emergency_phone": "0743 028 778",
+      "price_source": "https://ondadental.ro/preturi/",
+      "path": "dentisti/cluj/cluj-napoca/onda-dental-cluj-napoca.html"
+    },
+    {
+      "id": "petra-smiles-cluj",
+      "name": "Petra Smiles",
+      "city": "Cluj-Napoca",
+      "address": "Str. Viilor 52B, et. 1",
+      "phone": "0770 265 223",
+      "website": "https://petrasmiles.ro/contact/",
+      "source": "https://petrasmiles.ro/contact/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [],
+      "status": "sourced",
+      "hours": "Luni–vineri 09:00–21:00",
+      "path": "dentisti/cluj-napoca/cluj-napoca/petra-smiles-cluj.html"
+    },
+    {
       "id": "platinum-dental-center-cluj-napoca",
       "name": "Platinum Dental Center",
       "city": "Cluj-Napoca",
@@ -655,10 +1009,43 @@
       "source": "https://platinumdentalcenter.ro/",
       "source_type": "official",
       "checked": "2026-12-29",
-      "services": [],
+      "services": [
+        "Chirurgie dentară"
+      ],
       "status": "sourced",
       "hours": "Luni–vineri 08:00–21:00",
+      "service_sources": {
+        "Chirurgie dentară": "https://platinumdentalcenter.ro/servicii/"
+      },
+      "price_source": "https://platinumdentalcenter.ro/servicii/",
       "path": "dentisti/cluj/cluj-napoca/platinum-dental-center-cluj-napoca.html"
+    },
+    {
+      "id": "refresh-dent-cluj-napoca",
+      "name": "Refresh Dent",
+      "city": "Cluj-Napoca",
+      "address": "Str. Oașului 86–90, corp J, parter",
+      "phone": "0722 223 629",
+      "website": "https://refreshdent.ro/",
+      "source": "https://refreshdent.ro/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [
+        "Urgențe stomatologice",
+        "Igienizare dentară",
+        "Tratament carii",
+        "Endodonție"
+      ],
+      "status": "sourced",
+      "hours": "Luni–vineri 10:00–21:30",
+      "service_sources": {
+        "Urgențe stomatologice": "https://refreshdent.ro/",
+        "Igienizare dentară": "https://refreshdent.ro/",
+        "Tratament carii": "https://refreshdent.ro/",
+        "Endodonție": "https://refreshdent.ro/"
+      },
+      "emergency_phone": "0743 933 219",
+      "path": "dentisti/cluj/cluj-napoca/refresh-dent-cluj-napoca.html"
     },
     {
       "id": "regina-maria-cluj",
@@ -691,6 +1078,24 @@
       "status": "sourced",
       "hours": "Luni–vineri 09:00–21:00",
       "path": "dentisti/cluj/cluj-napoca/swiss-smile-by-ml-cluj-napoca.html"
+    },
+    {
+      "id": "the-dentist-cluj-napoca",
+      "name": "The Dentist Cluj",
+      "city": "Cluj-Napoca",
+      "address": "Bd. 21 Decembrie 1989 nr. 75",
+      "phone": "0740 362 885",
+      "website": "https://thedentist-cluj.ro/",
+      "source": "https://thedentist-cluj.ro/",
+      "source_type": "official",
+      "checked": "2026-12-29",
+      "services": [],
+      "status": "sourced",
+      "hours": "Luni–joi 08:00–20:00; vineri 08:00–14:00",
+      "price_source": "https://thedentist-cluj.ro/preturi/",
+      "hours_note": "Conform anunțului clinicii: închis între 24 decembrie 2026 și 10 ianuarie 2027; revenire anunțată la 11 ianuarie.",
+      "hours_note_source": "https://thedentist-cluj.ro/preturi/",
+      "path": "dentisti/cluj/cluj-napoca/the-dentist-cluj-napoca.html"
     },
     {
       "id": "life-dental-spa-constanta",
