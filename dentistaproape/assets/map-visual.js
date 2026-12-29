@@ -28,7 +28,7 @@
      marker.bindPopup(panel);marker.addTo(layer);
    }
    map.fitBounds(L.latLngBounds(points),{padding:[24,24],maxZoom:14,animate:false});
-   status.textContent=records.length+' obiective cartografiate. Selectează un punct pentru detalii.';
+   status.textContent=records.length+(records.length===1?' obiectiv cartografiat.':' obiective cartografiate.')+' Selectează un punct pentru detalii.';
  }
  window.DentistMap={update(data){records=data.slice();if(map){clearTimeout(timer);timer=setTimeout(draw,350);}}};
  button.addEventListener('click',async()=>{
