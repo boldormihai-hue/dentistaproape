@@ -16,3 +16,6 @@ Source-linked service metadata and clinic-published tariff links; local service 
 
 ## National CNAS snapshot
 Data source: https://data.gov.ro/dataset/lista-furnizori/resource/308000ab-0215-4c2a-b4c7-5ab718842437 (CNAS, Contracte STOM 31.03.2026.xls), CC BY 4.0. Extracted 3,698 distinct provider/CAS combinations in 42 jurisdictions. Do not treat it as current status, confirmed working addresses or unique clinic locations; the source has none of those fields. Only names and normalized CAS jurisdictions are published. One exact, independently identified legal-entity match is linked to an existing profile, not to a confirmed point of care. The original source includes tax and contract identifiers; do not copy them into the public dataset or repo.
+
+## Editorial verification queue
+Run `python src/review_queue.py` to prepare an OSM discovery queue without modifying the curated data or the published site. To add website hints from separate imports, pass `--candidate src/osm_map.json --candidate review/osm-candidates.json --candidate review/osm-missing-candidates.json`. Results are sorted by research priority, and possible matches against existing profiles go to a separate review group. Do not equate candidate records with verified clinics or automatically publish them. The default output is `review/editorial-queue.json`. Tests: `python src/test_review_queue.py`.
