@@ -1,0 +1,22 @@
+name: Dentist Aproape - remaining OSM cities
+on:
+  push:
+    branches: [relaunch-safe]
+    paths:
+      - 'relaunch/src/import_missing_osm.py'
+      - '.github/workflows/dentist-review-missing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 relaunch/src/import_missing_osm.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osm-missing-candidates
+          path: review/osm-missing-candidates.json
+          retention-days: 7

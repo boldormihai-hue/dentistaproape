@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /metric.php
+Disallow: /request.php
+Sitemap: https://dentistaproape.com/sitemap.xml
