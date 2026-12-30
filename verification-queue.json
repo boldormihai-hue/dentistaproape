@@ -1,0 +1,5797 @@
+{
+  "notice": "OSM candidates only; never auto-published or verified. Check identity and source manually.",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "records": [
+    {
+      "candidate_id": "osm-node-5838912685",
+      "name": "CMI Dr. Pantelimon",
+      "city": "Arad",
+      "address": "Strada Crasna 21-23",
+      "source": "https://www.openstreetmap.org/node/5838912685",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1222869663",
+      "name": "Cabinet Stomatologic Drijman",
+      "city": "Arad",
+      "address": "Strada Mircea Stănescu 6",
+      "source": "https://www.openstreetmap.org/node/1222869663",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8662714819",
+      "name": "Cabinete dentiști",
+      "city": "Arad",
+      "address": "Bulevardul Revoluției",
+      "source": "https://www.openstreetmap.org/node/8662714819",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-305044234",
+      "name": "Complex Stomatologic",
+      "city": "Arad",
+      "address": "Strada Călărașilor 3",
+      "source": "https://www.openstreetmap.org/way/305044234",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8728639518",
+      "name": "DemiDent",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "source": "https://www.openstreetmap.org/node/8728639518",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8655091218",
+      "name": "Dr. Ban Ramona",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "source": "https://www.openstreetmap.org/node/8655091218",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8655091117",
+      "name": "Dr. Bîrlea Alina Cornelia",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "source": "https://www.openstreetmap.org/node/8655091117",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8647605517",
+      "name": "Dr. Corina Lupu",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "source": "https://www.openstreetmap.org/node/8647605517",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8671930819",
+      "name": "Dr. Fărcuțiu Adrian",
+      "city": "Arad",
+      "address": "Strada Porumbiței",
+      "source": "https://www.openstreetmap.org/node/8671930819",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8647745919",
+      "name": "Dr. Milincovici Petronela",
+      "city": "Arad",
+      "address": "Calea Aurel Vlaicu",
+      "source": "https://www.openstreetmap.org/node/8647745919",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8668509218",
+      "name": "Dr. Răzvan Purcărea",
+      "city": "Arad",
+      "address": "Bulevardul Revoluției",
+      "source": "https://www.openstreetmap.org/node/8668509218",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8672184717",
+      "name": "Dr. Toduța Eduard Sebastian",
+      "city": "Arad",
+      "address": "Strada Petru Rareș 41",
+      "source": "https://www.openstreetmap.org/node/8672184717",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8286532117",
+      "name": "Superdent Laborator tehnica dentara Henț Marius",
+      "city": "Arad",
+      "address": "Strada Stupilor 7",
+      "source": "https://www.openstreetmap.org/node/8286532117",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8671930820",
+      "name": "Trident JB",
+      "city": "Arad",
+      "address": "Strada Porumbiței 21",
+      "source": "https://www.openstreetmap.org/node/8671930820",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13756295858",
+      "name": "Urgențe Stomatologice Non Stop",
+      "city": "Arad",
+      "address": "Strada Andrényi Károly 2-4",
+      "source": "https://www.openstreetmap.org/node/13756295858",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8671931118",
+      "name": "Vezuviu Dent",
+      "city": "Arad",
+      "address": "Strada Vezuviu 65",
+      "source": "https://www.openstreetmap.org/node/8671931118",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8283569518",
+      "name": "Vivas Dent Mc Sent 24",
+      "city": "Arad",
+      "address": "Strada Octavian Goga 21",
+      "source": "https://www.openstreetmap.org/node/8283569518",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11653857586",
+      "name": "C.M.I. Stomatologic Dr. Vasarhelyi Andrei-Traian",
+      "city": "Brașov",
+      "address": "Strada Carpaților 13",
+      "source": "https://www.openstreetmap.org/node/11653857586",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11268886876",
+      "name": "C.M.I. de Medicină dentară Dr. Gavril Elena",
+      "city": "Brașov",
+      "address": "Strada Nicolae Labiș 9B",
+      "source": "https://www.openstreetmap.org/node/11268886876",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9197426042",
+      "name": "Clasic Dent",
+      "city": "Brașov",
+      "address": "Bulevardul Saturn 12",
+      "source": "https://www.openstreetmap.org/node/9197426042",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13073801816",
+      "name": "Clinica 32",
+      "city": "Brașov",
+      "address": "Strada Mihai Viteazul 1 (Sc A)",
+      "source": "https://www.openstreetmap.org/node/13073801816",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12086831241",
+      "name": "Dental Elite",
+      "city": "Brașov",
+      "address": "Strada Mihai Viteazul 22",
+      "source": "https://www.openstreetmap.org/node/12086831241",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1572183990",
+      "name": "Denterra",
+      "city": "Brașov",
+      "address": "Bulevardul 15 Noiembrie 102",
+      "source": "https://www.openstreetmap.org/way/1572183990",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4260551060",
+      "name": "Dentrix",
+      "city": "Brașov",
+      "address": "Strada Egretei 16",
+      "source": "https://www.openstreetmap.org/node/4260551060",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4260504156",
+      "name": "Dentrix Stomatologie",
+      "city": "Brașov",
+      "address": "Strada Olteț 6",
+      "source": "https://www.openstreetmap.org/node/4260504156",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3895802588",
+      "name": "FIRST Ortho Dent",
+      "city": "Brașov",
+      "address": "Bulevardul Muncii 36",
+      "source": "https://www.openstreetmap.org/node/3895802588",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11917782832",
+      "name": "GH Dent",
+      "city": "Brașov",
+      "address": "Strada Uranus 5",
+      "source": "https://www.openstreetmap.org/node/11917782832",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12601558574",
+      "name": "Laser Dent Medical",
+      "city": "Brașov",
+      "address": "Strada Decebal 81",
+      "source": "https://www.openstreetmap.org/node/12601558574",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3895794764",
+      "name": "Lozan Dent",
+      "city": "Brașov",
+      "address": "Strada Eftimie Murgu 1",
+      "source": "https://www.openstreetmap.org/node/3895794764",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12313916136",
+      "name": "MeliDent",
+      "city": "Brașov",
+      "address": "Strada 13 Decembrie 90",
+      "source": "https://www.openstreetmap.org/node/12313916136",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12153938105",
+      "name": "A2 Dental",
+      "city": "București",
+      "address": "Bulevardul Timișoara 19",
+      "source": "https://www.openstreetmap.org/node/12153938105",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12040378630",
+      "name": "Abra Dent",
+      "city": "București",
+      "address": "Strada Mărțișor",
+      "source": "https://www.openstreetmap.org/node/12040378630",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10736968950",
+      "name": "Albi Dent",
+      "city": "București",
+      "address": "Calea Ferentari 23",
+      "source": "https://www.openstreetmap.org/node/10736968950",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4890280185",
+      "name": "Ava Clinique Stomatologie",
+      "city": "București",
+      "address": "Șoseaua Olteniței 87-99",
+      "source": "https://www.openstreetmap.org/node/4890280185",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12320402684",
+      "name": "Barbu Dental Clinic",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 6R C4",
+      "source": "https://www.openstreetmap.org/node/12320402684",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12214811180",
+      "name": "Bereș Dent",
+      "city": "București",
+      "address": "Drumul Taberei 20",
+      "source": "https://www.openstreetmap.org/node/12214811180",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6231288029",
+      "name": "Biodental Clinic",
+      "city": "București",
+      "address": "Splaiul Independenței 2H",
+      "source": "https://www.openstreetmap.org/node/6231288029",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2614716083",
+      "name": "Biodentix - cabinet stomatologic",
+      "city": "București",
+      "address": "Strada Alunișului 74",
+      "source": "https://www.openstreetmap.org/node/2614716083",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2451403781",
+      "name": "Biostom",
+      "city": "București",
+      "address": "Bulevardul Gheorghe Șincai 1",
+      "source": "https://www.openstreetmap.org/node/2451403781",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4209266192",
+      "name": "CMI Dr. Mihai Andrei Cațan",
+      "city": "București",
+      "address": "Strada Căpitan Gheorghe Preoțescu 6",
+      "source": "https://www.openstreetmap.org/node/4209266192",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1756131618",
+      "name": "CMI Dr.Costin Radu",
+      "city": "București",
+      "address": "Șoseaua Colentina 38",
+      "source": "https://www.openstreetmap.org/node/1756131618",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3733496685",
+      "name": "COLOR DENT SRL",
+      "city": "București",
+      "address": "Strada Câmpia Libertății 42",
+      "source": "https://www.openstreetmap.org/node/3733496685",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7811968281",
+      "name": "Cabinet Stomatologic Dr. Taerel",
+      "city": "București",
+      "address": "Intrarea Cuza Voda 2",
+      "source": "https://www.openstreetmap.org/node/7811968281",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3994866010",
+      "name": "Cabinet stomatologic - Dr. Alexandru Necula",
+      "city": "București",
+      "address": "Bulevardul Mareșal Alexandru Averescu 40",
+      "source": "https://www.openstreetmap.org/node/3994866010",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5174380488",
+      "name": "Cabinet stomatologic Dr. Aurora Paraschiv",
+      "city": "București",
+      "address": "Șoseaua Berceni 11",
+      "source": "https://www.openstreetmap.org/node/5174380488",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4470940789",
+      "name": "Cabinet stomatologic, laborator",
+      "city": "București",
+      "address": "Strada Locotenent Victor Manu 71A",
+      "source": "https://www.openstreetmap.org/node/4470940789",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10769049803",
+      "name": "Ciso Medical",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 14",
+      "source": "https://www.openstreetmap.org/node/10769049803",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10743323643",
+      "name": "Clever Dental",
+      "city": "București",
+      "address": "Strada Jiului 17",
+      "source": "https://www.openstreetmap.org/node/10743323643",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2702340279",
+      "name": "Clinica 32",
+      "city": "București",
+      "address": "Strada Scărlătescu 3",
+      "source": "https://www.openstreetmap.org/node/2702340279",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12324393272",
+      "name": "Clinica Dentara Militari",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 71",
+      "source": "https://www.openstreetmap.org/node/12324393272",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10697897715",
+      "name": "Clinica Dr. Andrei Capră",
+      "city": "București",
+      "address": "Intrarea Vlad Județul 62",
+      "source": "https://www.openstreetmap.org/node/10697897715",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12320402685",
+      "name": "Clinica Victoria",
+      "city": "București",
+      "address": "Bulevardul Doina Cornea 4",
+      "source": "https://www.openstreetmap.org/node/12320402685",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6320945546",
+      "name": "Clinica de stomatologie Dr. Laufer",
+      "city": "București",
+      "address": "Drumul Pădurea Neagră 24",
+      "source": "https://www.openstreetmap.org/node/6320945546",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-458962206",
+      "name": "Clinica stomatologică Dr. Toma Adrian",
+      "city": "București",
+      "address": "Șoseaua Giurgiului",
+      "source": "https://www.openstreetmap.org/way/458962206",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4475578536",
+      "name": "Clinică stomatologică, radiologie dentară",
+      "city": "București",
+      "address": "Șoseaua Berceni",
+      "source": "https://www.openstreetmap.org/node/4475578536",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9843258625",
+      "name": "Complet Dental",
+      "city": "București",
+      "address": "Strada Matei Basarab",
+      "source": "https://www.openstreetmap.org/node/9843258625",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1545459472",
+      "name": "DeltaSmile",
+      "city": "București",
+      "address": "Bulevardul Basarabia 170-176",
+      "source": "https://www.openstreetmap.org/way/1545459472",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5550906912",
+      "name": "Dent Clinica Dentară",
+      "city": "București",
+      "address": "Bulevardul Dimitrie Cantemir 20",
+      "source": "https://www.openstreetmap.org/node/5550906912",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6879839633",
+      "name": "Dent Plus",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 69",
+      "source": "https://www.openstreetmap.org/node/6879839633",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2267927361",
+      "name": "DentaField Clinic",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu 18",
+      "source": "https://www.openstreetmap.org/node/2267927361",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12153938103",
+      "name": "Dentago",
+      "city": "București",
+      "address": "Bulevardul Timișoara 17B",
+      "source": "https://www.openstreetmap.org/node/12153938103",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12214811174",
+      "name": "Dentaimplant",
+      "city": "București",
+      "address": "Strada Mihaela Ruxandra Marcu 2",
+      "source": "https://www.openstreetmap.org/node/12214811174",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10951647273",
+      "name": "Dental As",
+      "city": "București",
+      "address": "Șoseaua Nicolae Titulescu 3",
+      "source": "https://www.openstreetmap.org/node/10951647273",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6053554486",
+      "name": "Dental Campus",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 69",
+      "source": "https://www.openstreetmap.org/node/6053554486",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14095056463",
+      "name": "Dental Catted",
+      "city": "București",
+      "address": "Strada Emil Racoviță 26",
+      "source": "https://www.openstreetmap.org/node/14095056463",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-450620631",
+      "name": "Dental Center Băneasa",
+      "city": "București",
+      "address": "Strada Belizarie 23",
+      "source": "https://www.openstreetmap.org/node/450620631",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12616232010",
+      "name": "Dental Diamonds Studio – Clinică Dentară",
+      "city": "București",
+      "address": "Strada Alexandru Constantinescu 20",
+      "source": "https://www.openstreetmap.org/node/12616232010",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-889567915",
+      "name": "Dental Hospital Romania",
+      "city": "București",
+      "address": "Strada Răcari 5",
+      "source": "https://www.openstreetmap.org/way/889567915",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-905092661",
+      "name": "Dental Hospital Romania Militari",
+      "city": "București",
+      "address": "Intrarea Caravanei 9",
+      "source": "https://www.openstreetmap.org/way/905092661",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9917151865",
+      "name": "Dental Medical",
+      "city": "București",
+      "address": "Bulevardul Ion Ionescu de la Brad 5",
+      "source": "https://www.openstreetmap.org/node/9917151865",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6513700354",
+      "name": "Dental Pallace",
+      "city": "București",
+      "address": "Bulevardul General Gheorghe Magheru 43",
+      "source": "https://www.openstreetmap.org/node/6513700354",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14210106801",
+      "name": "Dental Planet",
+      "city": "București",
+      "address": "Strada Țărăncuței 10B",
+      "source": "https://www.openstreetmap.org/node/14210106801",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13361403220",
+      "name": "Dental Plus B.M.",
+      "city": "București",
+      "address": "Strada V. V. Stanciu 16",
+      "source": "https://www.openstreetmap.org/node/13361403220",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2443466774",
+      "name": "Dental Style",
+      "city": "București",
+      "address": "Bulevardul General Paul Teodorescu 8",
+      "source": "https://www.openstreetmap.org/node/2443466774",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12631706629",
+      "name": "Dental Turism Clinic",
+      "city": "București",
+      "address": "Bulevardul Decebal 18",
+      "source": "https://www.openstreetmap.org/node/12631706629",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11793072270",
+      "name": "Dentarbre Dental Clinic",
+      "city": "București",
+      "address": "Șoseaua Colentina 16",
+      "source": "https://www.openstreetmap.org/node/11793072270",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6053537389",
+      "name": "Dentisan Denta",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 71",
+      "source": "https://www.openstreetmap.org/node/6053537389",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9717522069",
+      "name": "Dentist Who",
+      "city": "București",
+      "address": "Șoseaua Ștefan cel Mare 39",
+      "source": "https://www.openstreetmap.org/node/9717522069",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13749308611",
+      "name": "DentoCare",
+      "city": "București",
+      "address": "Șoseaua Virtuții 2C",
+      "source": "https://www.openstreetmap.org/node/13749308611",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7296719726",
+      "name": "Dentology",
+      "city": "București",
+      "address": "Șoseaua Virtuții 13",
+      "source": "https://www.openstreetmap.org/node/7296719726",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2496353024",
+      "name": "Dentotal",
+      "city": "București",
+      "address": "Bulevardul Mircea Vodă 24D",
+      "source": "https://www.openstreetmap.org/node/2496353024",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10210369418",
+      "name": "DigiRX - radiologie dentară",
+      "city": "București",
+      "address": "Șoseaua Mihai Bravu",
+      "source": "https://www.openstreetmap.org/node/10210369418",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14016715801",
+      "name": "DigiRay - Radiologie si tomografie dentara",
+      "city": "București",
+      "address": "Strada Sergent Ilie Petre 87",
+      "source": "https://www.openstreetmap.org/node/14016715801",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13008507488",
+      "name": "Dinfinity",
+      "city": "București",
+      "address": "Drumul Dealu Bradului ",
+      "source": "https://www.openstreetmap.org/node/13008507488",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4100370846",
+      "name": "DipaDent",
+      "city": "București",
+      "address": "Strada Sfântul Elefterie 47-49",
+      "source": "https://www.openstreetmap.org/node/4100370846",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8033206634",
+      "name": "Domenii Dental Clinic",
+      "city": "București",
+      "address": "Strada Dumitru Zosima 86",
+      "source": "https://www.openstreetmap.org/node/8033206634",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4672680390",
+      "name": "Dorobanti Dental clinic",
+      "city": "București",
+      "address": "Strada Muzeul Zambaccian 34",
+      "source": "https://www.openstreetmap.org/node/4672680390",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11727115795",
+      "name": "Dr. Ardeleanu",
+      "city": "București",
+      "address": "Strada Progresului 1",
+      "source": "https://www.openstreetmap.org/node/11727115795",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12134264660",
+      "name": "Dr. Geanta Daniela",
+      "city": "București",
+      "address": "Bulevardul Timișoara 101P",
+      "source": "https://www.openstreetmap.org/node/12134264660",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12042408797",
+      "name": "Dr. Mihaela Camelia Bondoc",
+      "city": "București",
+      "address": "Strada Moinești 8",
+      "source": "https://www.openstreetmap.org/node/12042408797",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4422913689",
+      "name": "Dr. Mohamad Ag Almuzain",
+      "city": "București",
+      "address": "Aleea Circului",
+      "source": "https://www.openstreetmap.org/node/4422913689",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2912416960",
+      "name": "Dr. Popa Ruxandra",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 158",
+      "source": "https://www.openstreetmap.org/node/2912416960",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12042408794",
+      "name": "Dr. Radutiu Bogdan",
+      "city": "București",
+      "address": "Strada Moinești 8",
+      "source": "https://www.openstreetmap.org/node/12042408794",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12214811170",
+      "name": "Dr. Roșca",
+      "city": "București",
+      "address": "Drumul Taberei 14",
+      "source": "https://www.openstreetmap.org/node/12214811170",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5425460737",
+      "name": "EMMA DENTAL CARE",
+      "city": "București",
+      "address": "Bulevardul Basarabia 90",
+      "source": "https://www.openstreetmap.org/node/5425460737",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4502812489",
+      "name": "Era Dent",
+      "city": "București",
+      "address": "Strada Locotenent Aviator Radu Beller 33",
+      "source": "https://www.openstreetmap.org/node/4502812489",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14378699331",
+      "name": "Esmile by Dr. Eidelman",
+      "city": "București",
+      "address": "Strada Argentina 34",
+      "source": "https://www.openstreetmap.org/node/14378699331",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12132351081",
+      "name": "Eurosmile",
+      "city": "București",
+      "address": "Drumul Valea Doftanei 121-125",
+      "source": "https://www.openstreetmap.org/node/12132351081",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4132672399",
+      "name": "Excel Dent",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu",
+      "source": "https://www.openstreetmap.org/node/4132672399",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3707528309",
+      "name": "F.M. Medident - Piața Victoriei",
+      "city": "București",
+      "address": "Bulevardul Iancu de Hunedoara 6",
+      "source": "https://www.openstreetmap.org/node/3707528309",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3220411079",
+      "name": "FDent - Adriana Feier",
+      "city": "București",
+      "address": "Strada Traian 57",
+      "source": "https://www.openstreetmap.org/node/3220411079",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9943494835",
+      "name": "FM Dental Clinic",
+      "city": "București",
+      "address": "Șoseaua Banatului 14",
+      "source": "https://www.openstreetmap.org/node/9943494835",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5105402220",
+      "name": "Favorit Dental Clinic",
+      "city": "București",
+      "address": "Bulevardul Drumul Taberei 27",
+      "source": "https://www.openstreetmap.org/node/5105402220",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4341332913",
+      "name": "Gandrabur Dent",
+      "city": "București",
+      "address": "Strada Sergent Nițu Vasile 53A",
+      "source": "https://www.openstreetmap.org/node/4341332913",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12324393278",
+      "name": "Geo Dentist",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 160",
+      "source": "https://www.openstreetmap.org/node/12324393278",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12922602228",
+      "name": "HDC Dental",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu",
+      "source": "https://www.openstreetmap.org/node/12922602228",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-846625671",
+      "name": "Happy Smile Laboratory Dental Clinic",
+      "city": "București",
+      "address": "Strada Aviator Adrian Iovan 5",
+      "source": "https://www.openstreetmap.org/way/846625671",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1808646522",
+      "name": "Imagedent Stomatologie-Radiologie",
+      "city": "București",
+      "address": "Calea 13 Septembrie 197",
+      "source": "https://www.openstreetmap.org/node/1808646522",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3932107833",
+      "name": "Imperial Dent",
+      "city": "București",
+      "address": "Strada Turturelelor 11B",
+      "source": "https://www.openstreetmap.org/node/3932107833",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4818368652",
+      "name": "Implant & Esthetic Center",
+      "city": "București",
+      "address": "Strada Lujerului 50",
+      "source": "https://www.openstreetmap.org/node/4818368652",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1474132490",
+      "name": "InGenio Dent",
+      "city": "București",
+      "address": "Bulevardul Chișinău 9",
+      "source": "https://www.openstreetmap.org/way/1474132490",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5722816421",
+      "name": "Intermedica",
+      "city": "București",
+      "address": "Calea Vitan",
+      "source": "https://www.openstreetmap.org/node/5722816421",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12638014801",
+      "name": "Jikodent",
+      "city": "București",
+      "address": "Drumul Taberei 21, Bloc 1S14",
+      "source": "https://www.openstreetmap.org/node/12638014801",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4774928422",
+      "name": "Karies Dent",
+      "city": "București",
+      "address": "Șoseaua Ștefan cel Mare 232",
+      "source": "https://www.openstreetmap.org/node/4774928422",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12546067060",
+      "name": "LC Dental",
+      "city": "București",
+      "address": "Strada Viorele 51",
+      "source": "https://www.openstreetmap.org/node/12546067060",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4353586307",
+      "name": "Life Dental Spa Victoriei - Clinica Dentara Laser",
+      "city": "București",
+      "address": "Strada Frumoasă 42A",
+      "source": "https://www.openstreetmap.org/node/4353586307",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12318869854",
+      "name": "Lyrdent",
+      "city": "București",
+      "address": "Șoseaua Orhideelor 19",
+      "source": "https://www.openstreetmap.org/node/12318869854",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1100701113",
+      "name": "M3 Dent",
+      "city": "București",
+      "address": "Bulevardul Expoziției 4C",
+      "source": "https://www.openstreetmap.org/way/1100701113",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10576230744",
+      "name": "Neoclinique Nord",
+      "city": "București",
+      "address": "Șoseaua București-Ploiești 89A",
+      "source": "https://www.openstreetmap.org/node/10576230744",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14495646704",
+      "name": "Neoclinique Unirii",
+      "city": "București",
+      "address": "Strada Theodor D. Speranția 14",
+      "source": "https://www.openstreetmap.org/node/14495646704",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10168955382",
+      "name": "New Dent",
+      "city": "București",
+      "address": "Bulevardul Bucureștii Noi 50A",
+      "source": "https://www.openstreetmap.org/node/10168955382",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5212513955",
+      "name": "New Dental",
+      "city": "București",
+      "address": "Strada Pictor Daniel Rosenthal 41",
+      "source": "https://www.openstreetmap.org/node/5212513955",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12196791051",
+      "name": "Nicodent",
+      "city": "București",
+      "address": "Strada Serg. Alexandru Cutieru 25A",
+      "source": "https://www.openstreetmap.org/node/12196791051",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4434319190",
+      "name": "No Pain",
+      "city": "București",
+      "address": "Bulevardul Chișinău 75",
+      "source": "https://www.openstreetmap.org/node/4434319190",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3069844972",
+      "name": "NoaDent",
+      "city": "București",
+      "address": "Șoseaua Pipera 42",
+      "source": "https://www.openstreetmap.org/node/3069844972",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2615974504",
+      "name": "Omnia Dental",
+      "city": "București",
+      "address": "Strada Grigore Cobălcescu 42",
+      "source": "https://www.openstreetmap.org/node/2615974504",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5995269699",
+      "name": "Onyssdent 2000",
+      "city": "București",
+      "address": "Strada Gârniței",
+      "source": "https://www.openstreetmap.org/node/5995269699",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4695667491",
+      "name": "Oral Care",
+      "city": "București",
+      "address": "Bulevardul Eroii Sanitari 65",
+      "source": "https://www.openstreetmap.org/node/4695667491",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12214811169",
+      "name": "Orizont Dental Clinic",
+      "city": "București",
+      "address": "Strada Mihaela Ruxandra Marcu 4",
+      "source": "https://www.openstreetmap.org/node/12214811169",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12324393268",
+      "name": "Pars Dent",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 166",
+      "source": "https://www.openstreetmap.org/node/12324393268",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1107771586",
+      "name": "Plaza Dent",
+      "city": "București",
+      "address": "Strada Fruntaș Gheorghe Rostogolea 1",
+      "source": "https://www.openstreetmap.org/way/1107771586",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12324393254",
+      "name": "Princess Cabinet",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 69",
+      "source": "https://www.openstreetmap.org/node/12324393254",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5548760096",
+      "name": "Q Med Radiologie",
+      "city": "București",
+      "address": "Strada Petrolului 2A",
+      "source": "https://www.openstreetmap.org/node/5548760096",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8026539582",
+      "name": "Q-Dent",
+      "city": "București",
+      "address": "Bulevardul Ion Mihalache 329",
+      "source": "https://www.openstreetmap.org/node/8026539582",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2288470853",
+      "name": "Qmed",
+      "city": "București",
+      "address": "Strada Reșița 37",
+      "source": "https://www.openstreetmap.org/node/2288470853",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12323225520",
+      "name": "Regina Maria",
+      "city": "București",
+      "address": "Bulevardul Theodor Pallady 49A",
+      "source": "https://www.openstreetmap.org/node/12323225520",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9958795700",
+      "name": "Regina Maria Dental Clinics",
+      "city": "București",
+      "address": "Strada Nicolae G. Caramfil 41",
+      "source": "https://www.openstreetmap.org/node/9958795700",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12964827742",
+      "name": "Regina Maria Dental Clinics (Academia Spațială)",
+      "city": "București",
+      "address": "Strada Louis Blanc 19B",
+      "source": "https://www.openstreetmap.org/node/12964827742",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4090008724",
+      "name": "SADIGHIAN Dental Clinic",
+      "city": "București",
+      "address": "Strada Erou Pritopescu Constantin 38",
+      "source": "https://www.openstreetmap.org/node/4090008724",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12300368242",
+      "name": "Sanus Dentes",
+      "city": "București",
+      "address": "Bulevardul Gheorghe Duca 10-22",
+      "source": "https://www.openstreetmap.org/node/12300368242",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1722794531",
+      "name": "Semendent",
+      "city": "București",
+      "address": "Șoseaua Colentina 37",
+      "source": "https://www.openstreetmap.org/node/1722794531",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4434318792",
+      "name": "SensoDento",
+      "city": "București",
+      "address": "Strada Dristorului 112",
+      "source": "https://www.openstreetmap.org/node/4434318792",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6237011306",
+      "name": "Smilemed",
+      "city": "București",
+      "address": "Strada Doctor Joseph Lister 15",
+      "source": "https://www.openstreetmap.org/node/6237011306",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8026543707",
+      "name": "Soladent",
+      "city": "București",
+      "address": "Bulevardul Ion Mihalache 150",
+      "source": "https://www.openstreetmap.org/node/8026543707",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4890187665",
+      "name": "Spektra Dent",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu",
+      "source": "https://www.openstreetmap.org/node/4890187665",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12214811165",
+      "name": "Stephanie's Dental Clinic",
+      "city": "București",
+      "address": "Strada Poiana Câmpina 1",
+      "source": "https://www.openstreetmap.org/node/12214811165",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4119279693",
+      "name": "SymetriqueDent",
+      "city": "București",
+      "address": "Strada Viitorului",
+      "source": "https://www.openstreetmap.org/node/4119279693",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6054061722",
+      "name": "Twin Dent",
+      "city": "București",
+      "address": "Calea 13 Septembrie 81",
+      "source": "https://www.openstreetmap.org/node/6054061722",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13598128410",
+      "name": "Upgrade Dental",
+      "city": "București",
+      "address": "Strada Buzești",
+      "source": "https://www.openstreetmap.org/node/13598128410",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12042408788",
+      "name": "Vera Med",
+      "city": "București",
+      "address": "Strada Moinești 2",
+      "source": "https://www.openstreetmap.org/node/12042408788",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4890280186",
+      "name": "YTS Dental View - radiologie dentară",
+      "city": "București",
+      "address": "Șoseaua Olteniței 87-99",
+      "source": "https://www.openstreetmap.org/node/4890280186",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3947252936",
+      "name": "YTS-Dental View",
+      "city": "București",
+      "address": "Șoseaua Mihai Bravu 223",
+      "source": "https://www.openstreetmap.org/node/3947252936",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12042408796",
+      "name": "Zambet Dent",
+      "city": "București",
+      "address": "Strada Moinești 8",
+      "source": "https://www.openstreetmap.org/node/12042408796",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5119114902",
+      "name": "iDentity",
+      "city": "București",
+      "address": "Șoseaua București-Ploiești 17",
+      "source": "https://www.openstreetmap.org/node/5119114902",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2834526109",
+      "name": "Ari Dent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Horea 44",
+      "source": "https://www.openstreetmap.org/node/2834526109",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3623015263",
+      "name": "BKT Dent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Fântânele",
+      "source": "https://www.openstreetmap.org/node/3623015263",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9734227962",
+      "name": "Borhanci Dental",
+      "city": "Cluj-Napoca",
+      "address": "Strada Bocskai István 4",
+      "source": "https://www.openstreetmap.org/node/9734227962",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4524478733",
+      "name": "Cabinet Stomatologic Dr. Oana Muntean",
+      "city": "Cluj-Napoca",
+      "address": "Strada Siretului 45",
+      "source": "https://www.openstreetmap.org/node/4524478733",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11684010222",
+      "name": "Cabinet de medicină dentară Dr. Anca Artenie",
+      "city": "Cluj-Napoca",
+      "address": "Strada Iuliu Maniu 12",
+      "source": "https://www.openstreetmap.org/node/11684010222",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13269653301",
+      "name": "Cabinet medical de stomatologie Roots Dental Office srl",
+      "city": "Cluj-Napoca",
+      "address": "Strada Republicii 97",
+      "source": "https://www.openstreetmap.org/node/13269653301",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11123643049",
+      "name": "Cabinet stomatologic Dr Alexa Cristina",
+      "city": "Cluj-Napoca",
+      "address": "Strada Grigore Alexandrescu 33",
+      "source": "https://www.openstreetmap.org/node/11123643049",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-10233017939",
+      "name": "Cabinet stomatologic Dr. Binta Vadim",
+      "city": "Cluj-Napoca",
+      "address": "Strada Grigore Alexandrescu 15",
+      "source": "https://www.openstreetmap.org/node/10233017939",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2817551007",
+      "name": "Cabinet stomatologic Dr. Gafta Persida",
+      "city": "Cluj-Napoca",
+      "address": "Strada Horea 43",
+      "source": "https://www.openstreetmap.org/node/2817551007",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2860654010",
+      "name": "Cabinet stomatologic Marius Miclea",
+      "city": "Cluj-Napoca",
+      "address": "Strada Craiova 2",
+      "source": "https://www.openstreetmap.org/node/2860654010",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2810933033",
+      "name": "Cabinet stomatologic StarDent",
+      "city": "Cluj-Napoca",
+      "address": "Strada București 51/ ap1",
+      "source": "https://www.openstreetmap.org/node/2810933033",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2811073192",
+      "name": "Confidens Art",
+      "city": "Cluj-Napoca",
+      "address": "Strada Florilor 192A",
+      "source": "https://www.openstreetmap.org/node/2811073192",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5973980945",
+      "name": "Dental Clinique Florești",
+      "city": "Cluj-Napoca",
+      "address": "Strada Tăuțiului 208",
+      "source": "https://www.openstreetmap.org/node/5973980945",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8257938810",
+      "name": "Dentavision",
+      "city": "Cluj-Napoca",
+      "address": "Str. Bună Ziua 41",
+      "source": "https://www.openstreetmap.org/node/8257938810",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1670211928",
+      "name": "Dentisan",
+      "city": "Cluj-Napoca",
+      "address": "Bulevardul 21 Decembrie 1989 134",
+      "source": "https://www.openstreetmap.org/node/1670211928",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13403839753",
+      "name": "DigiRay",
+      "city": "Cluj-Napoca",
+      "address": "Bulevardul Nicolae Titulescu 18A",
+      "source": "https://www.openstreetmap.org/node/13403839753",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2671968924",
+      "name": "Dr Maghear Andrei Șfan",
+      "city": "Cluj-Napoca",
+      "address": "Strada Constantin Brâncuși 1",
+      "source": "https://www.openstreetmap.org/node/2671968924",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4128167959",
+      "name": "Dr. Chiorean Eugenia",
+      "city": "Cluj-Napoca",
+      "address": "Piața Mihai Viteazu 34-35",
+      "source": "https://www.openstreetmap.org/node/4128167959",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3623080653",
+      "name": "Dr. Haiduc",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 55",
+      "source": "https://www.openstreetmap.org/node/3623080653",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3623020489",
+      "name": "Dr. Lazar Flavia",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 15",
+      "source": "https://www.openstreetmap.org/node/3623020489",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3219889307",
+      "name": "Dr. Luana Mija",
+      "city": "Cluj-Napoca",
+      "address": "Strada Constantin Brâncoveanu 28",
+      "source": "https://www.openstreetmap.org/node/3219889307",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4582412092",
+      "name": "M Dent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Arieșului 102",
+      "source": "https://www.openstreetmap.org/node/4582412092",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-316635677",
+      "name": "MB Dental",
+      "city": "Cluj-Napoca",
+      "address": "Strada Salcâmului 21",
+      "source": "https://www.openstreetmap.org/way/316635677",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9358233863",
+      "name": "Mirdent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Liviu Rebreanu 27",
+      "source": "https://www.openstreetmap.org/node/9358233863",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2820208755",
+      "name": "MyDentist",
+      "city": "Cluj-Napoca",
+      "address": "Strada Unirii 1",
+      "source": "https://www.openstreetmap.org/node/2820208755",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3623048022",
+      "name": "Nadelsan-Dr. Hassoun Viorica",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 25/10",
+      "source": "https://www.openstreetmap.org/node/3623048022",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2821560213",
+      "name": "Ortoelitte",
+      "city": "Cluj-Napoca",
+      "address": "Strada Caracal 3",
+      "source": "https://www.openstreetmap.org/node/2821560213",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7728644098",
+      "name": "Paris Dental Clinic",
+      "city": "Cluj-Napoca",
+      "address": "Paris 23",
+      "source": "https://www.openstreetmap.org/node/7728644098",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2817551004",
+      "name": "Prof. Dr. Câmpian Radu Septimiu",
+      "city": "Cluj-Napoca",
+      "address": "Strada Horea 43",
+      "source": "https://www.openstreetmap.org/node/2817551004",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3667170858",
+      "name": "Smart Dental",
+      "city": "Cluj-Napoca",
+      "address": "Calea Dorobanților 105",
+      "source": "https://www.openstreetmap.org/node/3667170858",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13269660201",
+      "name": "Smart Dental - clinică stomatologică",
+      "city": "Cluj-Napoca",
+      "address": "Strada Republicii 102",
+      "source": "https://www.openstreetmap.org/node/13269660201",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6925079092",
+      "name": "C.M.I Rusu A. Elena",
+      "city": "Constanța",
+      "address": "Strada Adamclisi 2",
+      "source": "https://www.openstreetmap.org/node/6925079092",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8251031767",
+      "name": "DOLCE DENTA",
+      "city": "Constanța",
+      "address": "Bulevardul I. C. Brătianu 60",
+      "source": "https://www.openstreetmap.org/node/8251031767",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-876449564",
+      "name": "Dental City Griviței",
+      "city": "Constanța",
+      "address": "Strada Gheorghe Lazăr 17",
+      "source": "https://www.openstreetmap.org/way/876449564",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1155017816",
+      "name": "Dental City Poporului",
+      "city": "Constanța",
+      "address": "Strada Poporului 76",
+      "source": "https://www.openstreetmap.org/way/1155017816",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4001262141",
+      "name": "Dental Expert Image",
+      "city": "Constanța",
+      "address": "Bulevardul Tomis 297",
+      "source": "https://www.openstreetmap.org/node/4001262141",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3789998538",
+      "name": "Dental Harmony",
+      "city": "Constanța",
+      "address": "Aleea Garofiței",
+      "source": "https://www.openstreetmap.org/node/3789998538",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1490607730",
+      "name": "DentoKinetic Groupe",
+      "city": "Constanța",
+      "address": "Strada Mircea cel Bătrân 52A",
+      "source": "https://www.openstreetmap.org/node/1490607730",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5926488536",
+      "name": "Dr. Dan-Andrei Aldeș",
+      "city": "Constanța",
+      "address": "Strada Timișanei 61",
+      "source": "https://www.openstreetmap.org/node/5926488536",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9232523600",
+      "name": "Dr. Mihai Irina",
+      "city": "Constanța",
+      "address": "Strada Pictor Nicolae Grigorescu 55",
+      "source": "https://www.openstreetmap.org/node/9232523600",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11267274266",
+      "name": "Flower Dent",
+      "city": "Constanța",
+      "address": "Bulevardul Tomis 218",
+      "source": "https://www.openstreetmap.org/node/11267274266",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13647017701",
+      "name": "MEDICAL DENT",
+      "city": "Constanța",
+      "address": "Bulevardul 1 Decembrie 1918 27",
+      "source": "https://www.openstreetmap.org/node/13647017701",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6276348387",
+      "name": "Natasha Nina Marin",
+      "city": "Constanța",
+      "address": "Strada George Enescu 26",
+      "source": "https://www.openstreetmap.org/node/6276348387",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-135848533",
+      "name": "Radius Dent",
+      "city": "Constanța",
+      "address": "Bulevardul Ferdinand 47",
+      "source": "https://www.openstreetmap.org/way/135848533",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8290498976",
+      "name": "ToldiMED Dental Center",
+      "city": "Constanța",
+      "address": "Bulevardul Mamaia 222",
+      "source": "https://www.openstreetmap.org/node/8290498976",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-375814088",
+      "name": "Tratadent",
+      "city": "Constanța",
+      "address": "Strada I. Gh. Duca 55",
+      "source": "https://www.openstreetmap.org/way/375814088",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-8290432794",
+      "name": "tudent",
+      "city": "Constanța",
+      "address": "Strada Crișana 2",
+      "source": "https://www.openstreetmap.org/node/8290432794",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9526779359",
+      "name": "Clinica Dr. M",
+      "city": "Craiova",
+      "address": "Strada Păstorului 18",
+      "source": "https://www.openstreetmap.org/node/9526779359",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9626674502",
+      "name": "Dental32- Stomatologie Copii si Adulti",
+      "city": "Craiova",
+      "address": "Strada Împăratul Traian 10",
+      "source": "https://www.openstreetmap.org/node/9626674502",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12637268230",
+      "name": "Dr Girleanu Cristina Luiza",
+      "city": "Craiova",
+      "address": "Strada Toporași 27",
+      "source": "https://www.openstreetmap.org/node/12637268230",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2530783072",
+      "name": "Gogoneață Dan",
+      "city": "Craiova",
+      "address": "Calea București 57",
+      "source": "https://www.openstreetmap.org/node/2530783072",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-3423250862",
+      "name": "Magic Dent",
+      "city": "Craiova",
+      "address": "Strada George Enescu",
+      "source": "https://www.openstreetmap.org/node/3423250862",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14475628675",
+      "name": "StomaArt",
+      "city": "Craiova",
+      "address": "Bulevardul 1 Mai 48",
+      "source": "https://www.openstreetmap.org/node/14475628675",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-603891979",
+      "name": "Aestetica",
+      "city": "Iași",
+      "address": "52",
+      "source": "https://www.openstreetmap.org/node/603891979",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1352806751",
+      "name": "Bucurdent",
+      "city": "Iași",
+      "address": "Strada Octav Mayer 3",
+      "source": "https://www.openstreetmap.org/node/1352806751",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-677511734",
+      "name": "Cabinet Stomatologic dr G. Costin",
+      "city": "Iași",
+      "address": "Strada Vasile Stroescu 16",
+      "source": "https://www.openstreetmap.org/node/677511734",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-207087399",
+      "name": "Clinica Acatrinei",
+      "city": "Iași",
+      "address": "Strada Teodor Codrescu 6C",
+      "source": "https://www.openstreetmap.org/way/207087399",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6027209908",
+      "name": "CopouDent",
+      "city": "Iași",
+      "address": "Strada Oastei",
+      "source": "https://www.openstreetmap.org/node/6027209908",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-603036714",
+      "name": "Dentimed",
+      "city": "Iași",
+      "address": "6",
+      "source": "https://www.openstreetmap.org/node/603036714",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-334681247",
+      "name": "Dentist Iasi",
+      "city": "Iași",
+      "address": "Strada Sfântul Andrei 6C",
+      "source": "https://www.openstreetmap.org/way/334681247",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7176838285",
+      "name": "Dr. Liliana Panfil",
+      "city": "Iași",
+      "address": "Strada General Henri Mathias Berthelot",
+      "source": "https://www.openstreetmap.org/node/7176838285",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4342799492",
+      "name": "Dr. Moldoveanu Coralia-Mina",
+      "city": "Iași",
+      "address": "Strada Eternitate",
+      "source": "https://www.openstreetmap.org/node/4342799492",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14455799501",
+      "name": "Dredenta",
+      "city": "Iași",
+      "address": "Aleea Mihail Sadoveanu 46",
+      "source": "https://www.openstreetmap.org/node/14455799501",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13794727052",
+      "name": "ROOTS DENTAL CLINIC Iasi",
+      "city": "Iași",
+      "address": "Strada Silvestru 2",
+      "source": "https://www.openstreetmap.org/node/13794727052",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4002226411",
+      "name": "Uzina de zambete",
+      "city": "Iași",
+      "address": "Bulevardul Nicolae Iorga 6",
+      "source": "https://www.openstreetmap.org/node/4002226411",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-9711519978",
+      "name": "dentID",
+      "city": "Iași",
+      "address": "Șoseaua Arcu 9",
+      "source": "https://www.openstreetmap.org/node/9711519978",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-12412906265",
+      "name": "Rodenta 1 - Radiologie Dentara",
+      "city": "Oradea",
+      "address": "Strada George Enescu 22",
+      "source": "https://www.openstreetmap.org/node/12412906265",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-319485735",
+      "name": "Clinica Trambitas",
+      "city": "Pitești",
+      "address": "Strada Pictor Nicolae Grigorescu 36",
+      "source": "https://www.openstreetmap.org/way/319485735",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-14124734655",
+      "name": "Geodent Smile",
+      "city": "Pitești",
+      "address": "Aleea Poieniței 2",
+      "source": "https://www.openstreetmap.org/node/14124734655",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4171860536",
+      "name": "Teddy Care",
+      "city": "Pitești",
+      "address": "Strada Smeurei 58",
+      "source": "https://www.openstreetmap.org/node/4171860536",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-790226858",
+      "name": "Arusydent",
+      "city": "Ploiești",
+      "address": "Strada Gheorghe Doja 147",
+      "source": "https://www.openstreetmap.org/way/790226858",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6536027029",
+      "name": "CMI Dr. Popescu Raluca Ioana",
+      "city": "Ploiești",
+      "address": "Strada Branciog 3",
+      "source": "https://www.openstreetmap.org/node/6536027029",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1784944840",
+      "name": "CharmDental Dr. Enachescu",
+      "city": "Ploiești",
+      "address": "Strada Bucegi 13",
+      "source": "https://www.openstreetmap.org/node/1784944840",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4045506686",
+      "name": "Dentoval",
+      "city": "Ploiești",
+      "address": "Strada Gheorghe Doja",
+      "source": "https://www.openstreetmap.org/node/4045506686",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-922739832",
+      "name": "Ethic Dent",
+      "city": "Ploiești",
+      "address": "Strada Gheorghe Grigore Cantacuzino",
+      "source": "https://www.openstreetmap.org/way/922739832",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-475852301",
+      "name": "Help Med Stomatologie",
+      "city": "Ploiești",
+      "address": "Strada Nicolae Bălcescu",
+      "source": "https://www.openstreetmap.org/node/475852301",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11423481882",
+      "name": "Nistor Dental Clinic",
+      "city": "Ploiești",
+      "address": "Strada Rahovei 13",
+      "source": "https://www.openstreetmap.org/node/11423481882",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-643290319",
+      "name": "ProSmile Med - Clinică de Medicină Dentară",
+      "city": "Ploiești",
+      "address": "Strada Bobâlna 81A",
+      "source": "https://www.openstreetmap.org/way/643290319",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-431837381",
+      "name": "Cabinet Ortodontie",
+      "city": "Sibiu",
+      "address": "Strada Eroilor 25",
+      "source": "https://www.openstreetmap.org/way/431837381",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-11089452918",
+      "name": "Cabinet stomatologic Luca Marius",
+      "city": "Sibiu",
+      "address": "Strada Hațegului 3",
+      "source": "https://www.openstreetmap.org/node/11089452918",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-513176180",
+      "name": "Cabinet stomatologic eudent",
+      "city": "Sibiu",
+      "address": "Calea Turnișorului 47",
+      "source": "https://www.openstreetmap.org/way/513176180",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-620038725",
+      "name": "Cabinetul de medicină dentară și chirurgie orală și maxilo-faciala Făgețan",
+      "city": "Sibiu",
+      "address": "Strada Axente Sever 6",
+      "source": "https://www.openstreetmap.org/node/620038725",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4312331837",
+      "name": "Dentist Popescu Angela",
+      "city": "Sibiu",
+      "address": "Strada Mirăslău 33",
+      "source": "https://www.openstreetmap.org/node/4312331837",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-431634767",
+      "name": "Doctor Gusan Ioana Anca",
+      "city": "Sibiu",
+      "address": "Strada Doctor Corneliu Diaconovici 6",
+      "source": "https://www.openstreetmap.org/way/431634767",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-1054221063",
+      "name": "Dr. Calin Tiberiu",
+      "city": "Sibiu",
+      "address": "Strada Țiglari 51",
+      "source": "https://www.openstreetmap.org/way/1054221063",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-431518697",
+      "name": "Dr. Lenghen Isabella Denise",
+      "city": "Sibiu",
+      "address": "Strada Plugarilor 37",
+      "source": "https://www.openstreetmap.org/way/431518697",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4312326955",
+      "name": "S.C. DENTEX SRL",
+      "city": "Sibiu",
+      "address": "Strada Mirăslău 34D",
+      "source": "https://www.openstreetmap.org/node/4312326955",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13089090795",
+      "name": "B&CC",
+      "city": "Timișoara",
+      "address": "Strada Paris 2A",
+      "source": "https://www.openstreetmap.org/node/13089090795",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4370305896",
+      "name": "Cabinet Stomatologic Deodent",
+      "city": "Timișoara",
+      "address": "Strada Versului, nr. 8, sc. A, ap. 1",
+      "source": "https://www.openstreetmap.org/node/4370305896",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13665113301",
+      "name": "Cabinet Stomatologic Dr. Stochescu Hogea Cristina",
+      "city": "Timișoara",
+      "address": "Strada Ciprian Porumbescu 5",
+      "source": "https://www.openstreetmap.org/node/13665113301",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2688242423",
+      "name": "Cabinet de medicina dentara Dr. Rosca Marcela",
+      "city": "Timișoara",
+      "address": "Strada Căpitan Damșescu 40, Ap. 1",
+      "source": "https://www.openstreetmap.org/node/2688242423",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2720476636",
+      "name": "Cabinet stomatologic Dr. Osman Mohamad",
+      "city": "Timișoara",
+      "address": "Bulevardul Sudului 2",
+      "source": "https://www.openstreetmap.org/node/2720476636",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7160001395",
+      "name": "Centru de medicină dentară dr. Tăpălagă Gianina",
+      "city": "Timișoara",
+      "address": "Strada Arieș 3",
+      "source": "https://www.openstreetmap.org/node/7160001395",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13652902801",
+      "name": "Clinica PARA-LUXADENT",
+      "city": "Timișoara",
+      "address": "Bulevardul Cetății 77",
+      "source": "https://www.openstreetmap.org/node/13652902801",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-533495365",
+      "name": "Clinica de stomatologie dr. Scurtu",
+      "city": "Timișoara",
+      "address": "Strada Saturn 35",
+      "source": "https://www.openstreetmap.org/way/533495365",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4397493694",
+      "name": "DENTAPPLE",
+      "city": "Timișoara",
+      "address": "Calea Bogdăneștilor",
+      "source": "https://www.openstreetmap.org/node/4397493694",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7160005714",
+      "name": "Dental Point Clinic",
+      "city": "Timișoara",
+      "address": "Calea Martirilor 1989 5",
+      "source": "https://www.openstreetmap.org/node/7160005714",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-2671045009",
+      "name": "Dentcof",
+      "city": "Timișoara",
+      "address": "Bulevardul Simion Bărnuțiu 62",
+      "source": "https://www.openstreetmap.org/node/2671045009",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-5935692585",
+      "name": "Dentist-Tim",
+      "city": "Timișoara",
+      "address": "Strada Ion Heliade Rădulescu 9",
+      "source": "https://www.openstreetmap.org/node/5935692585",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-6389495575",
+      "name": "Dr. Bâldea Dental Clinic",
+      "city": "Timișoara",
+      "address": "Strada Liniștei 5",
+      "source": "https://www.openstreetmap.org/node/6389495575",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7214053711",
+      "name": "Dr. Cristina Davidean",
+      "city": "Timișoara",
+      "address": "Strada Piatra Craiului 3",
+      "source": "https://www.openstreetmap.org/node/7214053711",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-way-685179037",
+      "name": "Future Dental Clinic",
+      "city": "Timișoara",
+      "address": "Strada Coriolan Brediceanu 31A",
+      "source": "https://www.openstreetmap.org/way/685179037",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-7160001393",
+      "name": "Imperial Dent Clinic",
+      "city": "Timișoara",
+      "address": "Strada Arieș 5",
+      "source": "https://www.openstreetmap.org/node/7160001393",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-4195666989",
+      "name": "Pastel Dent",
+      "city": "Timișoara",
+      "address": "Bulevardul Sudului 45",
+      "source": "https://www.openstreetmap.org/node/4195666989",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-1291427862",
+      "name": "Perio Care",
+      "city": "Timișoara",
+      "address": "Calea Bogdăneștilor 42",
+      "source": "https://www.openstreetmap.org/node/1291427862",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 2
+    },
+    {
+      "candidate_id": "osm-node-13138050835",
+      "name": "Dent estet",
+      "city": "Arad",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050835",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-767947332",
+      "name": "Dr.Barbuti Jimmy",
+      "city": "Arad",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/767947332",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10173669779",
+      "name": "Radiologie dentară",
+      "city": "Arad",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10173669779",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6472846939",
+      "name": "Alp Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6472846939",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13755604394",
+      "name": "Basadent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13755604394",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13752990949",
+      "name": "CMDR",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13752990949",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12042045637",
+      "name": "Centru Stomatologic Johansson",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12042045637",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11958177009",
+      "name": "ConfiDent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11958177009",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13755587346",
+      "name": "Cornescu Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13755587346",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13242919366",
+      "name": "Cristadent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13242919366",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13607657785",
+      "name": "Denta nova",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13607657785",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6614650194",
+      "name": "Dental Alex",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6614650194",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12066482673",
+      "name": "Dental C",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12066482673",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13607657782",
+      "name": "Dental Estetica",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13607657782",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11929632716",
+      "name": "Dental West",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11929632716",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12064862182",
+      "name": "Diamond Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12064862182",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11926947101",
+      "name": "Dr Ivan Marcela Cabinet Stomatologic",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11926947101",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11952018345",
+      "name": "Dr. Corina Bașceauș",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11952018345",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13763570865",
+      "name": "Dr. Macovei",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13763570865",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11952133832",
+      "name": "Happy Smile",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11952133832",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13607657786",
+      "name": "IntelDent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13607657786",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11928886729",
+      "name": "Kron Dental Clinic",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11928886729",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12042045634",
+      "name": "Medic Dentist Dobrescu",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12042045634",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11929170251",
+      "name": "Medimvest",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11929170251",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6542387077",
+      "name": "Michelangelo",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6542387077",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13755587335",
+      "name": "Ortho Studio",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13755587335",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13755587349",
+      "name": "Paul Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13755587349",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13240848307",
+      "name": "Pru-Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13240848307",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11235299431",
+      "name": "Royal Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11235299431",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5864909347",
+      "name": "Sanodent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5864909347",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11337818133",
+      "name": "Smile Up",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11337818133",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9930968374",
+      "name": "SmileLab",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9930968374",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13755587334",
+      "name": "Timușdent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13755587334",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11337818147",
+      "name": "Unident",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11337818147",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12137134304",
+      "name": "Unique Dent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12137134304",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11929170248",
+      "name": "Viziodent",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11929170248",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11928802311",
+      "name": "White Dentistry",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11928802311",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9212281594",
+      "name": "5Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9212281594",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11250523133",
+      "name": "@dental.com",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11250523133",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12128443366",
+      "name": "Advanced Dentistry",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12128443366",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12057549642",
+      "name": "AleDent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12057549642",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1935441493",
+      "name": "Alia Dent for Kids",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1935441493",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13426856007",
+      "name": "Artisdenta",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13426856007",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13429496922",
+      "name": "Ava Smile",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13429496922",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10682736394",
+      "name": "BeautySmile",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10682736394",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1904008749",
+      "name": "Cabinet Stomatologic Lux Star Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1904008749",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2492133640",
+      "name": "Cabinet Stomatologie",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2492133640",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3321036144",
+      "name": "Cabinet stomatologic Dr. Huidan Daniela",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3321036144",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4305977350",
+      "name": "Cabinet stomatologic Sanexpert",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4305977350",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10681181905",
+      "name": "Catri Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10681181905",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-7016341079",
+      "name": "Centrul medical Ortokinetic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/7016341079",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4620877287",
+      "name": "Chic Smile",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4620877287",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13647327034",
+      "name": "Clarisse Estetica Dentala",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13647327034",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1748926356",
+      "name": "Clinica Doctor Mahdi",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1748926356",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12075967109",
+      "name": "Clinica Implant Eladent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12075967109",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11601704712",
+      "name": "Clinica Sociala de Stomatologie Sf. Ioan",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11601704712",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5207849399",
+      "name": "Clinica Stomatologică Smile Experts",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5207849399",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-697667621",
+      "name": "Clinica dentara 3D",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/697667621",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2315916360",
+      "name": "Clinica dentară Dr. Leahu",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2315916360",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9843287090",
+      "name": "Columna Dental Clinic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9843287090",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1820022993",
+      "name": "Delta Medical",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1820022993",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8655177320",
+      "name": "Dent Art",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8655177320",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5971142164",
+      "name": "Dent Cups",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5971142164",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5253609472",
+      "name": "Dent Estet",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5253609472",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11371604070",
+      "name": "Dent Estet 4 Kids",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11371604070",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11884051167",
+      "name": "Dent Expert",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11884051167",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11780207769",
+      "name": "Dent Park",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11780207769",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13138050838",
+      "name": "Dent estet 4 teens",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050838",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6210177889",
+      "name": "Denta Clinica",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6210177889",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9999021742",
+      "name": "DentaLife",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9999021742",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14521013039",
+      "name": "Dental Aria",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14521013039",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4108864189",
+      "name": "Dental Class",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4108864189",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11630102974",
+      "name": "Dental Harmony",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11630102974",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12892520199",
+      "name": "Dental Studio",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12892520199",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8026546047",
+      "name": "Dental Wizz",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8026546047",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12657476784",
+      "name": "Dental Zen Estetic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12657476784",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10936678889",
+      "name": "DentalClinica",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10936678889",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11928211354",
+      "name": "DentalMed",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11928211354",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3875082433",
+      "name": "Dentall Pro",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3875082433",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9131565976",
+      "name": "Dentist Dr. Aristide Dan",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9131565976",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9399607708",
+      "name": "Dr. Chirițescu Mihaela",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9399607708",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2907494535",
+      "name": "Dr. Codrea Evghenia",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2907494535",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10678176406",
+      "name": "Dr. Victor",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10678176406",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3877013765",
+      "name": "Dristor Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3877013765",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13169562547",
+      "name": "Elegance Clinic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13169562547",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1820023259",
+      "name": "Elveto Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1820023259",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12836363918",
+      "name": "German Dentist",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12836363918",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9016620155",
+      "name": "Good Vibes Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9016620155",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13138050832",
+      "name": "Green Dental",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050832",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13826423951",
+      "name": "HM Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13826423951",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11222883619",
+      "name": "Happy Clinic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11222883619",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2865886739",
+      "name": "Happy Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2865886739",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-7038758299",
+      "name": "Implant Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/7038758299",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11472519469",
+      "name": "Ino Dental",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11472519469",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5168799239",
+      "name": "LLL Dental",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5168799239",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-7614908251",
+      "name": "Laser Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/7614908251",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13547226683",
+      "name": "Life Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13547226683",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9998922748",
+      "name": "M Dental",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9998922748",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9843242562",
+      "name": "Medident",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9843242562",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11222883627",
+      "name": "Mident Style",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11222883627",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11377630425",
+      "name": "Modent Concept",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11377630425",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13152675015",
+      "name": "Nerva Dental Clinic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13152675015",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14086877843",
+      "name": "Northo",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14086877843",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-701185995",
+      "name": "Oral Dent S.R.L.",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/701185995",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6819965739",
+      "name": "Ortho Institute",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6819965739",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4890442570",
+      "name": "Perfect Smyle",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4890442570",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2435204457",
+      "name": "Persi Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2435204457",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14273925019",
+      "name": "Popești Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14273925019",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4323138677",
+      "name": "Radiologie dentară",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4323138677",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11469047869",
+      "name": "Sanadent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11469047869",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11573016846",
+      "name": "Simetria",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11573016846",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5115177766",
+      "name": "Smile Center",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5115177766",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13544497941",
+      "name": "Smile Dent Team",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13544497941",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1748926435",
+      "name": "Stomatologie Nova-San",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1748926435",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12057549651",
+      "name": "Stomatologie SkyDent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12057549651",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9016681899",
+      "name": "Stomatologie dr. Miroiu Gabriela",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9016681899",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14413930167",
+      "name": "Tinka Smile",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14413930167",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5042322023",
+      "name": "UpDent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5042322023",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11252430881",
+      "name": "Visi Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11252430881",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13238352213",
+      "name": "Vivenda Smile",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13238352213",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2860786411",
+      "name": "XDENT - radiologie dentara",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2860786411",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13113959872",
+      "name": "Younis Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13113959872",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13723240040",
+      "name": "Zento",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13723240040",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1820023292",
+      "name": "rth-exim Cabinet Stomatologic",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1820023292",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4582412690",
+      "name": "Aesthetica - Centru Stomatologic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4582412690",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11491274865",
+      "name": "Alverna Dental Studio 2",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11491274865",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4128268908",
+      "name": "Amigo Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4128268908",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8257484111",
+      "name": "Arial Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8257484111",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11951574335",
+      "name": "BeneDent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11951574335",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6710371279",
+      "name": "Broni Implant",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6710371279",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10282763364",
+      "name": "CB Smiles",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10282763364",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4128061527",
+      "name": "Cabinet Ortodontic Dr. Ayman",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4128061527",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5153349774",
+      "name": "Cabinet Stomatologic - Dr. Oltean Cezara, Dr. Cuc Anca",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5153349774",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2820170737",
+      "name": "Cabinet Stomatologic Savu Natalia",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2820170737",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3786261957",
+      "name": "Centrul stomatologic Tudoroniu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3786261957",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3623024134",
+      "name": "Chor",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3623024134",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6337585052",
+      "name": "City Dental Surgery",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6337585052",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10870112601",
+      "name": "Community Dental",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10870112601",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4128155960",
+      "name": "Dent Complet",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4128155960",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8263689239",
+      "name": "DentArt",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8263689239",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9919265246",
+      "name": "Denta Film",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9919265246",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6480883662",
+      "name": "Denta Smile",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6480883662",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6710460278",
+      "name": "DentaCare",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6710460278",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4128113944",
+      "name": "Dental Center",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4128113944",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10696894209",
+      "name": "Dental Image",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10696894209",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11491274864",
+      "name": "Dental Office Angelescu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11491274864",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14252103741",
+      "name": "Dental Office Club",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14252103741",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10653992971",
+      "name": "Dentasis",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10653992971",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8314921424",
+      "name": "Diacicov",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8314921424",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6356373118",
+      "name": "Dr. Ardelean Emil",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6356373118",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4128187385",
+      "name": "Dr. Aureliu Bodnariuc",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4128187385",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10750309243",
+      "name": "Dr. Awad Andrei",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10750309243",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8261815859",
+      "name": "Dr. Barbur Amalia",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8261815859",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10638196379",
+      "name": "Dr. Caloianu Monica",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10638196379",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8261694954",
+      "name": "Dr. Câsu Mihaela Oana",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8261694954",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3946561823",
+      "name": "Dr. Doru Hadarean",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3946561823",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6345106748",
+      "name": "Dr. Gheorghiu Oana",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6345106748",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8257854052",
+      "name": "Dr. Ilie-Dan Sabin",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8257854052",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8266992965",
+      "name": "Dr. Ioviță Călin",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8266992965",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9137787918",
+      "name": "Dr. Kiss Alina Cabinet Stomatologic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9137787918",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14252386282",
+      "name": "Dr. Mihoc Ioana",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14252386282",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6358060268",
+      "name": "Dr. Munteanu Adrian",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6358060268",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-2541819695",
+      "name": "Dr. Sarhan Jawabra",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/2541819695",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10594516015",
+      "name": "EXQ Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10594516015",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3996041485",
+      "name": "Estedent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3996041485",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14268860842",
+      "name": "Eticall Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14268860842",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10718561402",
+      "name": "Gherman Horațiu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10718561402",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14303205057",
+      "name": "Jamgossian Dentistry",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14303205057",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3406137493",
+      "name": "Kreativ Dental Urania",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3406137493",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3623128846",
+      "name": "Laborator Stomatologic Dorin Ioan Pintea",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3623128846",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11357704315",
+      "name": "M-Estetic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11357704315",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6957935387",
+      "name": "MAB Offices",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6957935387",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4366636256",
+      "name": "MedPrime",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4366636256",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3691936926",
+      "name": "Medicină dentară",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3691936926",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10565251186",
+      "name": "MegaDent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10565251186",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14252386292",
+      "name": "Multident",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14252386292",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11353686127",
+      "name": "Nastimed Serv",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11353686127",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10610610249",
+      "name": "New York Dental",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10610610249",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14318552823",
+      "name": "Onda",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14318552823",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-way-1133084041",
+      "name": "Oral Design Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/1133084041",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8266963368",
+      "name": "OrtoLife",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8266963368",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4379751689",
+      "name": "Q Smile",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4379751689",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10282098385",
+      "name": "Radiodent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10282098385",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9958812052",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958812052",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11699385252",
+      "name": "Rotar",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11699385252",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10750292360",
+      "name": "Sanodent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10750292360",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3946593476",
+      "name": "Terradent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3946593476",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9240111368",
+      "name": "The Dentist",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9240111368",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9137926318",
+      "name": "U-Smile",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9137926318",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10718561403",
+      "name": "Vital Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10718561403",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6358060273",
+      "name": "Zâmbet Fericit",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6358060273",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8142502038",
+      "name": "Biodent",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8142502038",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3845741014",
+      "name": "Centru reabilitare oro-dentară",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3845741014",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13285575942",
+      "name": "Dental Kasia",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13285575942",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13285575945",
+      "name": "Dentaris",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13285575945",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13983535461",
+      "name": "Diadentis",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13983535461",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8244726591",
+      "name": "Dr. Alina Botezat",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8244726591",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10111319246",
+      "name": "Dr. Stoicescu Iuliana",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10111319246",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10618572800",
+      "name": "Implantodent Constanța",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10618572800",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13006606811",
+      "name": "Leahu Dental Center",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13006606811",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8440455117",
+      "name": "Paro Dent",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8440455117",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9958794658",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958794658",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-7902296391",
+      "name": "Zircomed Dental",
+      "city": "Constanța",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/7902296391",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3822715360",
+      "name": "Elle Dent",
+      "city": "Craiova",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3822715360",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10209533723",
+      "name": "W&H Dent",
+      "city": "Craiova",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10209533723",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8992519519",
+      "name": "cabinet stomatologic dr. Emma Pencu",
+      "city": "Craiova",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8992519519",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-3822715386",
+      "name": "iSmile",
+      "city": "Craiova",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/3822715386",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6633095347",
+      "name": "AliDent",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6633095347",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4255898991",
+      "name": "Blue Dental Clinic",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4255898991",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4307150993",
+      "name": "Cabinet Stomatologic Dr Marcu Liviu Marius",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4307150993",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6682097463",
+      "name": "Camand Stom",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6682097463",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-8210476378",
+      "name": "Corident",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8210476378",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-920666570",
+      "name": "Estetic Dental",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/920666570",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14338182229",
+      "name": "Gadban Dent",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14338182229",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9942780671",
+      "name": "Identica",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9942780671",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12167982587",
+      "name": "Laser Dent Medical",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12167982587",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6330514627",
+      "name": "Onufriciuc Sorin",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6330514627",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6330547694",
+      "name": "RASTOMED",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6330547694",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9836492999",
+      "name": "Stomacare",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9836492999",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1233509116",
+      "name": "White Dent",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1233509116",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4947636030",
+      "name": "Cabinet Dr. Romocea",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4947636030",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4825351151",
+      "name": "Clinicã dentarã privatã",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4825351151",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9943203778",
+      "name": "Dr. Oros Dorina",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9943203778",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9943171318",
+      "name": "Euroclinic",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9943171318",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9958798611",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958798611",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10166373243",
+      "name": "Rodenta Radiologie",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10166373243",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-way-136269217",
+      "name": "Cabinet Marinescu",
+      "city": "Pitești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/136269217",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1495075539",
+      "name": "Cabinet stomatologic Dr. Zarioiu",
+      "city": "Pitești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1495075539",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-1495075641",
+      "name": "Stomatech",
+      "city": "Pitești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/1495075641",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13131578690",
+      "name": "Cabinet Stomatologie",
+      "city": "Ploiești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13131578690",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9294652590",
+      "name": "DentEssa",
+      "city": "Ploiești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9294652590",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9373438406",
+      "name": "Office Dent",
+      "city": "Ploiești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9373438406",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13006850462",
+      "name": "Simetria Kids",
+      "city": "Ploiești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13006850462",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9399668448",
+      "name": "Cabinet Medicină Dentară Dr.Szekely",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9399668448",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11097774790",
+      "name": "Cabinet stomatologic Art-Dent Nicolae Bozdog",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11097774790",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11104866773",
+      "name": "Cabinet stomatologic Dr. Iulia Teșcuț",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11104866773",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11071481962",
+      "name": "Cabinet stomatologic Dr. Scridon Marius",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11071481962",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11104907767",
+      "name": "Dr. Oancea Mădălina",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11104907767",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12033607253",
+      "name": "Dr. Poară (Oană) Adina",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12033607253",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12033607435",
+      "name": "Dr. Stănescu Doris",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12033607435",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11056914274",
+      "name": "Endomax",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11056914274",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11056914275",
+      "name": "art & part",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11056914275",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-620034265",
+      "name": "dr. Camelia Joarză",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/620034265",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14022215888",
+      "name": "3Dentists",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14022215888",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11135970145",
+      "name": "Adenta",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11135970145",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5063575678",
+      "name": "Alpha Dent",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5063575678",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6643478522",
+      "name": "Atelierul de zâmbete",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6643478522",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5348741448",
+      "name": "Biodentarium",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5348741448",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10979153221",
+      "name": "Cabinet Stomatologic Svecla Marcela",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10979153221",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-way-223648893",
+      "name": "Casa Denti",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/223648893",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13232308142",
+      "name": "Cora - Dent",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13232308142",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12010558625",
+      "name": "Cosdent",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12010558625",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13383328277",
+      "name": "Dali's Dentech",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13383328277",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13138050834",
+      "name": "Dent estet 4 Kids",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050834",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-6300805150",
+      "name": "Dental Corner",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/6300805150",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-way-943854736",
+      "name": "Dental Design",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/943854736",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-way-519539661",
+      "name": "Dental Experts",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/519539661",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13226794043",
+      "name": "Dental Promed",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13226794043",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13353336760",
+      "name": "Dentist Opriș Camelia",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13353336760",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12971753817",
+      "name": "Dentmar",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12971753817",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-11135970149",
+      "name": "Dentomania",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11135970149",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13203804514",
+      "name": "Dr. Claudia Isac",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13203804514",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13077563710",
+      "name": "Dr. Kubaji Laiali",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13077563710",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10538980782",
+      "name": "Dr. Maciu Diana",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10538980782",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13203647411",
+      "name": "Dr. Mirela Koncz",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13203647411",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12861558073",
+      "name": "Dr. Narcisa Borceacu",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12861558073",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-4340098891",
+      "name": "Dr. Virgil Koszegi Dental Studio",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/4340098891",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12986459028",
+      "name": "Elite Dental Spa",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12986459028",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14391900759",
+      "name": "EsthetiX Dental",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14391900759",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10135285072",
+      "name": "Glamour Dentexpert",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10135285072",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13194540761",
+      "name": "Liv Dental Clinic",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13194540761",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-5694525325",
+      "name": "Mall Dental",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5694525325",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13227504529",
+      "name": "Ortho Select",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13227504529",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13061756169",
+      "name": "Orthoconcept",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13061756169",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-10539063019",
+      "name": "Premier Dental",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/10539063019",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9958753709",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958753709",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-7216196077",
+      "name": "Serviciul de asistență medicală școlară - Centrul stomatologic pentru elevi",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/7216196077",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12823256103",
+      "name": "Smile Vision",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12823256103",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-14022263649",
+      "name": "SmileVictory",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14022263649",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-13735495154",
+      "name": "Symphony Eatet",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13735495154",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-9735808244",
+      "name": "Verodent",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9735808244",
+      "osm_checked": "2026-12-29",
+      "status": "needs_official_source",
+      "priority": 1
+    },
+    {
+      "candidate_id": "osm-node-12949046901",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Arad",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12949046901",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050836",
+      "name": "Dent estet",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050836",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-8900374310",
+      "name": "Dental Alex",
+      "city": "Brașov",
+      "address": "Strada Prunului 39",
+      "source": "https://www.openstreetmap.org/node/8900374310",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-4379426592",
+      "name": "Dr. Vladau Studio",
+      "city": "Brașov",
+      "address": "Strada Hărmanului 24",
+      "source": "https://www.openstreetmap.org/node/4379426592",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958778180",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Brașov",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958778180",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-way-405553984",
+      "name": "Clinica 32",
+      "city": "București",
+      "address": "Bulevardul Banu Manta 79A",
+      "source": "https://www.openstreetmap.org/way/405553984",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-way-786337214",
+      "name": "Crystal Dental Clinic",
+      "city": "București",
+      "address": "Strada Olteni 10",
+      "source": "https://www.openstreetmap.org/way/786337214",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-way-242526618",
+      "name": "Dent Estet",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/242526618",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-way-389742014",
+      "name": "Dent Estet 4 Kids",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/way/389742014",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050829",
+      "name": "Dent estet",
+      "city": "București",
+      "address": "Splaiul Unirii",
+      "source": "https://www.openstreetmap.org/node/13138050829",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13626316401",
+      "name": "Dental Premier",
+      "city": "București",
+      "address": "Strada Maria Rosetti 26A",
+      "source": "https://www.openstreetmap.org/node/13626316401",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-12892376839",
+      "name": "Elveto Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12892376839",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-5114880036",
+      "name": "Excel Dent",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5114880036",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-5579997520",
+      "name": "Omnia Dental",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5579997520",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958795701",
+      "name": "Regina Maria Dental Clinics",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958795701",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-10792282418",
+      "name": "Regina Maria Dental Clinics",
+      "city": "București",
+      "address": "Piața Alba Iulia 3",
+      "source": "https://www.openstreetmap.org/node/10792282418",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-10182384626",
+      "name": "YTS Dental View",
+      "city": "București",
+      "address": "Bulevardul Bucureștii Noi 53",
+      "source": "https://www.openstreetmap.org/node/10182384626",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-12329486901",
+      "name": "YTS Dental View",
+      "city": "București",
+      "address": "Șoseaua Colentina 23, bl. 1B",
+      "source": "https://www.openstreetmap.org/node/12329486901",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13688881967",
+      "name": "YTS Dental View",
+      "city": "București",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13688881967",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-11299539666",
+      "name": "AnaDent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11299539666",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-14318431438",
+      "name": "DentalCare Sîrbu",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14318431438",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-11357704314",
+      "name": "Dentaljoy",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/11357704314",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13334582496",
+      "name": "Dentoscop",
+      "city": "Cluj-Napoca",
+      "address": "Strada Armoniei 3",
+      "source": "https://www.openstreetmap.org/node/13334582496",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-5193394821",
+      "name": "EB Dent",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/5193394821",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-8345404668",
+      "name": "Family Dental Care Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8345404668",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-14303069373",
+      "name": "Nest Dental Clinic",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/14303069373",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-8269971168",
+      "name": "Platinum Dental Center",
+      "city": "Cluj-Napoca",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/8269971168",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-way-993271908",
+      "name": "Stomestet",
+      "city": "Cluj-Napoca",
+      "address": "Calea Mănăștur 68A",
+      "source": "https://www.openstreetmap.org/way/993271908",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050831",
+      "name": "Dent estet",
+      "city": "Craiova",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050831",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958811424",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Craiova",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958811424",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958777752",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Iași",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958777752",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050839",
+      "name": "Dent estet",
+      "city": "Oradea",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050839",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958807696",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Pitești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958807696",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050833",
+      "name": "Dent estet",
+      "city": "Ploiești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050833",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958809851",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Ploiești",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958809851",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050830",
+      "name": "Dent Estet 4 Kids",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050830",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-13138050837",
+      "name": "Dent estet",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/13138050837",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-9958793573",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Sibiu",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/9958793573",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    },
+    {
+      "candidate_id": "osm-node-12809373991",
+      "name": "Dentcof",
+      "city": "Timișoara",
+      "address": "",
+      "source": "https://www.openstreetmap.org/node/12809373991",
+      "osm_checked": "2026-12-29",
+      "status": "possible_duplicate",
+      "priority": 0
+    }
+  ]
+}
