@@ -1,0 +1,721 @@
+{
+  "source": "https://download.geofabrik.de/europe/romania.html",
+  "stats": {
+    "matched_objects": 1118,
+    "with_geometry": 1118,
+    "country_pois": 1115,
+    "without_geometry": 0,
+    "outside_counties": 3,
+    "county_only": 0,
+    "geometry_errors": 0,
+    "duplicate_osm_objects_removed": 3,
+    "unique_mapped_objects": 1112,
+    "official_location_matches": 80,
+    "possible_official_location_matches": 42
+  },
+  "duplicate_osm_objects": [
+    {
+      "removed": "osm-node-4128155960",
+      "kept": "osm-node-11482675841",
+      "reason": "same mapped point and matching identity/contact"
+    },
+    {
+      "removed": "osm-way-654313160",
+      "kept": "osm-node-6131299862",
+      "reason": "same mapped point and matching identity/contact"
+    },
+    {
+      "removed": "osm-node-10938741115",
+      "kept": "osm-node-9717522069",
+      "reason": "same mapped point and matching identity/contact"
+    }
+  ],
+  "official_location_matches": [
+    {
+      "osm_id": "osm-node-13004808855",
+      "official_id": "creative-dentline-alba-iulia"
+    },
+    {
+      "osm_id": "osm-node-13822397498",
+      "official_id": "yds-aesthetic-campulung"
+    },
+    {
+      "osm_id": "osm-node-1495075440",
+      "official_id": "implant-esthetic-center-pitesti"
+    },
+    {
+      "osm_id": "osm-node-7670897981",
+      "official_id": "sys-dental-bistrita"
+    },
+    {
+      "osm_id": "osm-node-14334880349",
+      "official_id": "clinica-stomatologica-dentastic-botosani"
+    },
+    {
+      "osm_id": "osm-node-11653857586",
+      "official_id": "cmi-dr-vasarhelyi-andrei-traian-brasov"
+    },
+    {
+      "osm_id": "osm-node-8900374310",
+      "official_id": "dental-alex-brasov"
+    },
+    {
+      "osm_id": "osm-node-4260551060",
+      "official_id": "dentrix-brasov"
+    },
+    {
+      "osm_id": "osm-node-4379426592",
+      "official_id": "doctor-vladau-studio-brasov-centrul-nou-afi"
+    },
+    {
+      "osm_id": "osm-node-12320402684",
+      "official_id": "barbu-dental-clinic-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-10769049803",
+      "official_id": "ciso-medical-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-12324393272",
+      "official_id": "clinica-dentara-militari-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-12153938103",
+      "official_id": "dentago-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-14210106801",
+      "official_id": "dental-planet-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-2443466774",
+      "official_id": "dental-style-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-13749308611",
+      "official_id": "dentocare-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-5105402220",
+      "official_id": "favorit-dental-clinic-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-4774928422",
+      "official_id": "karies-dent-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-10576230744",
+      "official_id": "neoclinique-nord-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-14495646704",
+      "official_id": "neoclinique-unirii-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-10168955382",
+      "official_id": "new-dent-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-4434319190",
+      "official_id": "no-pain-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-2615974504",
+      "official_id": "omnia-dental-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-8026539582",
+      "official_id": "q-dent-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-12323225520",
+      "official_id": "regina-maria-pallady"
+    },
+    {
+      "osm_id": "osm-node-10792282418",
+      "official_id": "regina-maria-alba-iulia"
+    },
+    {
+      "osm_id": "osm-node-9958795700",
+      "official_id": "regina-maria-caramfil"
+    },
+    {
+      "osm_id": "osm-node-12214811165",
+      "official_id": "stephanie-s-dental-clinic-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-2834526109",
+      "official_id": "arident-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-9358233863",
+      "official_id": "mirdent-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-7728644098",
+      "official_id": "paris-dental-clinic-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-13269660201",
+      "official_id": "smart-dental-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-13647017701",
+      "official_id": "medical-dent-constanta"
+    },
+    {
+      "osm_id": "osm-node-14159705389",
+      "official_id": "biodent-calarasi"
+    },
+    {
+      "osm_id": "osm-node-3227962058",
+      "official_id": "centrul-medical-camen-craiova"
+    },
+    {
+      "osm_id": "osm-node-14475628675",
+      "official_id": "stomaart-craiova"
+    },
+    {
+      "osm_id": "osm-node-9711519978",
+      "official_id": "dentid-iasi"
+    },
+    {
+      "osm_id": "osm-node-9007705694",
+      "official_id": "auroclinic-targu-mures"
+    },
+    {
+      "osm_id": "osm-node-11423481882",
+      "official_id": "nistor-dental-clinic-ploiesti"
+    },
+    {
+      "osm_id": "osm-node-13652902801",
+      "official_id": "para-luxadent-timisoara"
+    },
+    {
+      "osm_id": "osm-node-7160005714",
+      "official_id": "dental-point-clinic-timisoara"
+    },
+    {
+      "osm_id": "osm-node-13133850620",
+      "official_id": "bluedent-ramnicu-valcea"
+    },
+    {
+      "osm_id": "osm-way-786337214",
+      "official_id": "crystal-dental-clinic-implant-dentar-si-stomatologie-digitala-bucuresti-piata-unirii-sector-3"
+    },
+    {
+      "osm_id": "osm-way-375814088",
+      "official_id": "tratadent-constanta"
+    },
+    {
+      "osm_id": "osm-way-513176180",
+      "official_id": "eudent-sibiu"
+    },
+    {
+      "osm_id": "osm-node-10055759120",
+      "official_id": "modval-dental-gheorgheni"
+    },
+    {
+      "osm_id": "osm-node-14003531377",
+      "official_id": "happydent-bacau"
+    },
+    {
+      "osm_id": "osm-node-2267927361",
+      "official_id": "dentafield-clinic-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-12214811170",
+      "official_id": "dr-rosca-bucuresti"
+    },
+    {
+      "osm_id": "osm-node-2942199302",
+      "official_id": "offident-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-8290498976",
+      "official_id": "toldimed-dental-center-constanta"
+    },
+    {
+      "osm_id": "osm-node-14095056463",
+      "official_id": "dental-catted-pipera"
+    },
+    {
+      "osm_id": "osm-node-11254423864",
+      "official_id": "medestetic-piatra-neamt"
+    },
+    {
+      "osm_id": "osm-node-1784944840",
+      "official_id": "charmdental-dr-enachescu-ploiesti"
+    },
+    {
+      "osm_id": "osm-node-6389495575",
+      "official_id": "dr-baldea-dental-clinic-mosnita-noua"
+    },
+    {
+      "osm_id": "osm-node-7160001393",
+      "official_id": "imperial-dent-clinic-timisoara"
+    },
+    {
+      "osm_id": "osm-way-993271908",
+      "official_id": "stomestet-cluj"
+    },
+    {
+      "osm_id": "osm-way-290312610",
+      "official_id": "smile-care-drobeta-turnu-severin-drobeta-turnu-severin"
+    },
+    {
+      "osm_id": "osm-node-13334582496",
+      "official_id": "dentoscop-cluj"
+    },
+    {
+      "osm_id": "osm-node-14499931237",
+      "official_id": "clinica-dentara-dr-saptefrati-giurgiu"
+    },
+    {
+      "osm_id": "osm-node-14061369459",
+      "official_id": "stodent-zalau"
+    },
+    {
+      "osm_id": "osm-way-1572183990",
+      "official_id": "denterra-clinic-brasov"
+    },
+    {
+      "osm_id": "osm-way-316635677",
+      "official_id": "mb-dental-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-14401860501",
+      "official_id": "ldent-bacau"
+    },
+    {
+      "osm_id": "osm-node-13138050839",
+      "official_id": "dent-estet-oradea"
+    },
+    {
+      "osm_id": "osm-node-13138050836",
+      "official_id": "dent-estet-brasov-brasov-centru-zona-cetate"
+    },
+    {
+      "osm_id": "osm-node-14318431438",
+      "official_id": "dentalcare-sirbu-cluj"
+    },
+    {
+      "osm_id": "osm-node-8269971168",
+      "official_id": "platinum-dental-center-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-8244726591",
+      "official_id": "dr-alina-botezat-constanta"
+    },
+    {
+      "osm_id": "osm-node-7902296391",
+      "official_id": "zircomed-dental-constanta"
+    },
+    {
+      "osm_id": "osm-node-13138050831",
+      "official_id": "dent-estet-craiova"
+    },
+    {
+      "osm_id": "osm-node-7230433985",
+      "official_id": "felana-dent-targu-mures"
+    },
+    {
+      "osm_id": "osm-node-13138050833",
+      "official_id": "dent-estet-ploiesti"
+    },
+    {
+      "osm_id": "osm-node-13138050830",
+      "official_id": "dent-estet-kids-sibiu"
+    },
+    {
+      "osm_id": "osm-node-13138050837",
+      "official_id": "dent-estet-sibiu"
+    },
+    {
+      "osm_id": "osm-node-8345404668",
+      "official_id": "family-dental-care-cluj"
+    },
+    {
+      "osm_id": "osm-node-13808573901",
+      "official_id": "bluedent-ramnicu-valcea"
+    },
+    {
+      "osm_id": "osm-node-9526779359",
+      "official_id": "clinica-dr-m-craiova"
+    },
+    {
+      "osm_id": "osm-node-10594516015",
+      "official_id": "exq-clinic-cluj-napoca"
+    },
+    {
+      "osm_id": "osm-node-9240111368",
+      "official_id": "the-dentist-cluj-napoca"
+    }
+  ],
+  "possible_official_location_matches": [
+    {
+      "osm_id": "osm-node-4260504156",
+      "possible_official_ids": [
+        "dentrix-brasov"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-13138050829",
+      "possible_official_ids": [
+        "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+        "dent-estet-aviatorilor-98",
+        "dent-estet-unirii"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-12964827742",
+      "possible_official_ids": [
+        "regina-maria-pallady",
+        "regina-maria-alba-iulia",
+        "regina-maria-caramfil",
+        "regina-maria-rin",
+        "regina-maria-academia-spatiala"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-3667170858",
+      "possible_official_ids": [
+        "smart-dental-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-way-1012697272",
+      "possible_official_ids": [
+        "lifedent-implant-bacau"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-14312474130",
+      "possible_official_ids": [
+        "bluedent-ramnicu-valcea"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-5212513955",
+      "possible_official_ids": [
+        "new-dent-bucuresti"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-2810933033",
+      "possible_official_ids": [
+        "stadent-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-12949046901",
+      "possible_official_ids": [
+        "regina-maria-arad"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958807696",
+      "possible_official_ids": [
+        "regina-maria-pitesti"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-6614650194",
+      "possible_official_ids": [
+        "dental-alex-brasov",
+        "dental-alex-carpatilor-brasov",
+        "denterra-clinic-brasov"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958778180",
+      "possible_official_ids": [
+        "regina-maria-dental-clinics-brasov-brasov-centru-eroilor"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-5253609472",
+      "possible_official_ids": [
+        "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+        "dent-estet-aviatorilor-98",
+        "dent-estet-unirii"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-13138050838",
+      "possible_official_ids": [
+        "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+        "dent-estet-aviatorilor-98",
+        "dent-estet-unirii"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-13138050832",
+      "possible_official_ids": [
+        "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+        "dent-estet-aviatorilor-98",
+        "dent-estet-unirii"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958795701",
+      "possible_official_ids": [
+        "regina-maria-pallady",
+        "regina-maria-alba-iulia",
+        "regina-maria-caramfil",
+        "regina-maria-rin",
+        "regina-maria-academia-spatiala"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-8266963368",
+      "possible_official_ids": [
+        "centrul-ortodontic-cluj-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958812052",
+      "possible_official_ids": [
+        "regina-maria-cluj"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958794658",
+      "possible_official_ids": [
+        "regina-maria-constanta"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958811424",
+      "possible_official_ids": [
+        "regina-maria-craiova"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-10792290119",
+      "possible_official_ids": [
+        "regina-maria-galati"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958777752",
+      "possible_official_ids": [
+        "regina-maria-iasi"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958809851",
+      "possible_official_ids": [
+        "regina-maria-ploiesti"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9958793573",
+      "possible_official_ids": [
+        "regina-maria-sibiu"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-way-242526618",
+      "possible_official_ids": [
+        "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+        "dent-estet-aviatorilor-98",
+        "dent-estet-unirii"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-way-389742014",
+      "possible_official_ids": [
+        "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+        "dent-estet-aviatorilor-98",
+        "dent-estet-unirii"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-14308708607",
+      "possible_official_ids": [
+        "bluedent-ramnicu-valcea"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-6472846939",
+      "possible_official_ids": [
+        "alp-dent-brasov"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-11929632716",
+      "possible_official_ids": [
+        "dental-west-brasov-centrul-nou",
+        "dental-west-astra-brasov",
+        "dental-west-craiter-brasov",
+        "dental-west-centrul-civic-brasov"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-6542387077",
+      "possible_official_ids": [
+        "michelangelo-medical-concept-brasov"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-9294652590",
+      "possible_official_ids": [
+        "dentessa-ploiesti",
+        "essadent-ploiesti"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-14162022299",
+      "possible_official_ids": [
+        "implant-aria-dent-all-horezu"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-5579997520",
+      "possible_official_ids": [
+        "omnia-dental-bucuresti"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-12752781032",
+      "possible_official_ids": [
+        "hello-clinic-buzau"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-11491274865",
+      "possible_official_ids": [
+        "alverna-dental-studio-cluj"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-11299539666",
+      "possible_official_ids": [
+        "anadent-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-11357704314",
+      "possible_official_ids": [
+        "dentaljoy-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-5193394821",
+      "possible_official_ids": [
+        "eb-dent-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-14303069373",
+      "possible_official_ids": [
+        "nest-dental-clinic-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-7095815394",
+      "possible_official_ids": [
+        "clinica-dentara-victoria-slatina"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-node-12823256103",
+      "possible_official_ids": [
+        "smile-vision-timisoara"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    },
+    {
+      "osm_id": "osm-way-1133084041",
+      "possible_official_ids": [
+        "oral-design-clinic-cluj-napoca"
+      ],
+      "reason": "identity or contact similar but address not confirmed"
+    }
+  ],
+  "county_counts": {
+    "Alba": 13,
+    "Arad": 30,
+    "Argeș": 20,
+    "Bacău": 20,
+    "Bihor": 12,
+    "Bistrița-Năsăud": 2,
+    "Botoșani": 10,
+    "Brăila": 8,
+    "Brașov": 69,
+    "București": 266,
+    "Buzău": 9,
+    "Călărași": 1,
+    "Caraș-Severin": 1,
+    "Cluj": 169,
+    "Constanța": 42,
+    "Covasna": 9,
+    "Dâmbovița": 5,
+    "Dolj": 22,
+    "Galați": 18,
+    "Giurgiu": 5,
+    "Gorj": 11,
+    "Harghita": 19,
+    "Hunedoara": 16,
+    "Ialomița": 4,
+    "Iași": 44,
+    "Ilfov": 14,
+    "Maramureș": 7,
+    "Mehedinți": 6,
+    "Mureș": 25,
+    "Neamț": 14,
+    "Olt": 14,
+    "Prahova": 24,
+    "Sălaj": 3,
+    "Satu Mare": 4,
+    "Sibiu": 33,
+    "Suceava": 14,
+    "Teleorman": 1,
+    "Timiș": 71,
+    "Tulcea": 9,
+    "Vâlcea": 42,
+    "Vaslui": 3,
+    "Vrancea": 3
+  }
+}

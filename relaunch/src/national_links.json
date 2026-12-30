@@ -1,0 +1,7 @@
+{
+  "osm-node-1495075440": {"official_id":"implant-esthetic-center-pitesti","evidence":"Same brand and official domain, OSM street name inverted, same number 2."},
+  "osm-node-2834526109": {"official_id":"arident-cluj-napoca","evidence":"Same brand and official domain; house number 44 is within the official address 42–44."},
+  "osm-way-375814088": {"official_id":"tratadent-constanta","evidence":"Same brand, source domain and number 55 on abbreviated street Ion Gheorghe Duca; official page includes the mapped phone as alternate."},
+  "osm-node-10594516015": {"official_id":"exq-clinic-cluj-napoca","evidence":"Exact distinctive clinic name, locality and unique documented business contact phone."},
+  "osm-node-9240111368": {"official_id":"the-dentist-cluj-napoca","evidence":"Same clinic name with locality suffix on official site; unique documented business phone."}
+}

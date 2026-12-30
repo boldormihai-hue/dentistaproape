@@ -1,0 +1,8 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+class E {constructor(){this.value='';this.children=[];this.handlers={};this.hidden=false;}append(...nodes){this.children.push(...nodes);}replaceChildren(){this.children=[];}addEventListener(e,fn){this.handlers[e]=fn;}}
+const sels=['[data-map-results]','[data-map-count]','[data-map-status]','[data-map-city]','[data-map-q]','[data-map-radius]','[data-map-next]','[data-map-geo]'];
+const es=Object.fromEntries(sels.map(k=>[k,new E()]));
+const doc={querySelector:s=>({querySelector:k=>es[k]}),createElement:()=>new E()};
+const sample=[{name:'Dentist A',address:'A',city:'Cluj-Napoca',lat:46.77,lon:23.59,source:'https://www.openstreetmap.org/node/1'},{name:'Dentist B',address:'B',city:'Brașov',lat:45.65,lon:25.6,source:'https://www.openstreetmap.org/node/2'}];
+vm.runInNewContext(fs.readFileSync(__dirname+'/assets/map-directory.js','utf8'),{document:doc,navigator:{geolocation:{getCurrentPosition(ok){ok({coords:{latitude:46.77,longitude:23.59}});}}},fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({records:sample})})});
+setImmediate(()=>{assert.equal(es['[data-map-results]'].children.length,2);es['[data-map-q]'].value='Dentist B';es['[data-map-q]'].handlers.input();assert.equal(es['[data-map-results]'].children.length,1);es['[data-map-q]'].value='';es['[data-map-geo]'].handlers.click();assert.equal(es['[data-map-results]'].children.length,1);assert(es['[data-map-results]'].children[0].children[3].textContent.includes('0.0 km'));console.log('PASS map filtering, mocked geolocation permission, radius and local distance');});

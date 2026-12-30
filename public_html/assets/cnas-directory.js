@@ -14,6 +14,7 @@
    if(x.profile_path&&/^dentisti\/[a-z0-9/-]+\.html$/.test(x.profile_path)){
     const link=document.createElement('a');link.className='btn secondary';link.href='/'+x.profile_path;link.textContent='Profil asociat entității';const actions=document.createElement('div');actions.className='actions';actions.append(link);a.append(actions);
    }
+   if(/^cas-[a-f0-9]{16}$/.test(x.record_id||'')){const detail=document.createElement('a');detail.className='btn secondary';detail.href='/profil.php?tip=cas&id='+encodeURIComponent(x.record_id);detail.textContent='Vezi înregistrarea';a.append(detail);}
    out.append(a);
   }
   more.hidden=found.length<=limit;if(!found.length){const p=document.createElement('p');p.className='notice';p.textContent='Nu am găsit furnizori pentru selecția ta. Încearcă denumirea juridică sau alt județ.';out.append(p);}

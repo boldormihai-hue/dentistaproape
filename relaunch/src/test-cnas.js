@@ -1,0 +1,8 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+class E {constructor(){this.value='';this.children=[];this.handlers={};this.hidden=false;}append(...nodes){this.children.push(...nodes);}replaceChildren(){this.children=[];}addEventListener(e,fn){this.handlers[e]=fn;}}
+const sels=['[data-cnas-q]','[data-cnas-county]','[data-cnas-count]','[data-cnas-results]','[data-cnas-more]','[data-cnas-status]'];
+const es=Object.fromEntries(sels.map(k=>[k,new E()]));
+const doc={querySelector:s=>({querySelector:k=>es[k]}),createElement:()=>new E()};
+const sample=[{name:'SC DENTIS SMILE NEW CLINIQ SRL',county:'Cluj',profile_path:'dentisti/cluj/cluj-napoca/dentis-smile-cliniq-cluj-napoca.html'},{name:'Cabinet Iași',county:'Iași'}];
+vm.runInNewContext(fs.readFileSync(__dirname+'/assets/cnas-directory.js','utf8'),{document:doc,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({records:sample})})});
+setImmediate(()=>{assert.equal(es['[data-cnas-results]'].children.length,2);es['[data-cnas-county]'].value='Cluj';es['[data-cnas-county]'].handlers.change();assert.equal(es['[data-cnas-results]'].children.length,1);assert(es['[data-cnas-count]'].textContent==='1 înregistrare furnizor–CAS');assert.equal(es['[data-cnas-results]'].children[0].children[3].children[0].href,'/dentisti/cluj/cluj-napoca/dentis-smile-cliniq-cluj-napoca.html');es['[data-cnas-county]'].value='';es['[data-cnas-q]'].value='iasi';es['[data-cnas-q]'].handlers.input();assert.equal(es['[data-cnas-results]'].children[0].children[1].textContent,'Cabinet Iași');console.log('PASS CNAS search, county filter, accent normalization and entity match link');});
