@@ -1,0 +1,153 @@
+{
+  "checked": "2026-12-30",
+  "sources": [
+    "https://www.cautdentistbun.ro/Harta-Clinici",
+    "https://dentalmap.ro/en/cluj-napoca"
+  ],
+  "method": "Discovery only; clinic facts from linked clinic-controlled sources. No copied ratings, reviews, descriptions or prices.",
+  "records": [
+    {
+      "id": "prodent-cluj-napoca",
+      "discovered_via": "cautdentistbun + dentalmap",
+      "official_source": "https://prodent.clinic/contact"
+    },
+    {
+      "id": "exq-clinic-cluj-napoca",
+      "discovered_via": "cautdentistbun + dentalmap",
+      "official_source": "https://exqclinic.ro/contact"
+    },
+    {
+      "id": "md-clinic-cluj-napoca",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://mdclinic.ro/contact/"
+    },
+    {
+      "id": "medicalcor-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://medicalcor.ro/contact/"
+    },
+    {
+      "id": "dentelo-clinic-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://www.dentelo.ro/contact"
+    },
+    {
+      "id": "bradenta-dental-art-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://bradenta.ro/contact/"
+    },
+    {
+      "id": "dental-chic-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://dentalchic.ro/stomatologie-cluj-clinica-dentara-tratamente-dentare/contact-clinica-dentara-cluj/"
+    },
+    {
+      "id": "dent-for-life-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://dentforlife.ro/contact.html"
+    },
+    {
+      "id": "clinica-arcada-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://www.arcadaclinic.org/contact"
+    },
+    {
+      "id": "msmile-orto-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://msmileorto.ro/contact"
+    },
+    {
+      "id": "dent-complet-zorilor-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://dentcomplet.ro/contact/"
+    },
+    {
+      "id": "dent-complet-marasti-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://dentcomplet.ro/contact/"
+    },
+    {
+      "id": "magic-smile-cluj-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://magicsmile-cluj.ro/"
+    },
+    {
+      "id": "clinica-implantfix-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://www.implantfix.com/contact.html"
+    },
+    {
+      "id": "mb-dental-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://mbdental.ro/programare-dentist/"
+    },
+    {
+      "id": "oral-design-clinic-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://oraldesignclinic.ro/contact/"
+    },
+    {
+      "id": "perfect-dental-clinic-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://perfectdental.ro/contact"
+    },
+    {
+      "id": "prisma-dental-cluj-napoca",
+      "discovered_via": "dentalmap",
+      "official_source": "https://prismadental.ro/contact/"
+    },
+    {
+      "id": "diadent-petru-rares-iasi",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://diadent.ro/contact-clinica-stomatologie-iasi/"
+    },
+    {
+      "id": "diadent-cerna-iasi",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://diadent.ro/contact-clinica-stomatologie-iasi/"
+    },
+    {
+      "id": "daniel-dental-iasi",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://daniel-dental.ro/contact/"
+    },
+    {
+      "id": "artem-dental-iasi",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://artemdental.ro/contact/"
+    },
+    {
+      "id": "tia-dent-iasi",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://tiadent.ro/termeni-si-conditii/"
+    },
+    {
+      "id": "clinica-rugina-timisoara",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://www.clinicarugina.ro/programari-clinica-dentara-timisoara/"
+    },
+    {
+      "id": "smile-vision-timisoara",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://smilevision.ro/contact/"
+    },
+    {
+      "id": "estetical-dentis-dr-vesa-oradea",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://esteticaldentis.ro/programari/"
+    },
+    {
+      "id": "alegra-dental-office-oradea",
+      "discovered_via": "cautdentistbun",
+      "official_source": "https://alegra-dental.ro/contact/"
+    }
+  ],
+  "deferred": [
+    "ZEN Dental: official page unreadable; branch details require verification",
+    "BioEstetic Dent: official page unreadable",
+    "DentalStory: exact address not confirmed",
+    "Premium Dental Center: no accessible official contact source",
+    "Dr Mendel Gal: direct page blocked",
+    "Catrineț: official site points to Sighetu Marmației rather than Oradea; candidate needs separate identity/location review"
+  ]
+}
