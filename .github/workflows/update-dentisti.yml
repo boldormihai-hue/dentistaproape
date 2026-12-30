@@ -1,56 +1,28 @@
-name: Audit săptămânal Dentist Aproape (fără costuri)
+name: Audit și backup săptămânal Dentist Aproape
 on:
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-dentisti.yml'
+      - 'update_dentisti.py'
 permissions:
   contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
-      - name: Verifică site-ul public și datele fără API-uri plătite
-        shell: bash
-        run: |
-          python3 - <<'PY'
-          import json, urllib.request, xml.etree.ElementTree as ET, os
-          from collections import Counter
-          from urllib.parse import urlparse
-          BASE = "https://dentistaproape.com/"
-          def fetch(path):
-              req = urllib.request.Request(BASE + path, headers={"User-Agent":"DentistAproape weekly public health check"})
-              with urllib.request.urlopen(req, timeout=20) as response:
-                  if response.status != 200: raise RuntimeError(f"HTTP {response.status}: {path}")
-                  return response.read()
-          records = json.loads(fetch("data/dentisti.json"))
-          assert records.get("schema_version") == 2, "Unexpected schema"
-          dentists = records["dentisti"]
-          assert dentists, "Empty directory"
-          root = ET.fromstring(fetch("sitemap.xml"))
-          urls = {node.text for node in root.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
-          errors = []
-          ids, paths, identities, cities = Counter(), Counter(), Counter(), Counter()
-          for row in dentists:
-              identifier, path = row.get("id"), row.get("path")
-              city, name, address = row.get("city"), row.get("name"), row.get("address")
-              ids[identifier] += 1
-              paths[path] += 1
-              identities[tuple(str(x or "").casefold().strip() for x in (name, city, address))] += 1
-              cities[city] += 1
-              source = urlparse(row.get("source") or "")
-              if not all((identifier,path,city,name,address,row.get("checked"))) or row.get("source_type") != "official" or source.scheme not in ("https","http") or not source.netloc:
-                  errors.append(f"Incomplete source record: {identifier}")
-              if not path or BASE + path not in urls:
-                  errors.append(f"Missing sitemap path: {identifier}")
-          for label, counts in [("ID",ids),("path",paths)]:
-              errors.extend(f"Duplicate {label}: {identifier}" for identifier,n in counts.items() if n > 1)
-          possible_dups = sum(n-1 for n in identities.values() if n > 1)
-          assert "Sitemap:" in fetch("robots.txt").decode(), "robots.txt has no sitemap"
-          assert BASE in urls, "Homepage absent from sitemap"
-          lines = ["# Dentist Aproape — audit tehnic", f"- Profiluri cu sursă declarată: {len(dentists)} / 500", f"- Orașe: {len(cities)} / 10", f"- URL-uri sitemap: {len(urls)}", f"- Posibile duplicate exacte: {possible_dups}", f"- Erori structurale: {len(errors)}", "", "Nicio informație nu este publicată sau marcată ca verificată automat. Verificarea manuală a surselor rămâne obligatorie.", "", "## Orașe"]
-          lines += [f"- {city}: {n}" for city,n in sorted(cities.items(),key=lambda x:str(x[0]))]
-          lines += ["", "## Erori"] + errors
-          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as file: file.write("\n".join(lines)+"\n")
-          if errors: raise SystemExit("\n".join(errors))
-          PY
+      - uses: actions/checkout@v4
+      - name: Audit și arhivă publică (fără API-uri plătite)
+        run: python3 update_dentisti.py
+      - name: Salvează raport, coadă de verificare și copie publică
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dentistaproape-public-audit-${{ github.run_id }}
+          path: audit-output/
+          retention-days: 30
+          if-no-files-found: warn
