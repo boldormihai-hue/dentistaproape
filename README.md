@@ -1,0 +1,3 @@
+# Production snapshot — Dentist Aproape
+
+Captured on 2026-12-30 from the public site, plus the PHP source retrieved from authorized Hostinger. This branch is an archival snapshot, not an auto-deploy branch. The host's private metrics, requests, credentials, and logs are intentionally excluded. The maintenance script must stay outside public_html. Public OSM data retains its attribution and ODbL license; historical CNAS source retains CC BY 4.0 attribution. Current data is not evidence that the historical CAS contracts are active. Restore only after reviewing a Hostinger backup. Generated with the successful GitHub audit run 52709312778.

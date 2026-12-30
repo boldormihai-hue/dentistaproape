@@ -1,0 +1,9 @@
+.analytics-preferences{appearance:none;padding:0;border:0;background:transparent;color:var(--teal);font:inherit;text-decoration:underline;cursor:pointer;margin:0 12px 6px 0;min-height:auto;display:inline}
+.analytics-panel{position:fixed;z-index:500;bottom:16px;right:16px;width:min(460px,calc(100% - 32px));margin:0;padding:20px;border:1px solid var(--border);border-radius:16px;background:#fff;box-shadow:0 12px 42px #16454833}
+.analytics-panel h2{font-size:20px;margin:0 0 8px;line-height:1.3}
+.analytics-panel p{font-size:14px;line-height:1.5;margin:0 0 12px;color:var(--muted)}
+.analytics-panel .analytics-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.analytics-panel .analytics-actions button{margin:0;min-width:0;height:auto;white-space:normal;text-align:center;padding:11px 8px}
+.analytics-panel .analytics-close{appearance:none;border:0;background:transparent;color:var(--teal);font:inherit;font-size:13px;padding:4px 0;text-decoration:underline;min-height:auto;cursor:pointer}
+.analytics-panel .analytics-status{font-size:12px;margin:10px 0 0}
+@media(max-width:520px){.analytics-panel{bottom:8px;right:8px;width:calc(100% - 16px);padding:16px}.analytics-panel h2{font-size:18px}}
