@@ -1,0 +1,1492 @@
+{
+  "checked": "2026-12-30",
+  "records": [
+    {
+      "osm_id": "osm-node-13138050835",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050839",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050836",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050829",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-5253609472",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-way-242526618",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-way-389742014",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050838",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050832",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050831",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050833",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050837",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050830",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13138050834",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-5838912685",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-7415397538",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-12949046901",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958807696",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958798611",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958778180",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958795701",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-12964827742",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958812052",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-5981387930",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958794658",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958811424",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-10792290119",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958777752",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958809851",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958793573",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-9958753709",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-4524262790",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-13004808855",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.creativedentline.ro/",
+        "https://www.creativedentline.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13822397498",
+      "status": "documented_candidate",
+      "name": "YDS Aesthetic",
+      "city": "Câmpulung",
+      "address": "Strada Nicu Leonard 2B",
+      "phone": "0757593474",
+      "source": "https://www.ydsaesthetic.ro/contact",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-1495075440",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://iecenter.ro/",
+        "https://iecenter.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-10603866609",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-10173669779",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://wittenberger.ro/contact/",
+        "https://wittenberger.ro/locatii/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8283569518",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://vivasdent.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-4171860536",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-7670897981",
+      "status": "documented_candidate",
+      "name": "SYS Dental",
+      "city": "Bistrița",
+      "address": "Strada Lupeni 6",
+      "phone": "0744701551",
+      "source": "https://www.sysdental.ro/contact",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-14334880349",
+      "status": "documented_candidate",
+      "name": "Clinica Stomatologică Dentastic",
+      "city": "Botoșani",
+      "address": "Aleea Maxim Gorki, Nr. 19, Sc. A, Parter, Spațiu 5 (Pietonalul Unirii)",
+      "phone": "0754808836",
+      "source": "https://www.dentastic.ro/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-13756295858",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.scjarad.ro/",
+        "https://www.scjarad.ro/contact/",
+        "https://www.scjarad.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-way-1012697272",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.lifedentimplant.ro/",
+        "https://www.lifedentimplant.ro/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9943140841",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinicadentis.ro/",
+        "https://clinicadentis.ro/contact/",
+        "https://clinicadentis.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-11653857586",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://vasarhelyident.ro/",
+        "https://vasarhelyident.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-14003531377",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://happydentbacau.ro/",
+        "https://happydentbacau.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-6472846939",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://alpdent.ro/",
+        "https://alpdent.ro/contact/",
+        "https://alpdent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-6614650194",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dentalalex.ro/",
+        "https://www.dentalalex.ro/programari-clinici-dentare",
+        "https://www.dentalalex.ro/despre-noi/clinici"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8900374310",
+      "status": "documented_candidate",
+      "name": "Dental Alex",
+      "city": "Brașov",
+      "address": "Strada Prunului 39",
+      "phone": "0368434047",
+      "source": "https://www.dentalalex.ro/despre-noi/clinici",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-12601558574",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-4260551060",
+      "status": "documented_candidate",
+      "name": "Dentrix",
+      "city": "Brașov",
+      "address": "Str. Egretei 16, bl. B14, ap. 100",
+      "phone": "0721330274",
+      "source": "https://dentrix.ro/contact/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-4260504156",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentrix.ro/",
+        "https://dentrix.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-5864909347",
+      "status": "unavailable",
+      "reason": "robots_status_403"
+    },
+    {
+      "osm_id": "osm-node-13073801816",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinica32.ro/",
+        "https://clinica32.ro/contact-clinica32/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-2702299707",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinica32.ro/",
+        "https://clinica32.ro/contact-clinica32/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-2702340279",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinica32.ro/",
+        "https://clinica32.ro/contact-clinica32/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3895802588",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-14401860501",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://ldent.ro/",
+        "https://ldent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-6542387077",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://michelangelomedical.ro/",
+        "https://michelangelomedical.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-11929632716",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dentalwest.ro/contact/",
+        "https://www.dentalwest.ro/programari/",
+        "https://www.dentalwest.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12128443366",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.smile.ro/",
+        "https://www.smile.ro/contact/",
+        "https://www.smile.ro/en/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12320402684",
+      "status": "documented_candidate",
+      "name": "Barbu Dental Clinic",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 6R, Corp C4, Ap 5",
+      "phone": "0743722728",
+      "source": "https://www.barbudentalclinic.ro/contact.html",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-3895794764",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://lozandent.ro/",
+        "https://lozandent.ro/contact/",
+        "https://lozandent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3994866010",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.alexnecula.ro/",
+        "https://www.alexnecula.ro/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12214811180",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://beresdent.ro/",
+        "https://beresdent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9999553695",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-13626316401",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dentalpremier.ro/",
+        "https://www.dentalpremier.ro/contact/",
+        "https://www.dentalpremier.ro/en/contact/",
+        "https://www.dentalpremier.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-10769049803",
+      "status": "documented_candidate",
+      "name": "Ciso Medical",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 14",
+      "phone": "0772165028",
+      "source": "https://cisomedical.ro/programari/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-2614716083",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://biodentix.ro/",
+        "https://biodentix.ro/contact.html"
+      ]
+    },
+    {
+      "osm_id": "osm-node-1756131618",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-12324393272",
+      "status": "documented_candidate",
+      "name": "Clinica Dentara Militari",
+      "city": "București",
+      "address": "Bulevardul Iuliu Maniu 71",
+      "phone": "0214330165",
+      "source": "https://www.clinicadentaramilitari.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-13336587603",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.smilebydrilia.ro/",
+        "https://www.smilebydrilia.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-4209266192",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-11929170248",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://viziodent.ro/",
+        "https://viziodent.ro/contactati-ne/",
+        "https://viziodent.ro/contactati-ne/",
+        "https://viziodent.ro/contactati-ne/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12320402685",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinicavictoria.ro/bucuresti-doinacornea/",
+        "https://clinicavictoria.ro/bucuresti-doinacornea/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-way-1545459472",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.deltasmile.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-11371604070",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.de4kids.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-4470940789",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://sanodent.ro/",
+        "https://sanodent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-way-786337214",
+      "status": "documented_candidate",
+      "name": "Crystal Dental Clinic",
+      "city": "București",
+      "address": "Strada Olteni 10",
+      "phone": "0728838968",
+      "source": "https://crystaldentalclinic.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-6879839633",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dentplus.com.ro/",
+        "https://www.dentplus.com.ro/contact/",
+        "https://www.dentplus.com.ro/en/contact-us/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12075967109",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://implant-eladent.ro/",
+        "https://pacient.implant-eladent.ro/register",
+        "https://implant-eladent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12153938103",
+      "status": "documented_candidate",
+      "name": "Dentago",
+      "city": "București",
+      "address": "Bulevardul Timișoara 17B",
+      "phone": "0770308743",
+      "source": "https://dentago.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-11780207769",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dent-park.ro/",
+        "https://www.dent-park.ro/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12616232010",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://ddsdental.ro/ro/clinica-stomatologica/",
+        "https://ddsdental.ro/ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-2267927361",
+      "status": "documented_candidate",
+      "name": "DentaField Clinic",
+      "city": "București",
+      "address": "Bulevardul Constantin Brâncoveanu 18",
+      "phone": "0758565955",
+      "source": "https://dentafield-clinic.com/contact",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-way-905092661",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalro.ro/",
+        "https://dentalro.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-10936678889",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalclinica.ro/",
+        "https://dentalclinica.ro/contact-us/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-2443466774",
+      "status": "documented_candidate",
+      "name": "Dental Style",
+      "city": "București",
+      "address": "Bulevardul General Paul Teodorescu 8",
+      "phone": "0217464877",
+      "source": "https://www.dentalstyle.ro/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-12214811174",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentaimplant.ro/",
+        "https://dentaimplant.ro/contact/",
+        "https://dentaimplant.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-14210106801",
+      "status": "documented_candidate",
+      "name": "Dental Planet",
+      "city": "București",
+      "address": "Strada Țărăncuței 10B",
+      "phone": "0757100408",
+      "source": "https://dentalplanet.ro/dentist-dristor-contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-10951647273",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalas.ro/",
+        "https://dentalas.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12214811170",
+      "status": "documented_candidate",
+      "name": "Dr. Roșca",
+      "city": "București",
+      "address": "Drumul Taberei 14",
+      "phone": "0771140880",
+      "source": "https://dr-rosca.ro/contact-stomatologie/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-13749308611",
+      "status": "documented_candidate",
+      "name": "DentoCare",
+      "city": "București",
+      "address": "Șoseaua Virtuții 2C",
+      "phone": "0758052040",
+      "source": "https://dentocare.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-5425460737",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://emmadentalcare.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-11727115795",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinicileardeleanu.ro/",
+        "https://clinicileardeleanu.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-5105402220",
+      "status": "documented_candidate",
+      "name": "Favorit Dental Clinic",
+      "city": "București",
+      "address": "Bulevardul Drumul Taberei 27",
+      "phone": "0722367642",
+      "source": "https://www.favoritdentalclinic.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-9717522069",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentist-who.ro/",
+        "https://dentist-who.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3220411079",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-12638014801",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-4774928422",
+      "status": "documented_candidate",
+      "name": "Karies Dent",
+      "city": "București",
+      "address": "Șoseaua Ștefan cel Mare 232",
+      "phone": "0722384895",
+      "source": "https://kariesdent.ro/contact",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-4818368652",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-3932107833",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.imperialdent.ro/",
+        "https://www.imperialdent.ro/contact/",
+        "https://www.imperialdent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-5722816421",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://highcare.ro/",
+        "https://highcare.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12546067060",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://lcdental.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-1808646522",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-way-1100701113",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-way-1474132490",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://ingeniodent.ro/",
+        "https://ingeniodent.ro/",
+        "https://ingeniodent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12318869854",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-4434319190",
+      "status": "documented_candidate",
+      "name": "No Pain",
+      "city": "București",
+      "address": "Bulevardul Chișinău 75",
+      "phone": "0212551824",
+      "source": "https://www.nopaincenter.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-12196791051",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dr-nicoleta-turcitu.ro/",
+        "https://www.dr-nicoleta-turcitu.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3707528309",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://fmmedident.ro/",
+        "https://fmmedident.ro/contact-si-program-de-lucru",
+        "https://fmmedident.ro/contact-and-work-schedule"
+      ]
+    },
+    {
+      "osm_id": "osm-node-2615974504",
+      "status": "documented_candidate",
+      "name": "Omnia Dental",
+      "city": "București",
+      "address": "Strada Grigore Cobălcescu 42",
+      "phone": "0761575155",
+      "source": "https://www.omniadental.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-4434318792",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.sensodento.ro/",
+        "https://www.sensodento.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8026543707",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-way-1107771586",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://plazadent.ro/",
+        "https://plazadent.ro/contact/",
+        "https://plazadent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-10168955382",
+      "status": "documented_candidate",
+      "name": "New Dent",
+      "city": "București",
+      "address": "Bulevardul Bucureștii Noi 50A",
+      "phone": "0741999510",
+      "source": "https://www.new-dent.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-8026539582",
+      "status": "documented_candidate",
+      "name": "Q-Dent",
+      "city": "București",
+      "address": "Bulevardul Ion Mihalache 329",
+      "phone": "0769668873",
+      "source": "https://q-dent.ro/contact-qdent/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-12214811169",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://urgentestomatologice.ro/",
+        "https://urgentestomatologice.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-11821977814",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-4582412690",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-14159705389",
+      "status": "documented_candidate",
+      "name": "Biodent",
+      "city": "Călărași",
+      "address": "Strada Rahova 211",
+      "phone": "0721698832",
+      "source": "https://biodent-calarasi.ro/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-10182384626",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalview.ro/",
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12329486901",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalview.ro/",
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3947252936",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalview.ro/",
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-4128061527",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://cabinetortodontic.ro/",
+        "https://cabinetortodontic.ro/contact.html"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8257484111",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://arialdent.com",
+        "https://arialdent.com/contact-us/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12214811165",
+      "status": "documented_candidate",
+      "name": "Stephanie's Dental Clinic",
+      "city": "București",
+      "address": "Strada Poiana Câmpina 1",
+      "phone": "0758834683",
+      "source": "https://mediculstomatolog.ro/contact-medic-stomatolog-bucuresti/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-2671968924",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-way-446401905",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-4761205183",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-13269653301",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://fullarchclinic.ro/",
+        "https://fullarchclinic.ro/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-2834526109",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.arident.ro/",
+        "https://www.arident.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8257938810",
+      "status": "unavailable",
+      "reason": "robots_status_500"
+    },
+    {
+      "osm_id": "osm-node-6356373118",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-12042408796",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://zambetdent.ro/",
+        "https://zambetdent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3406137493",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-11357704315",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-8266963368",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://ortolife.ro/",
+        "https://ortolife.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-7728644098",
+      "status": "documented_candidate",
+      "name": "Paris Dental Clinic",
+      "city": "Cluj-Napoca",
+      "address": "Paris 23",
+      "phone": "0770646706",
+      "source": "https://parisdentalclinic.ro/tel-contact-paris-dental-clinic/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-9358233863",
+      "status": "documented_candidate",
+      "name": "Mirdent",
+      "city": "Cluj-Napoca",
+      "address": "Strada Liviu Rebreanu 27",
+      "phone": "0729165478",
+      "source": "https://mirdent.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-2942199302",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://offident.ro/",
+        "https://offident.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8269971168",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://platinumdentalcenter.ro/",
+        "https://platinumdentalcenter.ro/programari/",
+        "https://platinumdentalcenter.ro/en/programari/",
+        "https://platinumdentalcenter.ro/programari/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3667170858",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://smartdental.ro/",
+        "https://smartdental.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13269660201",
+      "status": "documented_candidate",
+      "name": "Smart Dental - clinică stomatologică",
+      "city": "Cluj-Napoca",
+      "address": "Strada Republicii 102",
+      "phone": "0264410699",
+      "source": "https://smartdental.ro/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-14252386292",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://multident.ro/",
+        "https://multident.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-8010209653",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://cermed.ro/",
+        "https://cermed.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-14318431438",
+      "status": "documented_candidate",
+      "name": "DentalCare Sîrbu",
+      "city": "Cluj-Napoca",
+      "address": "Strada Constantin Brâncuși 149, etajele 2 și 3",
+      "phone": "0740765262",
+      "source": "https://www.dentalcaresirbu.ro/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-way-876449564",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalcity.ro/",
+        "https://dentalcity.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-way-1155017816",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentalcity.ro/",
+        "https://dentalcity.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13647017701",
+      "status": "documented_candidate",
+      "name": "Medical Dent",
+      "city": "Constanța",
+      "address": "Bd. 1 Decembrie 1918 nr. 27, Bl. L30",
+      "phone": "0729663012",
+      "source": "https://www.medicaldent2000.ro/contact",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-8244726591",
+      "status": "documented_candidate",
+      "name": "Dr. Alina Botezat",
+      "city": "Constanța",
+      "address": "Strada Mircea cel Bătrân nr. 172, bloc MD 14, parter, colț cu Strada Ion Rațiu",
+      "phone": "0744774951",
+      "source": "https://dr-alinabotezat.ro/contact/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-5957540501",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://drfabian.ro/",
+        "https://drfabian.ro/contactati-ne/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13006606811",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://leahudental.ro/",
+        "https://leahudental.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-10618572800",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-8290498976",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://toldimed.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9287972847",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dotadent.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-7902296391",
+      "status": "documented_candidate",
+      "name": "Zircomed Dental",
+      "city": "Constanța",
+      "address": "Str. Eliberării 48, Bloc C1, Parter",
+      "phone": "0799484848",
+      "source": "https://zircomed-dental.ro/contact/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-10209533723",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-14475628675",
+      "status": "documented_candidate",
+      "name": "StomaArt",
+      "city": "Craiova",
+      "address": "Bulevardul 1 Mai 48",
+      "phone": "0771197986",
+      "source": "https://stomaart.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-3175072318",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-8290432794",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.tudent.ro/",
+        "https://www.tudent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9526779359",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://clinicadrm.ro/",
+        "https://clinicadrm.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9899492465",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentastyle.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-3227962058",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.camen.ro/",
+        "https://www.camen.ro/ro/contact/chestionar-satisfactie",
+        "https://www.camen.ro/en/contact/satisfaction-form",
+        "https://www.camen.ro/en/contact/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-way-375814088",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://tratadent.ro/",
+        "https://tratadent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9711519978",
+      "status": "documented_candidate",
+      "name": "dentID",
+      "city": "Iași",
+      "address": "Șoseaua Arcu 9",
+      "phone": "0770799630",
+      "source": "https://www.dentid.ro/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-way-334681247",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentistiasi.ro/",
+        "https://dentistiasi.ro/contact-html-2/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-12582241039",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-14016715801",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://digiray.ro/",
+        "https://digiray.ro/contact/",
+        "https://digiray.ro/programari/"
+      ]
+    },
+    {
+      "osm_id": "osm-way-290312610",
+      "status": "documented_candidate",
+      "name": "Smile Care Drobeta Turnu Severin",
+      "city": "Drobeta Turnu Severin",
+      "address": "Strada Traian 78A",
+      "phone": "0747151516",
+      "source": "https://dintificsi.smilecare.ro/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-14095056463",
+      "status": "documented_candidate",
+      "name": "Dental Catted",
+      "city": "Pipera",
+      "address": "Strada Emil Racoviță 26",
+      "phone": "0733228828",
+      "source": "https://dentalcatted.ro/en/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-14394778801",
+      "status": "unsupported_url"
+    },
+    {
+      "osm_id": "osm-node-4090008724",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.sadighian.ro/",
+        "https://www.sadighian.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-1784944840",
+      "status": "documented_candidate",
+      "name": "CharmDental Dr. Enachescu",
+      "city": "Ploiești",
+      "address": "Strada Bucegi 13",
+      "phone": "0783006443",
+      "source": "https://www.virtualdentist.ro/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-9007705706",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-11254423864",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.medestetic.ro/",
+        "https://www.medestetic.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9481223139",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-10576230744",
+      "status": "documented_candidate",
+      "name": "Neoclinique Nord",
+      "city": "București",
+      "address": "Șoseaua București-Ploiești 89A",
+      "phone": "0371000111",
+      "source": "https://www.neoclinique.ro/locatii/clinica-neoclinique-nord",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-14495646704",
+      "status": "documented_candidate",
+      "name": "Neoclinique Unirii",
+      "city": "București",
+      "address": "Str. Theodor D. Speranția nr. 14, et. 1, Sector 3",
+      "phone": "0371000111",
+      "source": "https://www.neoclinique.ro/locatii/clinica-neoclinique-nord",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-7087836760",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://andreeaperfectsmile.ro/",
+        "https://andreeaperfectsmile.ro/programari",
+        "https://andreeaperfectsmile.ro/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9007705694",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://auroclinic.ro/",
+        "https://auroclinic.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-9294652590",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentessa.ro/",
+        "https://dentessa.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-7230433985",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://felanadent.ro/",
+        "https://felanadent.ro/contact/",
+        "https://felanadent.ro/en/contact-us/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-620038725",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-6389495575",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-11423481882",
+      "status": "documented_candidate",
+      "name": "Nistor Dental Clinic",
+      "city": "Ploiești",
+      "address": "Strada Rahovei 13",
+      "phone": "0769686224",
+      "source": "https://www.nistordentalclinic.ro/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-node-13006850462",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.simetria-medical.ro/",
+        "https://www.simetria-medical.ro/"
+      ]
+    },
+    {
+      "osm_id": "osm-way-513176180",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-2688242423",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://stomatologrosca.wordpress.com/",
+        "https://stomatologrosca.wordpress.com/contact/",
+        "https://wordpress.com/abuse/",
+        "https://wordpress.com/support/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-4370305896",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-5935692585",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-4397493694",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://dentapple.com/",
+        "https://dentapple.com/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-7160005714",
+      "status": "documented_candidate",
+      "name": "Dental Point Clinic",
+      "city": "Timișoara",
+      "address": "Calea Martirilor 1989 5",
+      "phone": "0731024874",
+      "source": "https://www.dentalpointclinic.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    },
+    {
+      "osm_id": "osm-way-643290319",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://prosmile.ro/",
+        "https://prosmile.ro/contact-cabinet-stomatologic-ploiesti/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13808559400",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-2720476636",
+      "status": "insufficient_confirmation",
+      "pages_checked": []
+    },
+    {
+      "osm_id": "osm-node-7160001393",
+      "status": "documented_candidate",
+      "name": "Imperial Dent Clinic",
+      "city": "Timișoara",
+      "address": "Str. Arieș 5",
+      "phone": "0722270297",
+      "source": "https://www.imperial-dent.ro/contact-imperial-dent-timisoara/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-13147561768",
+      "status": "unavailable",
+      "reason": "robots_status_503"
+    },
+    {
+      "osm_id": "osm-node-2671045009",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://www.dentcof.ro/",
+        "https://www.dentcof.ro/contact"
+      ]
+    },
+    {
+      "osm_id": "osm-node-14162022299",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://implantariadentall.com/",
+        "https://implantariadentall.com/contact.html",
+        "https://implantariadentall.com/programari.html"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13652902801",
+      "status": "documented_candidate",
+      "name": "PARA-LUXADENT",
+      "city": "Timișoara",
+      "address": "Bulevardul Cetății, nr. 77, etaj 1",
+      "phone": "0770314211",
+      "source": "https://paraluxadent.ro/en/contact/",
+      "method": "clinic JSON-LD matched name/locality and address or phone"
+    },
+    {
+      "osm_id": "osm-node-4195666989",
+      "status": "insufficient_confirmation",
+      "pages_checked": [
+        "https://pasteldent.ro/",
+        "https://pasteldent.ro/programari-online/",
+        "https://pasteldent.ro/contact/"
+      ]
+    },
+    {
+      "osm_id": "osm-node-13133850620",
+      "status": "documented_candidate",
+      "name": "BlueDent",
+      "city": "Râmnicu Vâlcea",
+      "address": "Aleea Ionel Geantă 4",
+      "phone": "0350429400",
+      "source": "https://bluedentvalcea.ro/contact/",
+      "method": "clinic page explicitly matched name, locality, street and number, phone"
+    }
+  ]
+}
