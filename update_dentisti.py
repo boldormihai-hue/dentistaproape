@@ -1,247 +1,118 @@
-import json, time, os, re, urllib.request, urllib.parse
-from datetime import datetime
+"""Read-only public audit, candidate queue and versioned backup. No paid API or deploy."""
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlparse
+from urllib.request import Request, urlopen
+import concurrent.futures
+import json
+import os
+import shutil
+import unicodedata
+import re
+import xml.etree.ElementTree as ET
 
-API_KEY = os.environ.get("GOOGLE_PLACES_API_KEY", "")
-DATA_FILE = "dentistaproape/data/dentisti.json"
-PHOTOS_DIR = "dentistaproape/data/photos"
+BASE = "https://dentistaproape.com/"
+OUT = Path("audit-output")
+SNAP = OUT / "public_html"
+ASSETS = ["assets/analytics.css", "assets/analytics.js", "assets/cnas-directory.js",
+          "assets/map-directory.js", "assets/map-visual.js", "assets/site.css", "assets/site.js"]
+EXTRAS = ["adauga-cabinet.html", "admin.html", "despre.html", "harta.html", "orase.html",
+          "politica-confidentialitate.html", "politica-de-confidentialitate.html",
+          "termeni-si-conditii.html"]
+DATA = ["data/dentisti.json", "data/openstreetmap-dentisti.json",
+        "data/cnas-furnizori-20260331.json"]
 
-def log(msg):
-    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}")
+def fetch(path):
+    if path.startswith("/") or ".." in Path(path).parts:
+        raise ValueError(f"Unsafe snapshot path: {path}")
+    request = Request(BASE + path, headers={"User-Agent": "DentistAproape public archive"})
+    with urlopen(request, timeout=30) as response:
+        if not response.url.startswith(BASE):
+            raise ValueError(f"Unexpected redirect: {path}")
+        payload = response.read(8 * 1024 * 1024 + 1)
+    if len(payload) > 8 * 1024 * 1024:
+        raise ValueError(f"Oversize response: {path}")
+    target = SNAP / (path or "index.html")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(payload)
+    return payload
 
-def search_place(name, city):
-    q = urllib.parse.urlencode({"query": f"{name} {city} Romania dentist", "key": API_KEY, "language": "ro"})
-    url = f"https://maps.googleapis.com/maps/api/place/textsearch/json?{q}"
-    try:
-        with urllib.request.urlopen(url, timeout=10) as r:
-            data = json.loads(r.read())
-        results = data.get("results", [])
-        return results[0]["place_id"] if results else None
-    except Exception as e:
-        log(f"  Eroare search: {e}"); return None
-
-def get_details(place_id):
-    fields = "name,formatted_phone_number,international_phone_number,formatted_address,opening_hours,rating,user_ratings_total,photos,website,geometry,url"
-    q = urllib.parse.urlencode({"place_id": place_id, "fields": fields, "key": API_KEY, "language": "ro"})
-    url = f"https://maps.googleapis.com/maps/api/place/details/json?{q}"
-    try:
-        with urllib.request.urlopen(url, timeout=10) as r:
-            return json.loads(r.read()).get("result", {})
-    except Exception as e:
-        log(f"  Eroare details: {e}"); return {}
-
-def download_photo(photo_ref, slug, index=0):
-    os.makedirs(PHOTOS_DIR, exist_ok=True)
-    filename = f"{slug}_{index}.jpg"
-    filepath = os.path.join(PHOTOS_DIR, filename)
-    if os.path.exists(filepath):
-        return f"data/photos/{filename}"
-    url = f"https://maps.googleapis.com/maps/api/place/photo?photoreference={photo_ref}&maxwidth=800&key={API_KEY}"
-    try:
-        with urllib.request.urlopen(url, timeout=15) as r:
-            with open(filepath, 'wb') as f:
-                f.write(r.read())
-        return f"data/photos/{filename}"
-    except Exception as e:
-        log(f"  Eroare poza: {e}"); return ""
-
-def parse_program(details):
-    """Extrage programul din Google Places - incearca periods, apoi weekday_text"""
-    ZILE_EN = ["Duminica", "Luni", "Marti", "Miercuri", "Joi", "Vineri", "Sambata"]
-    ZILE_RO = {
-        "Duminica": "Duminică", "Luni": "Luni", "Marti": "Marți",
-        "Miercuri": "Miercuri", "Joi": "Joi", "Vineri": "Vineri", "Sambata": "Sâmbătă"
-    }
-    prog = {v: "Închis" for v in ZILE_RO.values()}
-    
-    opening = details.get("opening_hours", {})
-    periods = opening.get("periods", [])
-    weekday_text = opening.get("weekday_text", [])
-    
-    if periods:
-        for p in periods:
-            o = p.get("open", {})
-            c = p.get("close", {})
-            idx = o.get("day", 0)
-            if idx < 0 or idx > 6:
-                continue
-            key = ZILE_RO[ZILE_EN[idx]]
-            ot = o.get("time", "0000")
-            ct = c.get("time", "0000") if c else "0000"
-            if ot == "0000" and (not c or ct == "0000"):
-                prog[key] = "Non-stop"
-            else:
-                prog[key] = f"{ot[:2]}:{ot[2:]}–{ct[:2]}:{ct[2:]}"
-        log(f"  Program din periods: {sum(1 for v in prog.values() if v not in ['Închis','Non-stop'])} zile")
-        return prog
-    
-    if weekday_text:
-        # weekday_text e in ordinea: Luni, Marti, ..., Duminica (pentru ro)
-        # sau Monday, Tuesday, ..., Sunday (pentru en)
-        zile_ordine = ["Luni", "Marți", "Miercuri", "Joi", "Vineri", "Sâmbătă", "Duminică"]
-        for i, text in enumerate(weekday_text):
-            if i >= len(zile_ordine):
-                break
-            zi = zile_ordine[i]
-            # Extrage orele din text (ex: "Luni: 08:00–20:00" sau "Monday: 8:00 AM – 8:00 PM")
-            parts = text.split(": ", 1)
-            if len(parts) < 2:
-                continue
-            ore = parts[1].strip()
-            if ore.lower() in ["closed", "închis", "inchis"]:
-                prog[zi] = "Închis"
-            elif "open 24 hours" in ore.lower() or "non-stop" in ore.lower():
-                prog[zi] = "Non-stop"
-            else:
-                # Converteste AM/PM la 24h daca e cazul
-                ore = convert_ampm(ore)
-                prog[zi] = ore
-        log(f"  Program din weekday_text: {weekday_text[0] if weekday_text else ''}")
-        return prog
-    
-    return None
-
-def convert_ampm(hours_str):
-    """Converteste '9:00 AM – 6:00 PM' la '09:00–18:00'"""
-    def to24(t):
-        t = t.strip()
-        if not t:
-            return t
-        try:
-            if "AM" in t.upper() or "PM" in t.upper():
-                from datetime import datetime as dt
-                for fmt in ["%I:%M %p", "%I:%M%p", "%I %p"]:
-                    try:
-                        return dt.strptime(t.upper(), fmt.upper()).strftime("%H:%M")
-                    except:
-                        pass
-        except:
-            pass
-        return t.replace(".", ":")
-    
-    for sep in ["–", "—", " - ", "-"]:
-        if sep in hours_str:
-            parts = hours_str.split(sep, 1)
-            return f"{to24(parts[0].strip())}–{to24(parts[1].strip())}"
-    return hours_str
-
-def update(d):
-    name = d["nume"]
-    city = d["oras"]
-    slug = d["slug"]
-    log(f"Procesez: {name} ({city})")
-    
-    pid = d.get("google_place_id") or search_place(name, city)
-    if not pid:
-        log("  Nu a fost gasit"); return d, False
-    time.sleep(0.3)
-    
-    det = get_details(pid)
-    if not det:
-        return d, False
-    
-    changed = False
-    
-    # Telefon
-    phone = det.get("international_phone_number") or det.get("formatted_phone_number", "")
-    if phone and phone != d.get("telefon", ""):
-        d["telefon"] = phone
-        changed = True
-        log(f"  Tel: {phone}")
-    
-    # Website
-    if det.get("website") and not d.get("website"):
-        d["website"] = det["website"]
-        changed = True
-        log(f"  Site: {det['website'][:50]}")
-    
-    # Adresa
-    addr = re.sub(r",?\s*Romania\s*$", "", det.get("formatted_address", ""), flags=re.I).strip()
-    if addr:
-        d["adresa"] = addr
-        changed = True
-    
-    # GPS
-    geo = det.get("geometry", {}).get("location", {})
-    if geo:
-        d["lat"] = geo.get("lat", 0)
-        d["lng"] = geo.get("lng", 0)
-        changed = True
-    
-    # Maps URL
-    if det.get("url"):
-        d["google_maps_url"] = det["url"]
-        changed = True
-    
-    # Rating
-    if det.get("rating"):
-        d["rating"] = round(det["rating"], 1)
-        d["nr_recenzii"] = det.get("user_ratings_total", 0)
-        changed = True
-        log(f"  Rating: {d['rating']} ({d['nr_recenzii']} recenzii)")
-    
-    # Program
-    program = parse_program(det)
-    if program:
-        d["program"] = program
-        changed = True
-        log(f"  Program: {list(program.items())[:2]}")
-    
-    # Poze - descarca local
-    photos = det.get("photos", [])
-    if photos:
-        if not d.get("poza") or "maps.googleapis.com" in d.get("poza", "") or not d.get("poza"):
-            local_path = download_photo(photos[0]["photo_reference"], slug, 0)
-            if local_path:
-                d["poza"] = local_path
-                changed = True
-        extra = []
-        for i, p in enumerate(photos[1:3], 1):
-            if p.get("photo_reference"):
-                lp = download_photo(p["photo_reference"], slug, i)
-                if lp:
-                    extra.append(lp)
-        if extra:
-            d["poze_extra"] = extra
-        log(f"  {len(photos)} poze disponibile")
-    
-    d["google_place_id"] = pid
-    d["ultima_actualizare"] = datetime.now().strftime("%Y-%m-%d")
-    if changed:
-        log("  Actualizat!")
-    return d, changed
+def norm(value):
+    text = unicodedata.normalize("NFKD", str(value or "").casefold())
+    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in text if not unicodedata.combining(c))).strip()
 
 def main():
-    if not API_KEY:
-        print("GOOGLE_PLACES_API_KEY lipsa!"); return
-    if not os.path.exists(DATA_FILE):
-        print(f"Fisier negasit: {DATA_FILE}"); return
-    
-    os.makedirs(PHOTOS_DIR, exist_ok=True)
-    
-    with open(DATA_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    
-    dentisti = data["dentisti"]
-    log(f"Total: {len(dentisti)} cabinete")
-    total = 0
-    
-    for i, d in enumerate(dentisti):
-        log(f"[{i+1}/{len(dentisti)}]")
-        dentisti[i], ch = update(d)
-        if ch:
-            total += 1
-        if (i + 1) % 10 == 0:
-            data["dentisti"] = dentisti
-            with open(DATA_FILE, "w", encoding="utf-8") as f:
-                json.dump(data, f, ensure_ascii=False, indent=2)
-            log(f"Salvat progres {i+1}/{len(dentisti)}")
-        time.sleep(0.5)
-    
-    data["dentisti"] = dentisti
-    data["ultima_actualizare"] = datetime.now().strftime("%Y-%m-%d %H:%M")
-    with open(DATA_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-    log(f"Gata! {total}/{len(dentisti)} actualizate")
+    OUT.mkdir(exist_ok=True)
+    dentists_data = json.loads(fetch(DATA[0]))
+    assert dentists_data["schema_version"] == 2, "Directory schema mismatch"
+    dentists = dentists_data["dentisti"]
+    assert dentists, "Directory empty"
+    osm = json.loads(fetch(DATA[1]))
+    cnas = json.loads(fetch(DATA[2]))
+    sitemap = ET.fromstring(fetch("sitemap.xml"))
+    urls = {node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+    assert BASE in urls, "Homepage absent"
+    assert b"Sitemap:" in fetch("robots.txt"), "robots.txt has no sitemap"
+    errors = []
+    ids, paths, cities = Counter(), Counter(), Counter()
+    identities = set()
+    for row in dentists:
+        rid, name, city, address, path = (row.get(k) for k in ("id","name","city","address","path"))
+        ids[rid] += 1
+        paths[path] += 1
+        cities[city] += 1
+        identities.add((norm(name), norm(city)))
+        source = urlparse(row.get("source") or "")
+        if not all((rid,name,city,address,path,row.get("checked"))) or row.get("source_type") != "official" or source.scheme not in ("https","http") or not source.netloc:
+            errors.append(f"Incomplete source record: {rid}")
+        if BASE + str(path) not in urls:
+            errors.append(f"Missing sitemap path: {rid}")
+    for label, counts in [("ID",ids),("path",paths)]:
+        errors += [f"Duplicate {label}: {rid}" for rid,n in counts.items() if n > 1]
+    queue = []
+    seen = set()
+    for row in osm["records"]:
+        key = (norm(row.get("name")),norm(row.get("city")))
+        if not key[0]:
+            continue
+        duplicate = key in identities or key in seen
+        seen.add(key)
+        queue.append({"candidate_id":row.get("id"),"name":row.get("name"),"city":row.get("city"),
+                      "address":row.get("address"),"source":row.get("source"),
+                      "osm_checked":row.get("checked"),"status":"possible_duplicate" if duplicate else "needs_official_source",
+                      "priority":0 if duplicate else (2 if row.get("address") else 1)})
+    queue.sort(key=lambda r:(-r["priority"], str(r["city"]), str(r["name"])))
+    (OUT / "verification-queue.json").write_text(json.dumps({"notice":"OSM candidates only; never auto-published or verified. Check identity and source manually.","attribution":osm.get("attribution"),"license":osm.get("license"),"records":queue},ensure_ascii=False,indent=2),encoding="utf-8")
+    # Capture only the explicitly public pages, static assets and open public datasets.
+    files = sorted({url[len(BASE):] for url in urls if url.startswith(BASE)} | set(ASSETS) | set(EXTRAS))
+    def capture(path):
+        try:
+            fetch(path)
+            return None
+        except Exception as exc:
+            return f"Snapshot failure {path or 'index.html'}: {type(exc).__name__}"
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+        errors.extend(item for item in executor.map(capture, files) if item)
+    # PHP source is copied from the repository, never downloaded from public HTTP.
+    for name in ("metric.php","request.php"):
+        source = Path("dentistaproape") / name
+        if source.is_file():
+            shutil.copyfile(source, SNAP / name)
+        else:
+            errors.append(f"Missing server source: {name}")
+    lines = ["# Audit Dentist Aproape",f"- Profiluri documentate: {len(dentists)} / 500",
+             f"- Orașe: {len(cities)} / 10",f"- URL-uri sitemap: {len(urls)}",
+             f"- Locații OSM: {len(osm['records'])}",f"- Furnizori CAS istorici: {len(cnas['records'])}",
+             f"- Candidați OSM cu nume: {len(queue)}",f"- Erori: {len(errors)}",
+             "", "## Orașe"] + [f"- {city}: {n}" for city,n in sorted(cities.items(),key=lambda x:str(x[0]))] + ["", "## Erori"] + errors
+    summary = "\n".join(lines)+"\n"
+    (OUT/"audit.md").write_text(summary,encoding="utf-8")
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as file:
+            file.write(summary)
+    print(summary)
+    if errors:
+        raise SystemExit(1)
 
 if __name__ == "__main__":
     main()
