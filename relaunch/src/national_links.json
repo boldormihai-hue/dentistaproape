@@ -242,5 +242,105 @@
   "osm-node-10209533723": {
     "official_id": "wh-dent-craiova",
     "evidence": "Nume și localitate unice; coordonatele publicate de operator sunt la circa 64 m de punctul OSM, fără adresă contradictorie. Numărul public actual diferă."
+  },
+  "osm-node-12412906265": {
+    "official_id": "rodenta-1-oradea",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://rodenta.com/Contact/"
+  },
+  "osm-node-9054230918": {
+    "official_id": "stelidental-braila",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://stelidental.ro/contact/"
+  },
+  "osm-node-9197426042": {
+    "official_id": "clasic-dent-brasov",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://clasicdent.ro/contact/"
+  },
+  "osm-node-12313916136": {
+    "official_id": "melident-brasov",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.melident.ro/"
+  },
+  "osm-node-10697897715": {
+    "official_id": "andrei-capra-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://andreicapra.ro/contact/"
+  },
+  "osm-node-3733496685": {
+    "official_id": "atelierul-de-zambete-colordent-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://atelieruldezambete.ro/contact"
+  },
+  "osm-node-450620631": {
+    "official_id": "dental-center-baneasa-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.dentalcenterbaneasa.ro/ro/"
+  },
+  "osm-node-9917151865": {
+    "official_id": "dental-medical-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://promo.dentalmedical.ro/"
+  },
+  "osm-node-13361403220": {
+    "official_id": "dental-plus-bm-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://blajin.wixsite.com/dentalplusbm"
+  },
+  "osm-node-12631706629": {
+    "official_id": "dental-turism-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.dentalturism.com/en/"
+  },
+  "osm-node-7296719726": {
+    "official_id": "dentology-clinic-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://dentologyclinic.ro/"
+  },
+  "osm-node-5119114902": {
+    "official_id": "identity-baneasa-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://identity.ro/contact/"
+  },
+  "osm-node-4353586307": {
+    "official_id": "life-dental-spa-victoriei-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.lifedentalspa.ro/dental-tourism/"
+  },
+  "osm-node-3069844972": {
+    "official_id": "noadent-pipera-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://noadent.ro/nou-contacte/"
+  },
+  "osm-node-1722794531": {
+    "official_id": "semendent-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.semendent.ro/contact"
+  },
+  "osm-node-6237011306": {
+    "official_id": "smilemed-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://smilemed.ro/contact-us/"
+  },
+  "osm-node-6054061722": {
+    "official_id": "twin-dent-bucuresti",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://twindent.ro/contact/"
+  },
+  "osm-node-1670211928": {
+    "official_id": "dentisan-cluj-napoca",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.dentisan.net/"
+  },
+  "osm-node-2821560213": {
+    "official_id": "ortoelitte-cluj-napoca",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.ortoelitte.ro/"
+  },
+  "osm-way-1510223425": {
+    "official_id": "ardentis-dej",
+    "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://ardentis.ro/"
+  },
+  "osm-node-12086831241": {
+    "official_id": "dental-elite-brasov-centrul-nou",
+    "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://www.dentalelite.ro/contact/"
+  },
+  "osm-way-1572183990": {
+    "official_id": "denterra-clinic-brasov",
+    "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://denterraclinic.ro/contact/"
+  },
+  "osm-way-405553984": {
+    "official_id": "clinica-32-banu-manta-bucuresti",
+    "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://clinica32.ro/preturi/"
+  },
+  "osm-node-13334582496": {
+    "official_id": "dentoscop-cluj",
+    "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://www.dentoscop.ro/"
+  },
+  "osm-way-316635677": {
+    "official_id": "mb-dental-cluj-napoca",
+    "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://mbdental.ro/contact/"
   }
 }

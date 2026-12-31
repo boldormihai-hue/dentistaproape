@@ -441,6 +441,39 @@
         "date": "2026-03-31",
         "entity_source": "https://paraluxadent.ro/termeni-si-conditii/"
       }
+    },
+    "denterra-clinic-brasov": {
+      "phone": "0772058117",
+      "website": "https://denterraclinic.ro/contact/",
+      "email": "office@denterraclinic.ro",
+      "contact_source": "https://denterraclinic.ro/contact/",
+      "booking_source": "https://denterraclinic.ro/programare-online/",
+      "phone_note": "Număr public de pe noua pagină de contact a operatorului."
+    },
+    "dentoscop-cluj": {
+      "email": "salut@dentoscop.ro",
+      "contact_source": "https://www.dentoscop.ro/",
+      "hours": "Luni–vineri 08:00–20:00",
+      "hours_source": "https://www.dentoscop.ro/",
+      "price_source": "https://www.dentoscop.ro/servicii",
+      "services": [
+        "Igienizare dentară",
+        "Radiologie dentară",
+        "Tratament carii",
+        "Albire dentară",
+        "Parodontologie"
+      ],
+      "service_sources": {
+        "Igienizare dentară": "https://www.dentoscop.ro/servicii",
+        "Radiologie dentară": "https://www.dentoscop.ro/servicii",
+        "Tratament carii": "https://www.dentoscop.ro/servicii",
+        "Albire dentară": "https://www.dentoscop.ro/servicii",
+        "Parodontologie": "https://www.dentoscop.ro/servicii"
+      }
+    },
+    "mb-dental-cluj-napoca": {
+      "hours": "Luni–vineri 09:00–20:00 (pagina contact; confirmă, pe pagina principală apare 10:00–19:00)",
+      "hours_source": "https://mbdental.ro/contact/"
     }
   },
   "new": [
@@ -2440,6 +2473,635 @@
         "Implantologie": "https://stomaorthoplus.ro/"
       },
       "address_note": "Adresa provine din harta integrată pe pagina oficială."
+    },
+    {
+      "id": "rodenta-1-oradea",
+      "name": "Rodenta 1",
+      "city": "Oradea",
+      "county": "Bihor",
+      "address": "Str. George Enescu 22",
+      "phone": "0359192055",
+      "source": "https://rodenta.com/Contact/",
+      "email": "contact@rodenta.com",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "booking_source": "https://rodenta.com/Contact/",
+      "hours_note": "Programul stomatologiei nu este diferențiat clar pe punct de lucru; pentru radiologie, vezi pagina dedicată.",
+      "hours_note_source": "https://radiologiarodenta.ro/contact/",
+      "service_sources": {
+        "Radiologie dentară": "https://radiologiarodenta.ro/contact/"
+      }
+    },
+    {
+      "id": "stelidental-braila",
+      "name": "SteliDental",
+      "city": "Brăila",
+      "county": "Brăila",
+      "address": "Bd. Independenței 216",
+      "phone": "0723137978",
+      "source": "https://stelidental.ro/contact/",
+      "email": "office@stelidental.ro",
+      "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–12:00",
+      "booking_source": "https://stelidental.ro/contact/",
+      "services": [
+        "Albire dentară",
+        "Implantologie",
+        "Endodonție",
+        "Protetică",
+        "Ortodonție",
+        "Profilaxie",
+        "Parodontologie"
+      ],
+      "service_sources": {
+        "Albire dentară": "https://stelidental.ro/tratamente/protetica-dentara-braila/",
+        "Implantologie": "https://stelidental.ro/tratamente/protetica-dentara-braila/",
+        "Endodonție": "https://stelidental.ro/tratamente/protetica-dentara-braila/",
+        "Protetică": "https://stelidental.ro/tratamente/protetica-dentara-braila/",
+        "Ortodonție": "https://stelidental.ro/tratamente/protetica-dentara-braila/",
+        "Profilaxie": "https://stelidental.ro/tratamente/protetica-dentara-braila/",
+        "Parodontologie": "https://stelidental.ro/tratamente/protetica-dentara-braila/"
+      }
+    },
+    {
+      "id": "clasic-dent-brasov",
+      "name": "ClasicDent",
+      "city": "Brașov",
+      "county": "Brașov",
+      "address": "Bd. Saturn 12",
+      "phone": "0758612559",
+      "source": "https://clasicdent.ro/contact/",
+      "email": "clasicdent00@gmail.com",
+      "hours": "Luni–vineri 09:00–19:00",
+      "hours_source": "https://clasicdent.ro/stomatolog-brasov/",
+      "booking_source": "https://clasicdent.ro/contact/",
+      "price_source": "https://clasicdent.ro/preturi/",
+      "services": [
+        "Tratament carii",
+        "Endodonție",
+        "Profilaxie",
+        "Albire dentară",
+        "Parodontologie",
+        "Chirurgie dentară"
+      ],
+      "service_sources": {
+        "Tratament carii": "https://clasicdent.ro/preturi/",
+        "Endodonție": "https://clasicdent.ro/preturi/",
+        "Profilaxie": "https://clasicdent.ro/preturi/",
+        "Albire dentară": "https://clasicdent.ro/preturi/",
+        "Parodontologie": "https://clasicdent.ro/preturi/",
+        "Chirurgie dentară": "https://clasicdent.ro/preturi/"
+      }
+    },
+    {
+      "id": "melident-brasov",
+      "name": "MeliDent",
+      "city": "Brașov",
+      "county": "Brașov",
+      "address": "Str. 13 Decembrie 90",
+      "phone": "0770810903",
+      "source": "https://www.melident.ro/",
+      "email": "info@melident.ro",
+      "hours": "Luni–vineri 09:00–19:00",
+      "booking_source": "https://www.melident.ro/service/dental-treatment",
+      "price_source": "https://www.melident.ro/service/dental-treatment",
+      "services": [
+        "Implantologie",
+        "Chirurgie dentară",
+        "Protetică",
+        "Endodonție",
+        "Tratament carii",
+        "Profilaxie",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Implantologie": "https://www.melident.ro/",
+        "Chirurgie dentară": "https://www.melident.ro/",
+        "Protetică": "https://www.melident.ro/",
+        "Endodonție": "https://www.melident.ro/",
+        "Tratament carii": "https://www.melident.ro/",
+        "Profilaxie": "https://www.melident.ro/",
+        "Stomatologie copii": "https://www.melident.ro/"
+      }
+    },
+    {
+      "id": "albi-dent-bucuresti",
+      "name": "Albi Dent",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Sălaj 136, sector 5",
+      "phone": "0723981982",
+      "source": "https://www.albi-dent.ro/",
+      "email": "office@albi-dent.ro",
+      "contact_source": "https://www.albi-dent.ro/en",
+      "hours": "Luni–vineri 11:00–19:00",
+      "booking_source": "https://www.albi-dent.ro/",
+      "services": [
+        "Implantologie",
+        "Protetică",
+        "Urgențe stomatologice",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Implantologie": "https://www.albi-dent.ro/",
+        "Protetică": "https://www.albi-dent.ro/",
+        "Urgențe stomatologice": "https://www.albi-dent.ro/",
+        "Stomatologie copii": "https://www.albi-dent.ro/"
+      }
+    },
+    {
+      "id": "andrei-capra-bucuresti",
+      "name": "Clinica Dr. Andrei Capră",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Vlad Județul 62, sector 3",
+      "phone": "0754848253",
+      "source": "https://andreicapra.ro/contact/",
+      "hours": "Luni–vineri 08:00–20:00",
+      "booking_source": "https://andreicapra.ro/",
+      "services": [
+        "Protetică",
+        "Implantologie",
+        "Ortodonție",
+        "Endodonție"
+      ],
+      "service_sources": {
+        "Protetică": "https://andreicapra.ro/lista-preturi/",
+        "Implantologie": "https://andreicapra.ro/lista-preturi/",
+        "Ortodonție": "https://andreicapra.ro/lista-preturi/",
+        "Endodonție": "https://andreicapra.ro/lista-preturi/"
+      }
+    },
+    {
+      "id": "atelierul-de-zambete-colordent-bucuresti",
+      "name": "Atelierul de Zâmbete Colordent",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Câmpia Libertății 42, bloc B2, sc. E, ap. 163",
+      "phone": "0755242121",
+      "source": "https://atelieruldezambete.ro/contact",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://atelieruldezambete.ro/contact",
+      "services": []
+    },
+    {
+      "id": "dental-center-baneasa-bucuresti",
+      "name": "Dental Center Băneasa",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Belizarie 23, bl. III/3, ap. 3, sector 1",
+      "phone": "0723362696",
+      "source": "https://www.dentalcenterbaneasa.ro/ro/",
+      "hours": "Luni–vineri 09:00–13:00 și 16:00–20:00; sâmbătă 09:00–13:00",
+      "contact_hours": "Programări telefonice zilnic 08:00–20:00",
+      "contact_hours_source": "https://www.dentalcenterbaneasa.ro/ro/",
+      "services": []
+    },
+    {
+      "id": "dental-medical-bucuresti",
+      "name": "Dental Medical",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Ion Ionescu de la Brad 5",
+      "phone": "0723336825",
+      "source": "https://promo.dentalmedical.ro/",
+      "booking_source": "https://promo.dentalmedical.ro/",
+      "services": [
+        "Implantologie",
+        "Protetică",
+        "Chirurgie dentară"
+      ],
+      "service_sources": {
+        "Implantologie": "https://promo.dentalmedical.ro/",
+        "Protetică": "https://promo.dentalmedical.ro/",
+        "Chirurgie dentară": "https://promo.dentalmedical.ro/"
+      }
+    },
+    {
+      "id": "dental-plus-bm-bucuresti",
+      "name": "Dental Plus B.M.",
+      "city": "București",
+      "county": "București",
+      "address": "Str. V. V. Stanciu 16, sector 4",
+      "phone": "0726140030",
+      "source": "https://blajin.wixsite.com/dentalplusbm",
+      "email": "drblajin@gmail.com",
+      "hours": "Luni–vineri 08:00–20:00",
+      "booking_source": "https://blajin.wixsite.com/dentalplusbm",
+      "services": [
+        "Estetică dentară",
+        "Ortodonție",
+        "Tratament carii",
+        "Protetică",
+        "Chirurgie dentară",
+        "Implantologie",
+        "Endodonție",
+        "Parodontologie"
+      ],
+      "service_sources": {
+        "Estetică dentară": "https://blajin.wixsite.com/dentalplusbm",
+        "Ortodonție": "https://blajin.wixsite.com/dentalplusbm",
+        "Tratament carii": "https://blajin.wixsite.com/dentalplusbm",
+        "Protetică": "https://blajin.wixsite.com/dentalplusbm",
+        "Chirurgie dentară": "https://blajin.wixsite.com/dentalplusbm",
+        "Implantologie": "https://blajin.wixsite.com/dentalplusbm",
+        "Endodonție": "https://blajin.wixsite.com/dentalplusbm",
+        "Parodontologie": "https://blajin.wixsite.com/dentalplusbm"
+      }
+    },
+    {
+      "id": "dental-turism-bucuresti",
+      "name": "Dental Turism Clinic",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Decebal 18",
+      "phone": "0721279090",
+      "source": "https://www.dentalturism.com/en/",
+      "email": "office@dentalturism.com",
+      "services": [
+        "Estetică dentară",
+        "Implantologie",
+        "Ortodonție"
+      ],
+      "service_sources": {
+        "Estetică dentară": "https://www.dentalturism.com/en/",
+        "Implantologie": "https://www.dentalturism.com/en/",
+        "Ortodonție": "https://www.dentalturism.com/en/"
+      }
+    },
+    {
+      "id": "dentology-clinic-bucuresti",
+      "name": "Dentology Clinic",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Virtuții 13, bl. R5B, sc. 1, ap. 3",
+      "phone": "0770505430",
+      "source": "https://dentologyclinic.ro/",
+      "email": "contact@dentologyclinic.ro",
+      "hours": "Luni–vineri 08:00–20:00; sâmbătă și duminică numai urgențe",
+      "booking_source": "https://dentologyclinic.ro/",
+      "services": [
+        "Implantologie",
+        "Estetică dentară",
+        "Protetică",
+        "Parodontologie",
+        "Chirurgie dentară",
+        "Endodonție",
+        "Stomatologie copii",
+        "Ortodonție",
+        "Urgențe stomatologice"
+      ],
+      "service_sources": {
+        "Implantologie": "https://dentologyclinic.ro/",
+        "Estetică dentară": "https://dentologyclinic.ro/",
+        "Protetică": "https://dentologyclinic.ro/",
+        "Parodontologie": "https://dentologyclinic.ro/",
+        "Chirurgie dentară": "https://dentologyclinic.ro/",
+        "Endodonție": "https://dentologyclinic.ro/",
+        "Stomatologie copii": "https://dentologyclinic.ro/",
+        "Ortodonție": "https://dentologyclinic.ro/",
+        "Urgențe stomatologice": "https://dentologyclinic.ro/"
+      }
+    },
+    {
+      "id": "dentotal-clinic-bucuresti",
+      "name": "Dentotal Clinic",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Mircea Vodă 24, sector 3",
+      "phone": "0742063627",
+      "source": "https://www.dentotalclinic.ro/contact/",
+      "email": "dentotalclinic@gmail.com",
+      "hours_note": "Pagina oficială afișează ore diferite în antet și secțiunea contact (08:00–18:00 vs 08:00–20:00). Confirmă telefonic.",
+      "hours_note_source": "https://www.dentotalclinic.ro/contact/",
+      "booking_source": "https://www.dentotalclinic.ro/contact/",
+      "services": [
+        "Chirurgie dentară",
+        "Endodonție",
+        "Estetică dentară",
+        "Implantologie",
+        "Ortodonție",
+        "Parodontologie",
+        "Stomatologie copii",
+        "Profilaxie",
+        "Protetică",
+        "Tratament carii"
+      ],
+      "service_sources": {
+        "Chirurgie dentară": "https://www.dentotalclinic.ro/contact/",
+        "Endodonție": "https://www.dentotalclinic.ro/contact/",
+        "Estetică dentară": "https://www.dentotalclinic.ro/contact/",
+        "Implantologie": "https://www.dentotalclinic.ro/contact/",
+        "Ortodonție": "https://www.dentotalclinic.ro/contact/",
+        "Parodontologie": "https://www.dentotalclinic.ro/contact/",
+        "Stomatologie copii": "https://www.dentotalclinic.ro/contact/",
+        "Profilaxie": "https://www.dentotalclinic.ro/contact/",
+        "Protetică": "https://www.dentotalclinic.ro/contact/",
+        "Tratament carii": "https://www.dentotalclinic.ro/contact/"
+      }
+    },
+    {
+      "id": "dipadent-bucuresti",
+      "name": "DipaDent",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Doctor Louis Pasteur 56",
+      "phone": "0799858589",
+      "source": "https://dipadent.ro/programare/",
+      "hours": "Luni–vineri 08:30–21:00",
+      "booking_source": "https://dipadent.ro/programare/",
+      "services": [
+        "Implantologie",
+        "Protetică",
+        "Estetică dentară",
+        "Ortodonție",
+        "Endodonție",
+        "Stomatologie generală",
+        "Profilaxie"
+      ],
+      "service_sources": {
+        "Implantologie": "https://dipadent.ro/programare/",
+        "Protetică": "https://dipadent.ro/programare/",
+        "Estetică dentară": "https://dipadent.ro/programare/",
+        "Ortodonție": "https://dipadent.ro/programare/",
+        "Endodonție": "https://dipadent.ro/programare/",
+        "Stomatologie generală": "https://dipadent.ro/programare/",
+        "Profilaxie": "https://dipadent.ro/programare/"
+      }
+    },
+    {
+      "id": "identity-baneasa-bucuresti",
+      "name": "iDentity Băneasa",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. București–Ploiești 17, sector 1",
+      "phone": "0728000012",
+      "source": "https://identity.ro/contact/",
+      "email": "office@identityclinic.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://identity.ro/contact/",
+      "services": []
+    },
+    {
+      "id": "life-dental-spa-victoriei-bucuresti",
+      "name": "Life Dental Spa Victoriei",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Frumoasă 42A, sector 1",
+      "phone": "0318282274",
+      "source": "https://www.lifedentalspa.ro/dental-tourism/",
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "phone_note": "Număr central pentru programări.",
+      "services": []
+    },
+    {
+      "id": "life-dental-spa-unirii-bucuresti",
+      "name": "Life Dental Spa Unirii",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Oițelor 24, sector 4",
+      "phone": "0318282274",
+      "source": "https://www.lifedentalspa.ro/dental-tourism/",
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "phone_note": "Număr central pentru programări.",
+      "services": []
+    },
+    {
+      "id": "life-dental-spa-ortho-kids-dorobanti",
+      "name": "Ortho & Kids by Life Dental Spa",
+      "city": "București",
+      "county": "București",
+      "address": "Calea Dorobanți 194",
+      "phone": "0318282274",
+      "source": "https://www.lifedentalspa.ro/dental-tourism/",
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "phone_note": "Număr central pentru programări.",
+      "services": [
+        "Ortodonție",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.lifedentalspa.ro/dental-tourism/",
+        "Stomatologie copii": "https://www.lifedentalspa.ro/dental-tourism/"
+      }
+    },
+    {
+      "id": "life-dental-spa-sibiu",
+      "name": "Life Dental Spa Sibiu",
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "address": "Piața Prahovei 8A",
+      "phone": "0318282274",
+      "source": "https://www.lifedentalspa.ro/dental-tourism/",
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "phone_note": "Număr central pentru programări.",
+      "services": []
+    },
+    {
+      "id": "noadent-pipera-bucuresti",
+      "name": "NoaDent Pipera",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Pipera 42",
+      "phone": "0373760532",
+      "source": "https://noadent.ro/nou-contacte/",
+      "email": "programari@noadent.ro",
+      "booking_source": "https://noadent.ro/nou-contacte/",
+      "services_directory": "https://noadent.ro/servicii/",
+      "phone_note": "Număr central publicat pentru cele trei clinici.",
+      "site_price_link": "https://noadent.ro/preturi-nou/",
+      "services": []
+    },
+    {
+      "id": "noadent-iancului-bucuresti",
+      "name": "NoaDent Iancului",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Matei Voievod 103A",
+      "phone": "0373760532",
+      "source": "https://noadent.ro/nou-contacte/",
+      "email": "programari@noadent.ro",
+      "booking_source": "https://noadent.ro/nou-contacte/",
+      "services_directory": "https://noadent.ro/servicii/",
+      "phone_note": "Număr central publicat pentru cele trei clinici.",
+      "site_price_link": "https://noadent.ro/preturi-nou/",
+      "services": []
+    },
+    {
+      "id": "noadent-militari-bucuresti",
+      "name": "NoaDent Militari",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Iuliu Maniu 244J",
+      "phone": "0373760532",
+      "source": "https://noadent.ro/nou-contacte/",
+      "email": "programari@noadent.ro",
+      "booking_source": "https://noadent.ro/nou-contacte/",
+      "services_directory": "https://noadent.ro/servicii/",
+      "phone_note": "Număr central publicat pentru cele trei clinici.",
+      "site_price_link": "https://noadent.ro/preturi-nou/",
+      "services": []
+    },
+    {
+      "id": "semendent-bucuresti",
+      "name": "SemenDent",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Colentina 37, bl. OD43, ap. 4",
+      "phone": "0723601871",
+      "source": "https://www.semendent.ro/contact",
+      "email": "office@semendent.ro",
+      "hours": "Luni, miercuri și joi 08:00–14:00; marți și vineri 15:00–22:00",
+      "booking_source": "https://www.semendent.ro/contact",
+      "services": []
+    },
+    {
+      "id": "semendent-corbeanca",
+      "name": "SemenDent Corbeanca",
+      "city": "Corbeanca",
+      "county": "Ilfov",
+      "address": "Șos. Unirii 236",
+      "phone": "0727887738",
+      "source": "https://www.semendent.ro/contact",
+      "email": "office@semendent.ro",
+      "hours": "Luni, miercuri și joi 08:00–14:00; marți și vineri 15:00–22:00",
+      "booking_source": "https://www.semendent.ro/contact",
+      "services": []
+    },
+    {
+      "id": "smilemed-bucuresti",
+      "name": "Smilemed",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Doctor Joseph Lister 15, sector 5",
+      "phone": "0727772298",
+      "source": "https://smilemed.ro/contact-us/",
+      "email": "office@smilemed.ro",
+      "hours": "Luni–joi 09:00–21:00; vineri 09:00–15:00",
+      "booking_source": "https://smilemed.ro/contact-us/",
+      "services": []
+    },
+    {
+      "id": "twin-dent-bucuresti",
+      "name": "Twin Dent",
+      "city": "București",
+      "county": "București",
+      "address": "Calea 13 Septembrie 81, sector 5",
+      "phone": "0743087087",
+      "source": "https://twindent.ro/contact/",
+      "email": "contact@twindent.ro",
+      "booking_source": "https://twindent.ro/contact/",
+      "services": [
+        "Estetică dentară",
+        "Albire dentară"
+      ],
+      "service_sources": {
+        "Estetică dentară": "https://twindent.ro/",
+        "Albire dentară": "https://twindent.ro/"
+      }
+    },
+    {
+      "id": "dentisan-cluj-napoca",
+      "name": "Dentisan",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Bd. 21 Decembrie 1989 134, parter, ap. 3",
+      "phone": "0766103573",
+      "source": "https://www.dentisan.net/",
+      "email": "cabinetdentisan@gmail.com",
+      "hours_note": "Site-ul afișează intervalul 09:00–20:00 fără zilele săptămânii.",
+      "hours_note_source": "https://www.dentisan.net/",
+      "services": [
+        "Profilaxie"
+      ],
+      "service_sources": {
+        "Profilaxie": "https://www.dentisan.net/"
+      }
+    },
+    {
+      "id": "mb-dental-targu-mures",
+      "name": "MB Dental",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Piața Mărășești 5",
+      "phone": "0749203455",
+      "source": "https://mbdental.ro/contact/",
+      "hours": "Luni–vineri 09:00–20:00 (pagina contact; confirmă, pe pagina principală apare 10:00–19:00)",
+      "booking_source": "https://mbdental.ro/programare-dentist/",
+      "services": []
+    },
+    {
+      "id": "ortoelitte-cluj-napoca",
+      "name": "OrtoElitte",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Caracal 3",
+      "phone": "0748380381",
+      "source": "https://www.ortoelitte.ro/",
+      "email": "ortoelitte@gmail.com",
+      "services": [
+        "Ortodonție",
+        "Chirurgie dentară",
+        "Protetică",
+        "Stomatologie copii",
+        "Implantologie"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.ortoelitte.ro/",
+        "Chirurgie dentară": "https://www.ortoelitte.ro/",
+        "Protetică": "https://www.ortoelitte.ro/",
+        "Stomatologie copii": "https://www.ortoelitte.ro/",
+        "Implantologie": "https://www.ortoelitte.ro/"
+      }
+    },
+    {
+      "id": "ardentis-dej",
+      "name": "Ardentis",
+      "city": "Dej",
+      "county": "Cluj",
+      "address": "Str. Ecaterina Teodoroiu 69A",
+      "phone": "0753120967",
+      "source": "https://ardentis.ro/",
+      "email": "contact@ardentis.ro",
+      "contact_source": "https://ardentis.ro/endodontie-dej-tratamente-de-canal-dej-tratamente-endodontice-la-microscop/",
+      "booking_source": "https://ardentis.ro/",
+      "services_directory": "https://ardentis.ro/tratamente/",
+      "services": [
+        "Ortodonție",
+        "Chirurgie dentară",
+        "Implantologie",
+        "Endodonție",
+        "Protetică",
+        "Estetică dentară",
+        "Stomatologie copii",
+        "Parodontologie"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://ardentis.ro/despre-noi/",
+        "Chirurgie dentară": "https://ardentis.ro/despre-noi/",
+        "Implantologie": "https://ardentis.ro/despre-noi/",
+        "Endodonție": "https://ardentis.ro/despre-noi/",
+        "Protetică": "https://ardentis.ro/despre-noi/",
+        "Estetică dentară": "https://ardentis.ro/despre-noi/",
+        "Stomatologie copii": "https://ardentis.ro/despre-noi/",
+        "Parodontologie": "https://ardentis.ro/despre-noi/"
+      }
     }
   ],
   "confirmed_links": {
@@ -2654,6 +3316,106 @@
     "osm-node-10209533723": {
       "official_id": "wh-dent-craiova",
       "evidence": "Nume și localitate unice; coordonatele publicate de operator sunt la circa 64 m de punctul OSM, fără adresă contradictorie. Numărul public actual diferă."
+    },
+    "osm-node-12412906265": {
+      "official_id": "rodenta-1-oradea",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://rodenta.com/Contact/"
+    },
+    "osm-node-9054230918": {
+      "official_id": "stelidental-braila",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://stelidental.ro/contact/"
+    },
+    "osm-node-9197426042": {
+      "official_id": "clasic-dent-brasov",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://clasicdent.ro/contact/"
+    },
+    "osm-node-12313916136": {
+      "official_id": "melident-brasov",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.melident.ro/"
+    },
+    "osm-node-10697897715": {
+      "official_id": "andrei-capra-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://andreicapra.ro/contact/"
+    },
+    "osm-node-3733496685": {
+      "official_id": "atelierul-de-zambete-colordent-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://atelieruldezambete.ro/contact"
+    },
+    "osm-node-450620631": {
+      "official_id": "dental-center-baneasa-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.dentalcenterbaneasa.ro/ro/"
+    },
+    "osm-node-9917151865": {
+      "official_id": "dental-medical-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://promo.dentalmedical.ro/"
+    },
+    "osm-node-13361403220": {
+      "official_id": "dental-plus-bm-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://blajin.wixsite.com/dentalplusbm"
+    },
+    "osm-node-12631706629": {
+      "official_id": "dental-turism-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.dentalturism.com/en/"
+    },
+    "osm-node-7296719726": {
+      "official_id": "dentology-clinic-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://dentologyclinic.ro/"
+    },
+    "osm-node-5119114902": {
+      "official_id": "identity-baneasa-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://identity.ro/contact/"
+    },
+    "osm-node-4353586307": {
+      "official_id": "life-dental-spa-victoriei-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.lifedentalspa.ro/dental-tourism/"
+    },
+    "osm-node-3069844972": {
+      "official_id": "noadent-pipera-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://noadent.ro/nou-contacte/"
+    },
+    "osm-node-1722794531": {
+      "official_id": "semendent-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.semendent.ro/contact"
+    },
+    "osm-node-6237011306": {
+      "official_id": "smilemed-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://smilemed.ro/contact-us/"
+    },
+    "osm-node-6054061722": {
+      "official_id": "twin-dent-bucuresti",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://twindent.ro/contact/"
+    },
+    "osm-node-1670211928": {
+      "official_id": "dentisan-cluj-napoca",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.dentisan.net/"
+    },
+    "osm-node-2821560213": {
+      "official_id": "ortoelitte-cluj-napoca",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://www.ortoelitte.ro/"
+    },
+    "osm-way-1510223425": {
+      "official_id": "ardentis-dej",
+      "evidence": "Denumire, localitate și adresă de punct de lucru concordante cu sursa operatorului: https://ardentis.ro/"
+    },
+    "osm-node-12086831241": {
+      "official_id": "dental-elite-brasov-centrul-nou",
+      "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://www.dentalelite.ro/contact/"
+    },
+    "osm-way-1572183990": {
+      "official_id": "denterra-clinic-brasov",
+      "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://denterraclinic.ro/contact/"
+    },
+    "osm-way-405553984": {
+      "official_id": "clinica-32-banu-manta-bucuresti",
+      "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://clinica32.ro/preturi/"
+    },
+    "osm-node-13334582496": {
+      "official_id": "dentoscop-cluj",
+      "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://www.dentoscop.ro/"
+    },
+    "osm-way-316635677": {
+      "official_id": "mb-dental-cluj-napoca",
+      "evidence": "Același punct de lucru, brand și adresă confirmate; profil deja existent. https://mbdental.ro/contact/"
     }
   },
   "conflicts": {
@@ -2726,6 +3488,21 @@
       "profile_id": "soladent-bucuresti",
       "source": "https://www.soladent.ro/contact/",
       "note": "Pagina clinicii indică Bd. Ion Mihalache 150A, nu 150; punctul cartografic nu este confirmat."
+    },
+    "osm-node-10736968950": {
+      "profile_id": "albi-dent-bucuresti",
+      "source": "https://www.albi-dent.ro/",
+      "note": "Pagina operatorului indică Șos. Sălaj 136; Calea Ferentari 23 nu este confirmată."
+    },
+    "osm-node-2496353024": {
+      "profile_id": "dentotal-clinic-bucuresti",
+      "source": "https://www.dentotalclinic.ro/contact/",
+      "note": "Operatorul publică Bd. Mircea Vodă 24, fără sufixul D; punctul OSM nu este confirmat ca identic."
+    },
+    "osm-node-4100370846": {
+      "profile_id": "dipadent-bucuresti",
+      "source": "https://dipadent.ro/programare/",
+      "note": "Operatorul publică Str. Doctor Louis Pasteur 56, nu Sfântul Elefterie 47–49."
     }
   }
 }

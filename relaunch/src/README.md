@@ -42,3 +42,6 @@ Additional radiology sources: `map_verified_details.json` stores independently m
 ### Round 5 – source review, 2026-12-31
 
 Additional 118 map lead searches produced explicitly sourced clinic points, independent radiology facts, unresolved candidates and scope notes. `review/completion/recovery-round5-2026-12-31.json` records review decisions, source URLs, and candidate legal names. Only matching legal entity plus county with first-party legal identity is associated to the historical CAS snapshot; this does not establish a current contract or service location. `source_annotation` records operator disclosures that cannot justify a documented dental treatment point. No external directory text or rating is copied. The repository branch remains a review build; deployment is separately approved.
+
+### Sixth review pass (2026-12-31)
+70 named map leads searched individually plus the second Rodenta record examined against provider branches. 30 documented profile additions; exact map links, address conflicts, and explicit scope annotations preserved. Evidence and dispositions: `../review/completion/recovery-round6-2026-12-31.json`. No live deployment is performed by CI.

@@ -60,7 +60,7 @@ for rr in cnas['records']:
 for d in m['records']:
  if d.get('source_annotation'):
   assert not d.get('official_path') and d['source_annotation']['source'].startswith('https://') and d['source_annotation']['note']
-review=read(REVIEW/'recovery-round5-2026-12-31.json')['source_review']
+review=[r for p in sorted(REVIEW.glob('recovery-round*-2026-12-31.json')) if int(p.name.split('-')[1].removeprefix('round'))>=5 for r in read(p).get('source_review',[])]
 assert len(review)==summary['additional_source_searches']==len({r['id'] for r in review})
 assert {r['id'] for r in review}<= {d['id'] for d in m['records']}
 print('PASS: historic entity associations, scope annotations and',len(review),'additional source searches with editorial dispositions')
