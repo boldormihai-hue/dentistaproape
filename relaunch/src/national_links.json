@@ -46,5 +46,33 @@
   "osm-node-13652902801": {
     "official_id": "para-luxadent-timisoara",
     "evidence": "Unique name/locality and first-party coordinate within 65 m: https://paraluxadent.ro/en/contact/"
+  },
+  "osm-node-13073801816": {
+    "official_id": "clinica-32-brasov",
+    "evidence": "Identitate și adresă oficială Mihai Viteazul 1 confirmate: https://clinica32.ro/preturi/"
+  },
+  "osm-node-2702340279": {
+    "official_id": "clinica-32-scarlatescu-bucuresti",
+    "evidence": "Identitate și adresă Scărlătescu 3: https://clinica32.ro/preturi/"
+  },
+  "osm-node-12601558574": {
+    "official_id": "laser-dent-medical-brasov",
+    "evidence": "Identitate și adresă Decebal 81: https://www.laserdentmedical.ro/"
+  },
+  "osm-node-3994866010": {
+    "official_id": "alexandru-necula-bucuresti",
+    "evidence": "Identitate, adresă și telefon: https://www.alexnecula.ro/contact"
+  },
+  "osm-node-13336587603": {
+    "official_id": "smile-by-dr-ilia-jipa-bucuresti",
+    "evidence": "Adresă Șoseaua Nordului 62 și contact confirmate pe site: https://www.smilebydrilia.ro/contact/"
+  },
+  "osm-node-8283569518": {
+    "official_id": "vivas-dent-arad",
+    "evidence": "Identitate, adresă și telefon: https://vivasdent.ro/"
+  },
+  "osm-node-12214811180": {
+    "official_id": "beres-dent-bucuresti",
+    "evidence": "Identitate, adresă și telefon: https://beresdent.ro/"
   }
 }

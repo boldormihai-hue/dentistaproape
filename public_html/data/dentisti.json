@@ -120,6 +120,28 @@
       "path": "dentisti/arad/arad/regina-maria-arad.html"
     },
     {
+      "id": "vivas-dent-arad",
+      "name": "Vivas Dent",
+      "city": "Arad",
+      "county": "Arad",
+      "address": "Str. Octavian Goga 21",
+      "phone": "0257270677",
+      "source": "https://vivasdent.ro/",
+      "services": [],
+      "hours": "Luni–vineri 08:00–20:00",
+      "email": "office@vivasdent.ro",
+      "booking_source": "https://vivasdent.ro/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://vivasdent.ro/",
+      "contact_source": "https://vivasdent.ro/",
+      "hours_source": "https://vivasdent.ro/",
+      "path": "dentisti/arad/arad/vivas-dent-arad.html"
+    },
+    {
       "id": "happydent-bacau",
       "name": "Happydent",
       "city": "Bacău",
@@ -135,6 +157,31 @@
       "review_date": "2026-12-31",
       "review_status": "source_accessible",
       "path": "dentisti/bacau/bacau/happydent-bacau.html"
+    },
+    {
+      "id": "laser-dent-medical-bacau",
+      "name": "Laser Dent Medical",
+      "city": "Bacău",
+      "county": "Bacău",
+      "address": "Bd. Unirii 2",
+      "phone": "0741103109",
+      "source": "https://www.laserdentmedical.ro/",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "hours": "Luni, miercuri și joi 12:00–20:00; marți și vineri 09:00–17:00; sâmbăta în săptămânile pare 09:00–16:00 (conform paginii principale; confirmați telefonic)",
+      "service_sources": {
+        "Radiologie dentară": "https://www.laserdentmedical.ro/"
+      },
+      "site_price_link": "https://www.laserdentmedical.ro/tarife",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.laserdentmedical.ro/",
+      "hours_source": "https://www.laserdentmedical.ro/",
+      "path": "dentisti/bacau/bacau/laser-dent-medical-bacau.html"
     },
     {
       "id": "ldent-bacau",
@@ -406,6 +453,28 @@
         "booking_source": "https://alpdent.ro/contact/"
       },
       "path": "dentisti/brasov/brasov/alp-dent-brasov.html"
+    },
+    {
+      "id": "clinica-32-brasov",
+      "name": "Clinica 32",
+      "city": "Brașov",
+      "county": "Brașov",
+      "address": "Str. Mihai Viteazul 1",
+      "phone": "0728129264",
+      "source": "https://clinica32.ro/preturi/",
+      "services": [],
+      "hours": "Luni–vineri 09:00–20:00",
+      "price_source": "https://clinica32.ro/preturi/",
+      "services_directory": "https://clinica32.ro/preturi/",
+      "booking_source": "https://clinica32.ro/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://clinica32.ro/preturi/",
+      "hours_source": "https://clinica32.ro/preturi/",
+      "path": "dentisti/brasov/brasov/clinica-32-brasov.html"
     },
     {
       "id": "cmi-dr-vasarhelyi-andrei-traian-brasov",
@@ -821,6 +890,31 @@
       "path": "dentisti/brasov/brasov/ilies-dental-clinic-brasov-astra.html"
     },
     {
+      "id": "laser-dent-medical-brasov",
+      "name": "Laser Dent Medical",
+      "city": "Brașov",
+      "county": "Brașov",
+      "address": "Str. Decebal 81",
+      "phone": "0751900200",
+      "source": "https://www.laserdentmedical.ro/",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "hours": "Luni, miercuri și joi 12:00–20:00; marți și vineri 09:00–17:00; sâmbăta în săptămânile pare 09:00–16:00 (conform paginii principale; confirmați telefonic)",
+      "service_sources": {
+        "Radiologie dentară": "https://www.laserdentmedical.ro/"
+      },
+      "site_price_link": "https://www.laserdentmedical.ro/tarife",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.laserdentmedical.ro/",
+      "hours_source": "https://www.laserdentmedical.ro/",
+      "path": "dentisti/brasov/brasov/laser-dent-medical-brasov.html"
+    },
+    {
       "id": "life-dental-spa-brasov",
       "name": "Life Dental Spa",
       "city": "Brașov",
@@ -841,6 +935,37 @@
       "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
       "county": "Brașov",
       "path": "dentisti/brasov/brasov/life-dental-spa-brasov.html"
+    },
+    {
+      "id": "lozan-dent-brasov",
+      "name": "Lozan Dent",
+      "city": "Brașov",
+      "county": "Brașov",
+      "address": "Str. Padina 2",
+      "phone": "0745702450",
+      "source": "https://lozandent.ro/contact/",
+      "services": [
+        "Chirurgie dentară",
+        "Implantologie",
+        "Parodontologie",
+        "Endodonție",
+        "Protetică",
+        "Ortodonție",
+        "Stomatologie copii",
+        "Estetică dentară"
+      ],
+      "email": "clinica@lozandent.ro",
+      "hours": "Luni–vineri 08:00–20:00; site-ul menționează pauză 24 decembrie–7 ianuarie, confirmați telefonic",
+      "booking_source": "https://lozandent.ro/contact/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://lozandent.ro/contact/",
+      "contact_source": "https://lozandent.ro/contact/",
+      "hours_source": "https://lozandent.ro/contact/",
+      "path": "dentisti/brasov/brasov/lozan-dent-brasov.html"
     },
     {
       "id": "michelangelo-medical-concept-brasov",
@@ -933,6 +1058,59 @@
       "path": "dentisti/bucuresti/bucuresti/barbu-dental-clinic-bucuresti.html"
     },
     {
+      "id": "beres-dent-bucuresti",
+      "name": "Bereș Dent",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Taberei 20, bl. C2, sc. 2",
+      "phone": "0762537297",
+      "source": "https://beresdent.ro/",
+      "services": [
+        "Implantologie",
+        "Protetică",
+        "Endodonție",
+        "Albire dentară",
+        "Profilaxie"
+      ],
+      "email": "dr.beres.ionut@gmail.com",
+      "booking_source": "https://beresdent.ro/",
+      "price_source": "https://beresdent.ro/preturi-beres-dent/",
+      "service_sources": {
+        "Implantologie": "https://beresdent.ro/servicii-stomatologice-oferite/",
+        "Protetică": "https://beresdent.ro/servicii-stomatologice-oferite/",
+        "Endodonție": "https://beresdent.ro/servicii-stomatologice-oferite/",
+        "Albire dentară": "https://beresdent.ro/servicii-stomatologice-oferite/",
+        "Profilaxie": "https://beresdent.ro/servicii-stomatologice-oferite/"
+      },
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://beresdent.ro/",
+      "contact_source": "https://beresdent.ro/",
+      "path": "dentisti/bucuresti/bucuresti/beres-dent-bucuresti.html"
+    },
+    {
+      "id": "alexandru-necula-bucuresti",
+      "name": "Cabinet Dr. Alexandru Necula",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Mareșal Alexandru Averescu 40",
+      "phone": "0745045079",
+      "source": "https://www.alexnecula.ro/contact",
+      "services": [],
+      "booking_source": "https://www.alexnecula.ro/programare",
+      "price_source": "https://www.alexnecula.ro/preturi-tratamente-stomatologice",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.alexnecula.ro/contact",
+      "path": "dentisti/bucuresti/bucuresti/alexandru-necula-bucuresti.html"
+    },
+    {
       "name": "Ciso Medical",
       "address": "Bulevardul Iuliu Maniu 14",
       "phone": "0772165028",
@@ -948,6 +1126,50 @@
       "review_date": "2026-12-31",
       "review_status": "source_accessible",
       "path": "dentisti/bucuresti/bucuresti/ciso-medical-bucuresti.html"
+    },
+    {
+      "id": "clinica-32-banu-manta-bucuresti",
+      "name": "Clinica 32 Banu Manta",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Banu Manta 79A",
+      "phone": "0720173328",
+      "source": "https://clinica32.ro/preturi/",
+      "services": [],
+      "hours": "Luni–vineri 09:00–20:00",
+      "price_source": "https://clinica32.ro/preturi/",
+      "services_directory": "https://clinica32.ro/preturi/",
+      "booking_source": "https://clinica32.ro/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://clinica32.ro/preturi/",
+      "hours_source": "https://clinica32.ro/preturi/",
+      "path": "dentisti/bucuresti/bucuresti/clinica-32-banu-manta-bucuresti.html"
+    },
+    {
+      "id": "clinica-32-scarlatescu-bucuresti",
+      "name": "Clinica 32 Scărlătescu",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Scărlătescu 3",
+      "phone": "0730323232",
+      "source": "https://clinica32.ro/preturi/",
+      "services": [],
+      "hours": "Luni–vineri 09:00–20:00",
+      "price_source": "https://clinica32.ro/preturi/",
+      "services_directory": "https://clinica32.ro/preturi/",
+      "booking_source": "https://clinica32.ro/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://clinica32.ro/preturi/",
+      "hours_source": "https://clinica32.ro/preturi/",
+      "path": "dentisti/bucuresti/bucuresti/clinica-32-scarlatescu-bucuresti.html"
     },
     {
       "name": "Clinica Dentara Militari",
@@ -1094,6 +1316,28 @@
       "path": "dentisti/bucuresti/bucuresti/dent-estet-unirii.html"
     },
     {
+      "id": "dent-park-eroilor-bucuresti",
+      "name": "Dent Park Eroilor",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Eroii Sanitari 25",
+      "phone": "0314339632",
+      "source": "https://www.dent-park.ro/contact",
+      "services": [
+        "Implantologie"
+      ],
+      "hours": "Luni–vineri 09:00–21:00; sâmbătă 09:00–16:00",
+      "booking_source": "https://www.dent-park.ro/contact",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.dent-park.ro/contact",
+      "hours_source": "https://www.dent-park.ro/contact",
+      "path": "dentisti/bucuresti/bucuresti/dent-park-eroilor-bucuresti.html"
+    },
+    {
       "name": "DentaField Clinic",
       "address": "Bulevardul Constantin Brâncoveanu 18",
       "phone": "0758565955",
@@ -1164,6 +1408,26 @@
       "contact_source": "https://dentago.ro/contact/",
       "booking_source": "https://dentago.ro/contact/",
       "path": "dentisti/bucuresti/bucuresti/dentago-bucuresti.html"
+    },
+    {
+      "id": "dentaimplant-dental-arhitect-cotroceni-bucuresti",
+      "name": "DENTAimplant / Dental Arhitect",
+      "city": "București",
+      "county": "București",
+      "address": "Complex ONE Cotroceni, Str. Serg. Ion Nuțu 44, bl. CT5, parter",
+      "phone": "0731276389",
+      "source": "https://dentaimplant.ro/contact/",
+      "services": [],
+      "hours": "Luni–vineri 10:00–20:00; temporar în această locație, conform site-ului",
+      "booking_source": "https://dentaimplant.ro/contact/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://dentaimplant.ro/contact/",
+      "hours_source": "https://dentaimplant.ro/contact/",
+      "path": "dentisti/bucuresti/bucuresti/dentaimplant-dental-arhitect-cotroceni-bucuresti.html"
     },
     {
       "id": "dental-elite-afi",
@@ -1723,6 +1987,27 @@
       "hours_source": "https://www.reginamaria.ro/dental/bucuresti-caramfil-dental-clinics",
       "county": "București",
       "path": "dentisti/bucuresti/bucuresti/regina-maria-caramfil.html"
+    },
+    {
+      "id": "smile-by-dr-ilia-jipa-bucuresti",
+      "name": "Smile by Dr. Ilia Jipa",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Nordului 62",
+      "phone": "0759061061",
+      "source": "https://www.smilebydrilia.ro/contact/",
+      "services": [],
+      "hours": "Luni–vineri 09:00–20:00",
+      "contact_source": "https://omft.smilebydrilia.ro/omft-multumim",
+      "services_directory": "https://www.smilebydrilia.ro/tratamente/",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.smilebydrilia.ro/contact/",
+      "hours_source": "https://www.smilebydrilia.ro/contact/",
+      "path": "dentisti/bucuresti/bucuresti/smile-by-dr-ilia-jipa-bucuresti.html"
     },
     {
       "name": "Stephanie's Dental Clinic",
@@ -4437,6 +4722,31 @@
       "path": "dentisti/iasi/iasi/diadent-petru-rares-iasi.html"
     },
     {
+      "id": "laser-dent-medical-iasi",
+      "name": "Laser Dent Medical",
+      "city": "Iași",
+      "county": "Iași",
+      "address": "Șos. Moara de Foc 41, et. 1",
+      "phone": "0752992299",
+      "source": "https://www.laserdentmedical.ro/",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "hours": "Luni–joi 08:00–20:00; vineri 08:00–17:00; sâmbătă 09:00–16:00",
+      "service_sources": {
+        "Radiologie dentară": "https://www.laserdentmedical.ro/"
+      },
+      "site_price_link": "https://www.laserdentmedical.ro/tarife",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.laserdentmedical.ro/",
+      "hours_source": "https://www.laserdentmedical.ro/",
+      "path": "dentisti/iasi/iasi/laser-dent-medical-iasi.html"
+    },
+    {
       "id": "life-dental-spa-iasi",
       "name": "Life Dental Spa",
       "city": "Iași",
@@ -5178,6 +5488,31 @@
       "review_date": "2026-12-31",
       "review_status": "source_accessible",
       "path": "dentisti/slobozia/slobozia/clinica-biomed-slobozia.html"
+    },
+    {
+      "id": "laser-dent-medical-suceava",
+      "name": "Laser Dent Medical",
+      "city": "Suceava",
+      "county": "Suceava",
+      "address": "Str. Mitropoliei 32",
+      "phone": "0745342342",
+      "source": "https://www.laserdentmedical.ro/",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "hours": "Luni, miercuri și joi 12:00–20:00; marți și vineri 09:00–17:00; sâmbăta în săptămânile pare 09:00–16:00 (conform paginii principale; confirmați telefonic)",
+      "service_sources": {
+        "Radiologie dentară": "https://www.laserdentmedical.ro/"
+      },
+      "site_price_link": "https://www.laserdentmedical.ro/tarife",
+      "source_type": "official",
+      "status": "sourced",
+      "checked": "2026-12-31",
+      "review_date": "2026-12-31",
+      "review_status": "manual_source_checked",
+      "website": "https://www.laserdentmedical.ro/",
+      "hours_source": "https://www.laserdentmedical.ro/",
+      "path": "dentisti/suceava/suceava/laser-dent-medical-suceava.html"
     },
     {
       "id": "newdent-suceava",

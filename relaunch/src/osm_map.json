@@ -60,8 +60,8 @@
     "geometry_errors": 0,
     "duplicate_osm_objects_removed": 3,
     "unique_mapped_objects": 1112,
-    "official_location_matches": 84,
-    "possible_official_location_matches": 45
+    "official_location_matches": 91,
+    "possible_official_location_matches": 50
   },
   "records": [
     {
@@ -736,7 +736,8 @@
       "county": "Arad",
       "city": "Arad",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/arad/arad/vivas-dent-arad.html"
     },
     {
       "id": "osm-way-1256349962",
@@ -2288,7 +2289,8 @@
       "county": "Brașov",
       "city": "Brașov",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/brasov/brasov/clinica-32-brasov.html"
     },
     {
       "id": "osm-node-13752990949",
@@ -2738,7 +2740,8 @@
       "county": "Brașov",
       "city": "Brașov",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/brasov/brasov/laser-dent-medical-brasov.html"
     },
     {
       "id": "osm-node-3895794764",
@@ -2755,7 +2758,13 @@
       "county": "Brașov",
       "city": "Brașov",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Site-ul indică Str. Padina 2, nu Str. Eftimie Murgu 1; punctul cartografic nu este confirmat.",
+        "source": "https://lozandent.ro/contact/",
+        "profile_path": "dentisti/brasov/brasov/lozan-dent-brasov.html"
+      }
     },
     {
       "id": "osm-node-12042045634",
@@ -3472,7 +3481,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/beres-dent-bucuresti.html"
     },
     {
       "id": "osm-node-6231288029",
@@ -3795,7 +3805,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/alexandru-necula-bucuresti.html"
     },
     {
       "id": "osm-node-5174380488",
@@ -3955,7 +3966,8 @@
       "city": "București",
       "location_basis": "county_boundary",
       "name_basis": "generic",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/smile-by-dr-ilia-jipa-bucuresti.html"
     },
     {
       "id": "osm-node-13977604951",
@@ -4117,7 +4129,13 @@
       "city": "București",
       "location_basis": "addr:city",
       "name_basis": "generic",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Site-ul prezintă clinica Banu Manta la nr. 79A, nu nr. 39; punctul cartografic nu este confirmat.",
+        "source": "https://clinica32.ro/preturi/",
+        "profile_path": "dentisti/bucuresti/bucuresti/clinica-32-banu-manta-bucuresti.html"
+      }
     },
     {
       "id": "osm-node-4538581238",
@@ -4431,7 +4449,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/clinica-32-scarlatescu-bucuresti.html"
     },
     {
       "id": "osm-way-405553984",
@@ -5050,7 +5069,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "county_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-6879839633",
@@ -5137,7 +5157,13 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Cabinetul Drumul Taberei este în renovare; clinică temporară la Str. Serg. Ion Nuțu 44, conform site-ului.",
+        "source": "https://dentaimplant.ro/contact/",
+        "profile_path": "dentisti/bucuresti/bucuresti/dentaimplant-dental-arhitect-cotroceni-bucuresti.html"
+      }
     },
     {
       "id": "osm-node-14521013039",
@@ -14178,7 +14204,8 @@
       "county": "Iași",
       "city": "Iași",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-6330514627",
