@@ -20,3 +20,33 @@ jobs:
       - run: if [ -f relaunch/src/test_completion.py ]; then python3 relaunch/src/test_completion.py; fi
       - run: for f in relaunch/src/test*.js; do node "$f" || exit; done
       - run: php -l relaunch/site/metric.php && php -l relaunch/site/request.php && php -l relaunch/site/profil.php
+      - name: Audit all source rows and preserve previous URLs
+        if: github.ref_name == 'profile-completion-2026-12-31'
+        run: python3 relaunch/src/audit_completion.py
+      - name: Package validated public build
+        if: github.ref_name == 'profile-completion-2026-12-31'
+        run: |
+          cd relaunch/site
+          zip -qr ../../dentistaproape-validated.zip .
+          unzip -tq ../../dentistaproape-validated.zip
+          unzip -Z1 ../../dentistaproape-validated.zip | grep -Fx index.html
+          sha256sum ../../dentistaproape-validated.zip
+      - name: Retain release archive (not deployed)
+        if: github.ref_name == 'profile-completion-2026-12-31'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dentistaproape-validated-release
+          path: dentistaproape-validated.zip
+          if-no-files-found: error
+          retention-days: 7
+      - name: Retain internal data audit
+        if: github.ref_name == 'profile-completion-2026-12-31'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dentistaproape-field-audit
+          path: |
+            relaunch/review/completion/full-field-audit.json
+            relaunch/review/completion/generated-field-queue.json
+            relaunch/review/completion/summary.json
+          if-no-files-found: error
+          retention-days: 7

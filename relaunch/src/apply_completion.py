@@ -87,11 +87,20 @@ def main():
  for d in data:
   states={k:('documented' if d.get(k) else 'not_confirmed') for k in fields}
   audit['records'].append({'id':d['id'],'type':'official','source':d['source'],'review_status':d.get('review_status'),'fields':states})
+ supplements=read(ROOT/'map_verified_details.json') if (ROOT/'map_verified_details.json').exists() else {}
  for r in out['records']:
   states={k:('mapped_unconfirmed' if r.get(k) else 'not_available_in_source') for k in fields}
   states['geo']='mapped_unconfirmed'
   if r.get('name_basis')=='generic':states['name']='not_available_in_source'
-  audit['records'].append({'id':r['id'],'type':'osm_linked' if r.get('official_path') else 'osm','source':r['source'],'fields':states,'possible_overlap':bool(r.get('possible_overlap'))})
+  entry={'id':r['id'],'type':'osm_linked' if r.get('official_path') else 'osm','source':r['source'],'fields':states,'possible_overlap':bool(r.get('possible_overlap'))}
+  if r['id'] in supplements:
+   assert not r.get('official_path'), 'Supplement must stay separate from the documented dentist directory'
+   detail=supplements[r['id']]
+   for key in ('name','address','phone','hours','email','services','booking_source','price_source'):
+    if detail.get(key):states[key]='first_party_documented'
+   states['website']='first_party_documented'
+   entry['supplement_source']=detail['source']; entry['review_status']='radiology_official_details'
+  audit['records'].append(entry)
  for r in read(ROOT/'cnas_snapshot.json')['records']:
   rid='cas-'+hashlib.sha256((r['county']+'\0'+r['name'].casefold()).encode()).hexdigest()[:16]
   audit['records'].append({'id':rid,'type':'cas','fields':{k:('historical_documented' if k in ('name','county') else 'not_in_registry') for k in fields},'current_contract':'not_confirmed'})

@@ -189,6 +189,7 @@ for alias,target,title in [('despre.html','despre-noi.html','Despre noi'),('oras
 (OUT/'data').mkdir(exist_ok=True)
 (OUT/'data/cnas-furnizori-20260331.json').write_text(json.dumps(cnas,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
 shutil.copy(ROOT/'osm_map.json',OUT/'data/openstreetmap-dentisti.json')
+if (ROOT/'map_verified_details.json').exists(): shutil.copy(ROOT/'map_verified_details.json',OUT/'data/map-verified-details.json')
 (OUT/'data/dentisti.json').write_text(json.dumps({'schema_version':2,'dentisti':curated,'orase':cities},ensure_ascii=False,indent=2))
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /metric.php\nDisallow: /request.php\nSitemap: '+BASE+'/sitemap.xml\n')
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+xml(BASE+('/' if p=='index.html' else '/'+p))+'</loc></url>\n' for p in indexable)+'</urlset>\n')

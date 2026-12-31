@@ -60,8 +60,8 @@
     "geometry_errors": 0,
     "duplicate_osm_objects_removed": 3,
     "unique_mapped_objects": 1112,
-    "official_location_matches": 91,
-    "possible_official_location_matches": 50
+    "official_location_matches": 112,
+    "possible_official_location_matches": 53
   },
   "records": [
     {
@@ -463,7 +463,8 @@
       "county": "Arad",
       "city": "Arad",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/arad/arad/dent-estet-genesys-arad.html"
     },
     {
       "id": "osm-node-8671931018",
@@ -4604,7 +4605,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "county_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-11601704712",
@@ -4946,7 +4948,12 @@
       "city": "București",
       "location_basis": "addr:city",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Site-ul clinicii indică Bd. Dimitrie Cantemir 1, nu Splaiul Unirii. Punctul cartografic nu este confirmat.",
+        "source": "https://dentestet.ro/contact",
+        "profile_path": "dentisti/bucuresti/bucuresti/dent-estet-unirii.html"
+      }
     },
     {
       "id": "osm-node-5253609472",
@@ -4964,7 +4971,7 @@
       "city": "București",
       "location_basis": "county_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/bucuresti/bucuresti/dent-estet-aviatorilor-98.html"
     },
     {
       "id": "osm-way-242526618",
@@ -4982,7 +4989,7 @@
       "city": "București",
       "location_basis": "county_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/ilfov/bucuresti/dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1.html"
     },
     {
       "id": "osm-node-11371604070",
@@ -4999,7 +5006,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "county_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/dent-estet-4kids-zorileanu-bucuresti.html"
     },
     {
       "id": "osm-way-389742014",
@@ -5017,7 +5025,7 @@
       "city": "București",
       "location_basis": "county_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/bucuresti/bucuresti/dent-estet-4kids-petre-cretu-bucuresti.html"
     },
     {
       "id": "osm-node-13138050838",
@@ -5035,7 +5043,7 @@
       "city": "București",
       "location_basis": "county_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/bucuresti/bucuresti/dent-estet-4teens-aviatorilor-bucuresti.html"
     },
     {
       "id": "osm-node-11884051167",
@@ -5087,7 +5095,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/dentplus-gorjului-bucuresti.html"
     },
     {
       "id": "osm-node-6210177889",
@@ -5197,7 +5206,13 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "source_conflict": {
+        "note": "Site-ul cabinetului indică Șos. Nicolae Titulescu 1, nu nr. 3; punctul cartografic nu este confirmat.",
+        "source": "https://dentalas.ro/contact",
+        "profile_path": "dentisti/bucuresti/bucuresti/dental-as-bucuresti.html"
+      },
+      "possible_overlap": true
     },
     {
       "id": "osm-node-6053554486",
@@ -5316,7 +5331,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/dental-hospital-romania-dristor-bucuresti.html"
     },
     {
       "id": "osm-way-905092661",
@@ -5333,7 +5349,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/dental-hospital-romania-militari-bucuresti.html"
     },
     {
       "id": "osm-node-9917151865",
@@ -5350,7 +5367,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-6513700354",
@@ -5663,7 +5681,8 @@
       "checked": "2026-12-30",
       "aliases": [
         "https://www.openstreetmap.org/node/10938741115"
-      ]
+      ],
+      "official_path": "dentisti/bucuresti/bucuresti/dentist-who-bucuresti.html"
     },
     {
       "id": "osm-node-13749308611",
@@ -6193,7 +6212,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/fdent-adriana-feier-bucuresti.html"
     },
     {
       "id": "osm-node-4341332913",
@@ -6279,7 +6299,7 @@
       "city": "București",
       "location_basis": "county_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/bucuresti/bucuresti/dent-estet-green-dental-bucuresti.html"
     },
     {
       "id": "osm-node-11222883619",
@@ -6432,7 +6452,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/iemc-bucuresti.html"
     },
     {
       "id": "osm-way-1474132490",
@@ -6449,7 +6470,8 @@
       "county": "București",
       "city": "București",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/bucuresti/bucuresti/ingenio-dent-bucuresti.html"
     },
     {
       "id": "osm-node-11472519469",
@@ -8306,7 +8328,8 @@
       "county": "Cluj",
       "city": "Cluj-Napoca",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/cluj-napoca/cluj-napoca/full-arch-clinic-cluj-napoca.html"
     },
     {
       "id": "osm-node-4128061527",
@@ -10004,7 +10027,8 @@
       "county": "Cluj",
       "city": "Cluj-Napoca",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/cluj-napoca/cluj-napoca/multident-cluj-napoca.html"
     },
     {
       "id": "osm-node-2820208755",
@@ -10787,7 +10811,8 @@
       "county": "Cluj",
       "city": "Turda",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-6708108256",
@@ -10923,7 +10948,8 @@
       "county": "Cluj",
       "city": "Turda",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-4865146557",
@@ -14623,7 +14649,8 @@
       "county": "Maramureș",
       "city": "Baia Mare",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/baia-mare/baia-mare/ctdental-republicii-baia-mare.html"
     },
     {
       "id": "osm-node-6495791863",
@@ -15193,7 +15220,8 @@
       "county": "Mureș",
       "city": "Târgu Mureș",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/targu-mures/targu-mures/periodont-targu-mures.html"
     },
     {
       "id": "osm-node-3983757832",
@@ -15706,7 +15734,13 @@
       "county": "Olt",
       "city": "Slatina",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "source_conflict": {
+        "note": "Site-ul cabinetului indică Str. Primăverii 2, nu Str. Independenței; punctul cartografic nu este confirmat.",
+        "source": "https://www.andreeaperfectsmile.ro/programari",
+        "profile_path": "dentisti/slatina/slatina/perfect-smile-slatina.html"
+      },
+      "possible_overlap": true
     },
     {
       "id": "osm-node-10270995489",
@@ -16086,7 +16120,8 @@
       "county": "Prahova",
       "city": "Ploiești",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/ploiesti/ploiesti/prosmile-med-ploiesti.html"
     },
     {
       "id": "osm-node-9958809851",
@@ -17697,7 +17732,8 @@
       "county": "Timiș",
       "city": "Timișoara",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/timisoara/timisoara/dent-estet-4kids-teens-timisoara.html"
     },
     {
       "id": "osm-node-6300805150",
@@ -17817,7 +17853,8 @@
       "county": "Timiș",
       "city": "Timișoara",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-2671045009",
@@ -17834,7 +17871,13 @@
       "county": "Timiș",
       "city": "Timișoara",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "source_conflict": {
+        "note": "Site-ul clinicii indică Iulius Town, Piața Consiliul Europei 2, nu Bd. Simion Bărnuțiu 62.",
+        "source": "https://www.dentcof.ro/contact",
+        "profile_path": "dentisti/timisoara/timisoara/dentcof-iulius-town-timisoara.html"
+      },
+      "possible_overlap": true
     },
     {
       "id": "osm-node-13353336760",
@@ -18192,7 +18235,8 @@
       "county": "Timiș",
       "city": "Timișoara",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "official_path": "dentisti/timisoara/timisoara/pastel-dent-timisoara.html"
     },
     {
       "id": "osm-node-1291427862",

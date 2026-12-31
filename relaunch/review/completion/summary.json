@@ -1,35 +1,36 @@
 {
   "audit_date": "2026-12-31",
   "source_rows": {
-    "official": 239,
-    "osm": 1021,
-    "osm_linked": 91,
+    "official": 271,
+    "osm": 1000,
+    "osm_linked": 112,
     "cas": 3698
   },
-  "national_search_records": 4958,
+  "national_search_records": 4969,
   "documented_profile_fields": {
-    "name": 239,
-    "address": 239,
-    "county": 239,
-    "city": 239,
-    "phone": 239,
-    "website": 239,
-    "hours": 141,
-    "email": 46,
-    "booking_source": 67,
-    "services": 67,
-    "price_source": 22,
+    "name": 271,
+    "city": 271,
+    "county": 271,
+    "address": 271,
+    "phone": 271,
+    "website": 271,
+    "hours": 162,
+    "services": 87,
+    "email": 76,
+    "booking_source": 92,
+    "price_source": 27,
     "geo": 19
   },
-  "profiles_with_service_links_or_documented_services": 122,
-  "profiles_with_tariff_source_or_nav_link": 70,
+  "profiles_with_service_links_or_documented_services": 142,
+  "profiles_with_tariff_source_or_nav_link": 78,
   "review_status": {
     "unavailable": 44,
-    "manual_source_checked": 80,
-    "branch_matched": 67,
+    "manual_source_checked": 114,
+    "branch_matched": 65,
     "source_accessible": 48
   },
-  "map_possible_overlap": 50,
-  "map_address_conflicts": 7,
-  "map_normalized_locality": 3
+  "map_possible_overlap": 53,
+  "map_address_conflicts": 11,
+  "map_normalized_locality": 3,
+  "map_radiology_first_party_details": 5
 }

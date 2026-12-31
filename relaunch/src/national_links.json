@@ -74,5 +74,89 @@
   "osm-node-12214811180": {
     "official_id": "beres-dent-bucuresti",
     "evidence": "Identitate, adresă și telefon: https://beresdent.ro/"
+  },
+  "osm-way-905092661": {
+    "official_id": "dental-hospital-romania-militari-bucuresti",
+    "evidence": "Exact brand and branch-specific telephone; mapped 9 within official 7–11; https://dentalro.ro/militari/contact/"
+  },
+  "osm-node-6879839633": {
+    "official_id": "dentplus-gorjului-bucuresti",
+    "evidence": "Name, address and professional phone match; https://www.dentplus.com.ro/cabinete-dentplus/"
+  },
+  "osm-node-9717522069": {
+    "official_id": "dentist-who-bucuresti",
+    "evidence": "Name, address and phone match; https://dentist-who.ro/contact/"
+  },
+  "osm-node-3220411079": {
+    "official_id": "fdent-adriana-feier-bucuresti",
+    "evidence": "Name, address and phone match; https://www.fdent.ro/contact/"
+  },
+  "osm-node-4818368652": {
+    "official_id": "iemc-bucuresti",
+    "evidence": "Name/domain and street number match; https://iemc.ro/contact-stomatologie/"
+  },
+  "osm-way-1474132490": {
+    "official_id": "ingenio-dent-bucuresti",
+    "evidence": "Name/domain and street number match; https://ingeniodent.ro/contact/"
+  },
+  "osm-node-9007705706": {
+    "official_id": "periodont-targu-mures",
+    "evidence": "Name, address and phone match; https://periodont.ro/en/index.html"
+  },
+  "osm-node-13269653301": {
+    "official_id": "full-arch-clinic-cluj-napoca",
+    "evidence": "Exact first-party domain and address Republicii 97; https://fullarchclinic.ro/contact"
+  },
+  "osm-node-12582241039": {
+    "official_id": "ctdental-republicii-baia-mare",
+    "evidence": "Same domain and exact address; https://www.ctdental.ro/contact/"
+  },
+  "osm-way-643290319": {
+    "official_id": "prosmile-med-ploiesti",
+    "evidence": "Brand and exact address; https://prosmile.ro/contact-cabinet-stomatologic-ploiesti/"
+  },
+  "osm-node-4195666989": {
+    "official_id": "pastel-dent-timisoara",
+    "evidence": "Domain/name and address match; https://pasteldent.ro/contact/"
+  },
+  "osm-node-14252386292": {
+    "official_id": "multident-cluj-napoca",
+    "evidence": "Unique branch phone and domain; https://multident.ro/"
+  },
+  "osm-node-13138050835": {
+    "official_id": "dent-estet-genesys-arad",
+    "evidence": "Unique branch phone and domain; https://dentestet.ro/locatii/arad"
+  },
+  "osm-node-11371604070": {
+    "official_id": "dent-estet-4kids-zorileanu-bucuresti",
+    "evidence": "Branch-specific phone; https://dentestet.ro/contact"
+  },
+  "osm-way-389742014": {
+    "official_id": "dent-estet-4kids-petre-cretu-bucuresti",
+    "evidence": "Branch-specific phone; https://dentestet.ro/contact"
+  },
+  "osm-node-13138050838": {
+    "official_id": "dent-estet-4teens-aviatorilor-bucuresti",
+    "evidence": "Branch-specific phone; https://dentestet.ro/contact"
+  },
+  "osm-node-13138050832": {
+    "official_id": "dent-estet-green-dental-bucuresti",
+    "evidence": "Exact unique phone and brand; https://dentestet.ro/contact"
+  },
+  "osm-node-5253609472": {
+    "official_id": "dent-estet-aviatorilor-98",
+    "evidence": "Exact branch-specific phone; https://dentestet.ro/contact"
+  },
+  "osm-way-242526618": {
+    "official_id": "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
+    "evidence": "Exact branch-specific phone; https://dentestet.ro/contact"
+  },
+  "osm-node-13138050834": {
+    "official_id": "dent-estet-4kids-teens-timisoara",
+    "evidence": "Exact brand, city and branch-specific phone; https://dentestet.ro/locatii/timisoara"
+  },
+  "osm-way-889567915": {
+    "official_id": "dental-hospital-romania-dristor-bucuresti",
+    "evidence": "Identical provider name and exact Str. Răcari 5 location, confirmed by operator: https://dentalro.ro/spitalul-de-stomatologie-4/"
   }
 }

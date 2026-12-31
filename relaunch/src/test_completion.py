@@ -25,3 +25,17 @@ for r in m['records']:
   assert (ROOT.parent/'site'/r['source_conflict']['profile_path']).exists()
 assert len(cnas)==3698
 print('PASS: all source classes, explicit contact/availability fields, source links, corrected locality aliases and conflict links, no fabricated ratings')
+
+# First-party radiology documentation remains a separate source layer.
+supp_path=ROOT/'map_verified_details.json'
+if supp_path.is_file():
+ supp=json.loads(supp_path.read_text())
+ assert supp==json.loads((ROOT.parent/'site/data/map-verified-details.json').read_text())
+ byosm={r['id']:r for r in m['records']}
+ for oid,d in supp.items():
+  assert oid in byosm and not byosm[oid].get('official_path')
+  for key in ('name','kind','address','phone','source','services','checked','identity_evidence'): assert d.get(key),(oid,key)
+  for key in ('source','service_source','hours_source','price_source','booking_source'): assert not d.get(key) or d[key].startswith('https://'),(oid,key)
+  assert d['checked']>='2026-12-31'
+ assert 'map-verified-details.json' in (ROOT.parent/'site/profil.php').read_text()
+ print('PASS: independent provider documentation for radiology remains outside the dentist profile dataset')

@@ -1,0 +1,73 @@
+{
+  "osm-way-876449564": {
+    "name": "DentalCity Griviței",
+    "kind": "Radiologie dentară și imagistică",
+    "address": "Str. Gheorghe Lazăr 17, Constanța",
+    "phone": "0341175960",
+    "source": "https://dentalcity.ro/contact/",
+    "checked": "2026-12-31",
+    "services": "Radiologie dentară",
+    "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+    "email": "programari@dentalcity.ro",
+    "price_source": "https://dentalcity.ro/preturi/",
+    "service_source": "https://dentalcity.ro/",
+    "identity_evidence": "Exact branch name, domain and address."
+  },
+  "osm-way-1155017816": {
+    "name": "DentalCity Poporului",
+    "kind": "Radiologie dentară și imagistică",
+    "address": "Str. Poporului 76, Constanța",
+    "phone": "0341175960",
+    "source": "https://dentalcity.ro/contact/",
+    "checked": "2026-12-31",
+    "services": "Radiologie dentară",
+    "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+    "email": "programari@dentalcity.ro",
+    "price_source": "https://dentalcity.ro/preturi/",
+    "service_source": "https://dentalcity.ro/",
+    "identity_evidence": "Exact branch name, domain and address."
+  },
+  "osm-node-3707528309": {
+    "name": "F.M. Medident – Piața Victoriei",
+    "kind": "Radiologie dentară și imagistică",
+    "address": "Bd. Iancu de Hunedoara 6, bl. H4, parter, București",
+    "phone": "0213235907",
+    "source": "https://fmmedident.ro/contact-si-program-de-lucru",
+    "checked": "2026-12-31",
+    "services": "Radiologie dentară",
+    "hours": "Luni–vineri 08:30–19:30; sâmbătă 08:30–14:00; pauză 24.12.2026–09.01.2027, confirmați telefonic",
+    "email": "contact@fmmedident.ro",
+    "booking_note": "Conform operatorului, nu necesită programare.",
+    "price_source": "https://fmmedident.ro/xray-for-treatment",
+    "service_source": "https://fmmedident.ro/",
+    "identity_evidence": "Name, address, phone match."
+  },
+  "osm-node-10173669779": {
+    "name": "Radiologie Wittenberger – Podgoria",
+    "kind": "Radiologie dentară și imagistică",
+    "address": "Bd. Revoluției 27, Arad",
+    "phone": "0257254263",
+    "source": "https://wittenberger.ro/locatii/",
+    "checked": "2026-12-31",
+    "services": "Radiologie dentară",
+    "hours": "Luni–vineri 08:00–20:00; sâmbătă 09:00–14:00",
+    "hours_source": "https://wittenberger.ro/arad-podgoria/",
+    "email": "office@wittenberger.ro",
+    "service_source": "https://wittenberger.ro/arad-podgoria/",
+    "identity_evidence": "Exact local branch phone; operator coordinates ~20 m from OSM point."
+  },
+  "osm-node-14016715801": {
+    "name": "DigiRay – Chiajna",
+    "kind": "Radiologie dentară și imagistică",
+    "address": "Chiajna Shopping Center, corp C, Str. Sergent Ilie Petre 87, Chiajna",
+    "phone": "0365913",
+    "source": "https://digiray.ro/locatiile-digiray/",
+    "checked": "2026-12-31",
+    "services": "Radiologie dentară",
+    "hours": "Program afișat de rețea: luni–vineri 08:00–19:30; sâmbătă 09:00–12:30; confirmați la centru",
+    "booking_note": "Pentru radiografii/tomografii nu este necesară programarea; pentru fotografii ortodontice și scanări, consultați formularul.",
+    "booking_source": "https://digiray.ro/programari/",
+    "service_source": "https://digiray.ro/contact/",
+    "identity_evidence": "Exact provider identity, domain and street address, central number."
+  }
+}
