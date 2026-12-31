@@ -14,6 +14,10 @@ STRIP_NAME={'cabinet','stomatologic','stomatologica','stomatologie','clinica','c
 
 def norm(s):return re.sub(r'[^a-z0-9]+',' ',unicodedata.normalize('NFKD',str(s or '')).encode('ascii','ignore').decode().lower()).strip()
 def slug(s):return norm(s).replace(' ','-')
+def canonical_city(city,county):
+    # Straightforward source spelling errors/aliases; do not infer similarly named localities.
+    aliases={('București','bucharest'):'București',('Cluj','cluj napocat'):'Cluj-Napoca',('Iași','iasi'):'Iași'}
+    return aliases.get((county,norm(city)),city)
 def place(s):return re.sub(r'^(municipiul|municipiu|orasul|oras|comuna|satul|sat)\s+','',norm(s))
 def nz(s):return ''.join(w for w in norm(s).split() if w not in STRIP_NAME)
 def informative(s):return norm(s) not in GENERIC and len(nz(s))>=4
@@ -72,7 +76,9 @@ def prepare(raw,official,legacy):
     score=lambda r:(informative(r['name']),bool(r.get('address')),bool(r.get('phone')),bool(r.get('website')),r['id'].startswith('osm-node-'))
     by_county=collections.defaultdict(list);dups=[];kept=[]
     for r0 in sorted(raw['records'],key=score,reverse=True):
-        r=dict(r0);r['city']=re.sub(r'^(Municipiul|Orașul|Comuna|Satul)\s+','',r['city'],flags=re.I)
+        r=dict(r0);raw_city=r['city'];r['city']=canonical_city(raw_city,r['county']);
+        if r['city']!=raw_city:r['city_original']=raw_city
+        r['city']=re.sub(r'^(Municipiul|Orașul|Comuna|Satul)\s+','',r['city'],flags=re.I)
         candidates=[q for q in by_county[r['county']] if osm_relation(r,q)]
         if len(candidates)==1:
             q=candidates[0];dups.append({'removed':r['id'],'kept':q['id'],'reason':'same mapped point and matching identity/contact'});q.setdefault('aliases',[]).append(r['source']);continue

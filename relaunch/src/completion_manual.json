@@ -1,0 +1,617 @@
+{
+  "updates": {
+    "dental-premier-bucuresti-maria-rosetti-universitate": {
+      "email": "contact@dentalpremier.ro",
+      "contact_source": "https://www.dentalpremier.ro/contact/",
+      "booking_source": "https://www.dentalpremier.ro/contact/"
+    },
+    "lifedent-implant-bacau": {
+      "email": "programari@lifedentimplant.ro",
+      "contact_source": "https://www.lifedentimplant.ro/contact"
+    },
+    "omnia-dental-bucuresti": {
+      "hours": "Luni–vineri 10:00–19:00; sâmbătă 10:00–14:00",
+      "hours_source": "https://www.omniadental.ro/contact/",
+      "email": "office@omniadental.ro",
+      "contact_source": "https://www.omniadental.ro/contact/",
+      "booking_source": "https://www.omniadental.ro/contact/"
+    },
+    "smart-dental-cluj-napoca": {
+      "hours": "Luni–vineri 08:00–20:00",
+      "hours_source": "https://smartdental.ro/contact/",
+      "email": "office@smartdental.ro",
+      "contact_source": "https://smartdental.ro/contact/",
+      "booking_source": "https://smartdental.ro/contact/"
+    },
+    "alverna-dental-studio-cluj": {
+      "email": "contact@alvernadental.com",
+      "contact_source": "https://alvernadental.com/contact/",
+      "booking_source": "https://alvernadental.com/contact/"
+    },
+    "petra-smiles-cluj": {
+      "email": "contact@petrasmiles.ro",
+      "contact_source": "https://petrasmiles.ro/contact/",
+      "booking_source": "https://petrasmiles.ro/contact/",
+      "services_directory": "https://petrasmiles.ro/servicii-stomatologice/dentist-cluj-napoca/"
+    },
+    "anadent-cluj-napoca": {
+      "email": "contact@ana-dent.ro",
+      "contact_source": "https://ana-dent.ro/contact/",
+      "booking_source": "https://ana-dent.ro/contact/"
+    },
+    "anadent-kids-cluj": {
+      "email": "contact@ana-dent.ro",
+      "contact_source": "https://ana-dent.ro/contact/",
+      "booking_source": "https://ana-dent.ro/contact/"
+    },
+    "dentaljoy-cluj-napoca": {
+      "email": "office@dentaljoy.ro",
+      "contact_source": "https://dentaljoy.ro/book-appointment/",
+      "booking_source": "https://dentaljoy.ro/book-appointment/"
+    },
+    "smile-vision-timisoara": {
+      "email": "office@smilevision.ro",
+      "contact_source": "https://smilevision.ro/contact/",
+      "booking_source": "https://smilevision.ro/contact/"
+    },
+    "centrul-ortodontic-cluj-cluj-napoca": {
+      "booking_source": "https://ortolife.ro/contact/",
+      "contact_source": "https://ortolife.ro/contact/"
+    },
+    "clinica-dentara-victoria-slatina": {
+      "hours": "Luni–vineri 08:00–20:00",
+      "hours_source": "https://clinicavictoria.ro/slatina/contact/",
+      "email": "slatina@clinicavictoria.ro",
+      "contact_source": "https://clinicavictoria.ro/slatina/contact/"
+    },
+    "dentessa-ploiesti": {
+      "hours": "Luni–vineri 08:00–20:30; sâmbătă 08:00–14:00",
+      "hours_source": "https://dentessa.ro/clinici/dentessa/",
+      "email": "office@dentessa.ro",
+      "contact_source": "https://dentessa.ro/contact/",
+      "booking_source": "https://dentessa.ro/contact/"
+    },
+    "essadent-ploiesti": {
+      "hours": "Luni–vineri 08:00–14:00",
+      "hours_source": "https://dentessa.ro/contact/",
+      "email": "office@dentessa.ro",
+      "contact_source": "https://dentessa.ro/contact/",
+      "booking_source": "https://dentessa.ro/contact/"
+    },
+    "bluedent-ramnicu-valcea": {
+      "hours": "Luni–vineri 08:00–21:00",
+      "hours_source": "https://bluedentvalcea.ro/",
+      "email": "bluedentramnicuvalcea@gmail.com",
+      "contact_source": "https://bluedentvalcea.ro/"
+    },
+    "adorable-dentistry-independentei-braila": {
+      "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–14:00",
+      "hours_source": "https://dentistry-adorable.ro/",
+      "services": [
+        "Urgențe stomatologice",
+        "Tratament carii",
+        "Igienizare dentară"
+      ],
+      "service_sources": {
+        "Urgențe stomatologice": "https://dentistry-adorable.ro/urgente-stomatologice-braila/",
+        "Tratament carii": "https://dentistry-adorable.ro/stomatologie-generala-braila/",
+        "Igienizare dentară": "https://dentistry-adorable.ro/stomatologie-generala-braila/"
+      }
+    },
+    "adorable-dentistry-1-decembrie-braila": {
+      "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–14:00",
+      "hours_source": "https://dentistry-adorable.ro/",
+      "services": [
+        "Urgențe stomatologice",
+        "Tratament carii",
+        "Igienizare dentară"
+      ],
+      "service_sources": {
+        "Urgențe stomatologice": "https://dentistry-adorable.ro/urgente-stomatologice-braila/",
+        "Tratament carii": "https://dentistry-adorable.ro/stomatologie-generala-braila/",
+        "Igienizare dentară": "https://dentistry-adorable.ro/stomatologie-generala-braila/"
+      }
+    },
+    "clinica-dentara-militari-bucuresti": {
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+      "hours_source": "https://www.clinicadentaramilitari.ro/contact/",
+      "contact_source": "https://www.clinicadentaramilitari.ro/contact/",
+      "email": "clinicadentaramilitari@gmail.com",
+      "booking_source": "https://www.clinicadentaramilitari.ro/contact/"
+    },
+    "dentago-bucuresti": {
+      "hours": "Luni–vineri 09:00–21:00",
+      "hours_source": "https://dentago.ro/contact/",
+      "email": "office@dentago.ro",
+      "contact_source": "https://dentago.ro/contact/",
+      "booking_source": "https://dentago.ro/contact/"
+    },
+    "karies-dent-bucuresti": {
+      "hours": "Luni–vineri 14:00–20:00",
+      "hours_source": "https://kariesdent.ro/contact",
+      "services": [
+        "Implantologie",
+        "Albire dentară",
+        "Chirurgie dentară",
+        "Endodonție",
+        "Parodontologie",
+        "Igienizare dentară",
+        "Ortodonție",
+        "Stomatologie copii",
+        "Protetică"
+      ],
+      "service_sources": {
+        "Implantologie": "https://kariesdent.ro/contact",
+        "Albire dentară": "https://kariesdent.ro/contact",
+        "Chirurgie dentară": "https://kariesdent.ro/contact",
+        "Endodonție": "https://kariesdent.ro/contact",
+        "Parodontologie": "https://kariesdent.ro/contact",
+        "Igienizare dentară": "https://kariesdent.ro/contact",
+        "Ortodonție": "https://kariesdent.ro/contact",
+        "Stomatologie copii": "https://kariesdent.ro/contact",
+        "Protetică": "https://kariesdent.ro/contact"
+      }
+    },
+    "clinica-dr-m-craiova": {
+      "hours": "Luni–vineri 09:00–21:00; sâmbătă 10:00–14:00",
+      "hours_source": "https://clinicadrm.ro/contact/",
+      "email": "office@clinicadrm.ro",
+      "contact_source": "https://clinicadrm.ro/contact/",
+      "booking_source": "https://clinicadrm.ro/contact/"
+    },
+    "toldimed-dental-center-constanta": {
+      "hours": "Luni–vineri 09:00–19:00",
+      "hours_source": "https://toldimed.ro/contacte/",
+      "price_source": "https://toldimed.ro/tarife/",
+      "email": "office@toldimed.ro",
+      "contact_source": "https://toldimed.ro/contacte/",
+      "booking_source": "https://toldimed.ro/contacte/"
+    },
+    "clinica-dentara-victoria-targoviste": {
+      "hours": "Luni–vineri 08:00–20:00",
+      "hours_source": "https://clinicavictoria.ro/targoviste/contact/",
+      "email": "targoviste@clinicavictoria.ro",
+      "contact_source": "https://clinicavictoria.ro/targoviste/contact/"
+    },
+    "dentart-baia-mare": {
+      "hours": "Luni–vineri 10:00–20:00; sâmbătă 10:00–12:00",
+      "hours_source": "https://clinicadentart.ro/contact/",
+      "hours_note": "Program special: 31.12.2026 10:00–12:00; 01.01.2027 închis.",
+      "hours_note_source": "https://clinicadentart.ro/contact/",
+      "email": "contact@clinicadentart.ro",
+      "contact_source": "https://clinicadentart.ro/contact/",
+      "booking_source": "https://clinicadentart.ro/contact/"
+    },
+    "edent-clinic-tulcea": {
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–15:30",
+      "hours_source": "https://edentclinic.ro/contact/"
+    },
+    "edent-kids-tulcea": {
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–15:30",
+      "hours_source": "https://edentclinic.ro/contact/"
+    },
+    "edent-clinic-bucuresti": {
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–15:30",
+      "hours_source": "https://edentclinic.ro/contact/"
+    },
+    "regina-maria-pitesti": {
+      "booking_source": "https://www.reginamaria.ro/dental/pitesti-dental-clinics",
+      "hours": "Luni–vineri 09:00–21:00 (recepție)",
+      "hours_source": "https://www.reginamaria.ro/dental/pitesti-dental-clinics"
+    },
+    "regina-maria-craiova": {
+      "booking_source": "https://www.reginamaria.ro/dental/craiova-dental-clinics",
+      "hours": "Luni–joi 09:00–21:00; vineri 09:00–19:00",
+      "hours_source": "https://www.reginamaria.ro/dental/craiova-dental-clinics",
+      "services": [
+        "Stomatologie copii",
+        "Radiologie dentară"
+      ],
+      "service_sources": {
+        "Stomatologie copii": "https://www.reginamaria.ro/dental/craiova-dental-clinics",
+        "Radiologie dentară": "https://www.reginamaria.ro/dental/craiova-dental-clinics"
+      }
+    },
+    "regina-maria-dental-clinics-brasov-brasov-centru-eroilor": {
+      "booking_source": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+      "hours": "Luni–vineri 08:00–20:00",
+      "hours_source": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+      "services": [
+        "Implantologie",
+        "Endodonție",
+        "Igienizare dentară",
+        "Protetică"
+      ],
+      "service_sources": {
+        "Implantologie": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+        "Endodonție": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+        "Igienizare dentară": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+        "Protetică": "https://www.reginamaria.ro/dental/brasov-dental-clinics"
+      }
+    },
+    "regina-maria-arad": {
+      "booking_source": "https://www.reginamaria.ro/dental/arad-dental-clinics",
+      "hours": "Luni, marți și joi 12:00–20:00; miercuri și vineri 08:00–20:00",
+      "hours_source": "https://www.reginamaria.ro/dental/arad-dental-clinics"
+    },
+    "regina-maria-sibiu": {
+      "booking_source": "https://www.reginamaria.ro/dental/sibiu-dental-clinics",
+      "hours": "Luni–vineri 08:30–20:30 (recepție)",
+      "hours_source": "https://www.reginamaria.ro/dental/sibiu-dental-clinics"
+    },
+    "regina-maria-ploiesti": {
+      "booking_source": "https://www.reginamaria.ro/dental/ploiesti-dental-clinics",
+      "hours": "Luni–vineri 09:00–21:00",
+      "hours_source": "https://www.reginamaria.ro/dental/ploiesti-dental-clinics"
+    },
+    "regina-maria-cluj": {
+      "booking_source": "https://www.reginamaria.ro/dental/cluj-napoca-dental-hospital",
+      "hours": "Luni–vineri 09:00–21:00",
+      "hours_source": "https://www.reginamaria.ro/dental/cluj-napoca-dental-hospital",
+      "services": [
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Stomatologie copii": "https://www.reginamaria.ro/dental/cluj-napoca-dental-hospital"
+      }
+    },
+    "regina-maria-iasi": {
+      "booking_source": "https://www.reginamaria.ro/dental/iasi-dental-clinics",
+      "hours": "Luni și joi 13:00–21:00; marți, miercuri, vineri 09:00–17:00",
+      "hours_source": "https://www.reginamaria.ro/dental/iasi-dental-clinics",
+      "services": [
+        "Stomatologie copii",
+        "Radiologie dentară"
+      ],
+      "service_sources": {
+        "Stomatologie copii": "https://www.reginamaria.ro/dental/iasi-dental-clinics",
+        "Radiologie dentară": "https://www.reginamaria.ro/dental/iasi-dental-clinics"
+      }
+    },
+    "regina-maria-galati": {
+      "booking_source": "https://www.reginamaria.ro/dental/galati-dental-clinics",
+      "hours": "Luni–vineri 09:00–21:00",
+      "hours_source": "https://www.reginamaria.ro/dental/galati-dental-clinics"
+    },
+    "regina-maria-alba-iulia": {
+      "booking_source": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics",
+      "hours": "Luni–vineri 09:00–21:00 (recepție)",
+      "hours_source": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics",
+      "services": [
+        "Radiologie dentară",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics",
+        "Stomatologie copii": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics"
+      }
+    },
+    "regina-maria-caramfil": {
+      "booking_source": "https://www.reginamaria.ro/dental/bucuresti-caramfil-dental-clinics",
+      "hours": "Luni–vineri 08:00–20:00 (recepție)",
+      "hours_source": "https://www.reginamaria.ro/dental/bucuresti-caramfil-dental-clinics"
+    },
+    "regina-maria-rin": {
+      "booking_source": "https://www.reginamaria.ro/dental/bucuresti-rin-dental-clinics",
+      "hours": "Luni–vineri 09:00–21:00",
+      "hours_source": "https://www.reginamaria.ro/dental/bucuresti-rin-dental-clinics"
+    },
+    "regina-maria-academia-spatiala": {
+      "booking_source": "https://www.reginamaria.ro/dental/bucuresti-academia-spatiala-dental-clinics",
+      "hours": "Luni–miercuri 14:00–20:00; joi 08:00–17:00; vineri 08:00–14:00",
+      "hours_source": "https://www.reginamaria.ro/dental/bucuresti-academia-spatiala-dental-clinics",
+      "services": [
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Stomatologie copii": "https://www.reginamaria.ro/dental/bucuresti-academia-spatiala-dental-clinics"
+      }
+    },
+    "regina-maria-constanta": {
+      "booking_source": "https://www.reginamaria.ro/dental/constanta-dental-hospital",
+      "hours_note": "Programul publicat conține intervale suprapuse pentru vineri; confirmă telefonic.",
+      "hours_note_source": "https://www.reginamaria.ro/dental/constanta-dental-hospital"
+    },
+    "dental-elite-brasov-centrul-nou": {
+      "booking_source": "https://www.dentalelite.ro/contact/",
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 09:00–15:00",
+      "hours_source": "https://www.dentalelite.ro/contact/",
+      "email": "contact@dentalelite.ro",
+      "contact_source": "https://www.dentalelite.ro/contact/"
+    },
+    "dental-elite-brasov-coresi": {
+      "booking_source": "https://www.dentalelite.ro/contact/",
+      "hours": "Luni–marți 13:00–20:00; miercuri 08:00–15:00; joi/vineri 08:00–15:00 sau 13:00–20:00 alternativ; sâmbătă 09:00–15:00 alternativ",
+      "hours_source": "https://www.dentalelite.ro/contact/",
+      "email": "coresi@dentalelite.ro",
+      "contact_source": "https://www.dentalelite.ro/contact/"
+    },
+    "dental-elite-dorobanti": {
+      "booking_source": "https://www.dentalelite.ro/contact/",
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă închis conform paginii de contact",
+      "hours_source": "https://www.dentalelite.ro/contact/",
+      "email": "dorobanti@dentalelite.ro",
+      "contact_source": "https://www.dentalelite.ro/contact/"
+    },
+    "dental-elite-afi": {
+      "booking_source": "https://www.dentalelite.ro/contact/",
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 09:00–15:00",
+      "hours_source": "https://www.dentalelite.ro/contact/",
+      "email": "afi@dentalelite.ro",
+      "contact_source": "https://www.dentalelite.ro/contact/"
+    },
+    "dent-estet-aviatorilor-98": {
+      "booking_source": "https://dentestet.ro/locatii/bucuresti",
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–14:00",
+      "hours_source": "https://dentestet.ro/locatii/bucuresti",
+      "email": "smile.primaverii@dentestet.ro",
+      "contact_source": "https://dentestet.ro/locatii/bucuresti"
+    },
+    "life-dental-spa-cluj-napoca": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-iasi": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-brasov": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-pitesti": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-craiova": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-arad": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-constanta": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-timisoara": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    },
+    "life-dental-spa-oradea": {
+      "email": "office@lifedentalspa.ro",
+      "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+      "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+      "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+      "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/"
+    }
+  },
+  "new": [
+    {
+      "id": "new-dental-bucuresti-rosenthal",
+      "name": "New Dental",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Pictor Daniel Rosenthal 41, Sector 1",
+      "phone": "0755800300",
+      "source": "https://newdental.ro/contacte/",
+      "hours": "Luni–vineri 09:00–21:00; sâmbătă 10:00–15:00",
+      "email": "newdentallounge@gmail.com",
+      "booking_source": "https://newdental.ro/contacte/",
+      "services": []
+    },
+    {
+      "id": "lifedent-implant-bacau-razboieni",
+      "name": "LifeDent Implant – Războieni",
+      "city": "Bacău",
+      "county": "Bacău",
+      "address": "Str. Războieni 21",
+      "phone": "0775370876",
+      "source": "https://www.lifedentimplant.ro/contact",
+      "hours": "Luni–vineri 08:00–20:00",
+      "email": "programari@lifedentimplant.ro",
+      "booking_source": "https://www.lifedentimplant.ro/contact",
+      "services": []
+    },
+    {
+      "id": "bluedent-hanul-haiducilor-ramnicu-valcea",
+      "name": "BlueDent – Hanul Haiducilor",
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "address": "Calea lui Traian 171, bl. 7, parter, unitatea 61",
+      "phone": "0350429400",
+      "source": "https://bluedentvalcea.ro/",
+      "email": "bluedentramnicuvalcea@gmail.com",
+      "services": []
+    },
+    {
+      "id": "bluedent-vladesti",
+      "name": "BlueDent Vlădești",
+      "city": "Vlădești",
+      "county": "Vâlcea",
+      "address": "Căminul Cultural Vlădești",
+      "phone": "0350429400",
+      "source": "https://bluedentvalcea.ro/",
+      "hours": "Luni și vineri 14:30–18:30; marți 16:00–19:00; miercuri și joi 11:00–14:00",
+      "email": "bluedentvladesti@gmail.com",
+      "services": []
+    },
+    {
+      "id": "bluedent-baile-olanesti",
+      "name": "BlueDent Băile Olănești",
+      "city": "Băile Olănești",
+      "county": "Vâlcea",
+      "address": "Str. 1 Decembrie 6, bl. C, sc. B, parter",
+      "phone": "0350429400",
+      "source": "https://bluedentvalcea.ro/",
+      "hours": "Luni 10:30–13:30; marți și miercuri 14:30–17:30; joi 11:30–14:30; vineri 17:00–20:00",
+      "email": "bluedentolanesti@gmail.com",
+      "services": []
+    },
+    {
+      "id": "nova-dental-alba-iulia",
+      "name": "Nova Dental",
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "address": "Str. Arieșului 16A, Ampoi 3",
+      "phone": "0721930038",
+      "source": "https://nova-dental.ro/contact/",
+      "hours": "Luni–vineri 12:30–20:30",
+      "email": "zambeste@nova-dental.ro",
+      "booking_source": "https://nova-dental.ro/programari/",
+      "services": [
+        "Endodonție",
+        "Tratament carii"
+      ],
+      "service_sources": {
+        "Endodonție": "https://nova-dental.ro/",
+        "Tratament carii": "https://nova-dental.ro/"
+      }
+    },
+    {
+      "id": "dental-evolution-center-campulung",
+      "name": "Dental Evolution Center",
+      "city": "Câmpulung",
+      "county": "Argeș",
+      "address": "Str. Constantin Brâncoveanu 13",
+      "phone": "0752107010",
+      "source": "https://www.dec.ro/",
+      "hours": "Luni–vineri 09:00–20:00",
+      "email": "contact@dec.ro",
+      "services": []
+    },
+    {
+      "id": "dentexpert-trend-buzau",
+      "name": "DentExpert Trend",
+      "city": "Buzău",
+      "county": "Buzău",
+      "address": "Bd. Nicolae Bălcescu, bloc Camelia, parter",
+      "phone": "0758807777",
+      "source": "https://dentexpertbuzau.ro/contact/",
+      "hours": "Luni–vineri 09:00–19:00",
+      "email": "office@dentexpertbuzau.ro",
+      "emergency_phone": "0758807777",
+      "services": [
+        "Implantologie",
+        "Chirurgie dentară",
+        "Endodonție",
+        "Tratament carii",
+        "Igienizare dentară",
+        "Urgențe stomatologice"
+      ],
+      "service_sources": {
+        "Implantologie": "https://dentexpertbuzau.ro/",
+        "Chirurgie dentară": "https://dentexpertbuzau.ro/",
+        "Endodonție": "https://dentexpertbuzau.ro/stomatologie-generala/",
+        "Tratament carii": "https://dentexpertbuzau.ro/stomatologie-generala/",
+        "Igienizare dentară": "https://dentexpertbuzau.ro/stomatologie-generala/",
+        "Urgențe stomatologice": "https://dentexpertbuzau.ro/contact/"
+      }
+    },
+    {
+      "id": "dental32-craiova",
+      "name": "Dental32",
+      "city": "Craiova",
+      "county": "Dolj",
+      "address": "Str. Ștefan cel Mare 67",
+      "phone": "0720205689",
+      "source": "https://dental32.ro/",
+      "hours": "Luni–vineri 11:00–19:00",
+      "email": "dentalstudio32@yahoo.com",
+      "contact_source": "https://dental32.ro/contact/",
+      "services": [
+        "Stomatologie copii",
+        "Urgențe stomatologice"
+      ]
+    },
+    {
+      "id": "regina-maria-oradea",
+      "name": "Regina Maria Dental Clinics",
+      "city": "Oradea",
+      "county": "Bihor",
+      "address": "Calea Aradului 4A, Complex Luceafal",
+      "phone": "0219777",
+      "source": "https://www.reginamaria.ro/dental/oradea-dental-clinics",
+      "hours": "Luni și miercuri 13:00–21:00; marți și joi 09:00–17:30; vineri 09:00–17:00",
+      "booking_source": "https://www.reginamaria.ro/dental/oradea-dental-clinics",
+      "services": []
+    },
+    {
+      "id": "regina-maria-timisoara",
+      "name": "Regina Maria Dental Hospital",
+      "city": "Timișoara",
+      "county": "Timiș",
+      "address": "Str. Cozia 71",
+      "phone": "0219777",
+      "source": "https://www.reginamaria.ro/dental/timisoara-dental-hospital",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.reginamaria.ro/dental/timisoara-dental-hospital",
+      "services": []
+    }
+  ],
+  "confirmed_links": {
+    "osm-node-13626316401": {
+      "official_id": "dental-premier-bucuresti-maria-rosetti-universitate",
+      "evidence": "Identical address Maria Rosetti 26A and provider name; https://www.dentalpremier.ro/contact/"
+    },
+    "osm-node-5212513955": {
+      "official_id": "new-dental-bucuresti-rosenthal",
+      "evidence": "Distinct exact brand and street address 41, not New Dent; https://newdental.ro/contacte/"
+    },
+    "osm-node-11491274865": {
+      "official_id": "petra-smiles-cluj",
+      "evidence": "Official announcement explicitly identifies former Alverna Dental Studio 2 as Petra Smiles at Viilor 52B; https://alvernadental.com/anunt-important-despre-locatiile-alverna-dental-studio/"
+    },
+    "osm-node-14312474130": {
+      "official_id": "bluedent-hanul-haiducilor-ramnicu-valcea",
+      "evidence": "Official source explicitly documents distinct location and exact address 171; https://bluedentvalcea.ro/"
+    }
+  },
+  "conflicts": {
+    "osm-way-1012697272": {
+      "profile_id": "lifedent-implant-bacau-razboieni",
+      "source": "https://www.lifedentimplant.ro/contact",
+      "note": "Site-ul clinicii indică Războieni 21, nu 17; punctul cartografic nu este confirmat."
+    },
+    "osm-node-3667170858": {
+      "profile_id": "smart-dental-cluj-napoca",
+      "source": "https://smartdental.ro/contact/",
+      "note": "Site-ul clinicii indică Str. Republicii 102, nu Calea Dorobanților 105; nu se confirmă acest punct cartografic."
+    },
+    "osm-way-1352085560": {
+      "profile_id": "nova-dental-alba-iulia",
+      "source": "https://nova-dental.ro/contact/",
+      "note": "Site-ul clinicii indică Arieșului 16A, nu 12; punctul cartografic nu este confirmat."
+    },
+    "osm-node-9626674502": {
+      "profile_id": "dental32-craiova",
+      "source": "https://dental32.ro/contact/",
+      "note": "Site-ul clinicii indică Ștefan cel Mare 67, nu Împăratul Traian 10; punctul cartografic nu este confirmat."
+    }
+  }
+}

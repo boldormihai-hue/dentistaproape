@@ -60,8 +60,8 @@
     "geometry_errors": 0,
     "duplicate_osm_objects_removed": 3,
     "unique_mapped_objects": 1112,
-    "official_location_matches": 80,
-    "possible_official_location_matches": 42
+    "official_location_matches": 84,
+    "possible_official_location_matches": 45
   },
   "records": [
     {
@@ -148,7 +148,13 @@
       "county": "Alba",
       "city": "Alba Iulia",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Site-ul clinicii indică Arieșului 16A, nu 12; punctul cartografic nu este confirmat.",
+        "source": "https://nova-dental.ro/contact/",
+        "profile_path": "dentisti/alba-iulia/alba-iulia/nova-dental-alba-iulia.html"
+      }
     },
     {
       "id": "osm-node-10677687717",
@@ -852,7 +858,8 @@
       "county": "Argeș",
       "city": "Câmpulung",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-13825273281",
@@ -1337,7 +1344,12 @@
       "city": "Bacău",
       "location_basis": "addr:city",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Site-ul clinicii indică Războieni 21, nu 17; punctul cartografic nu este confirmat.",
+        "source": "https://www.lifedentimplant.ro/contact",
+        "profile_path": "dentisti/bacau/bacau/lifedent-implant-bacau-razboieni.html"
+      }
     },
     {
       "id": "osm-node-3355037346",
@@ -1649,7 +1661,8 @@
       "county": "Bihor",
       "city": "Oradea",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-12412906265",
@@ -3236,23 +3249,6 @@
       "status": "mapped_unconfirmed",
       "county": "Brașov",
       "city": "Zărnești",
-      "location_basis": "addr:city",
-      "checked": "2026-12-30"
-    },
-    {
-      "id": "osm-node-13626316401",
-      "name": "Dental Premier",
-      "lat": 44.4418821,
-      "lon": 26.1101951,
-      "source": "https://www.openstreetmap.org/node/13626316401",
-      "address": "Strada Maria Rosetti 26A",
-      "website": "https://www.dentalpremier.ro/",
-      "phone": "",
-      "hours": "Mo-Fr 09:00-21:00",
-      "source_type": "osm",
-      "status": "mapped_unconfirmed",
-      "county": "București",
-      "city": "Bucharest",
       "location_basis": "addr:city",
       "checked": "2026-12-30"
     },
@@ -5383,6 +5379,25 @@
       "checked": "2026-12-30"
     },
     {
+      "id": "osm-node-13626316401",
+      "name": "Dental Premier",
+      "lat": 44.4418821,
+      "lon": 26.1101951,
+      "source": "https://www.openstreetmap.org/node/13626316401",
+      "address": "Strada Maria Rosetti 26A",
+      "website": "https://www.dentalpremier.ro/",
+      "phone": "",
+      "hours": "Mo-Fr 09:00-21:00",
+      "source_type": "osm",
+      "status": "mapped_unconfirmed",
+      "county": "București",
+      "city": "București",
+      "location_basis": "addr:city",
+      "checked": "2026-12-30",
+      "city_original": "Bucharest",
+      "official_path": "dentisti/ilfov/bucuresti/dental-premier-bucuresti-maria-rosetti-universitate.html"
+    },
+    {
       "id": "osm-node-13429496912",
       "name": "Dental Sense",
       "lat": 44.4543435,
@@ -6753,7 +6768,7 @@
       "city": "București",
       "location_basis": "addr:city",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/bucuresti/bucuresti/new-dental-bucuresti-rosenthal.html"
     },
     {
       "id": "osm-node-12196791051",
@@ -7885,7 +7900,8 @@
       "county": "Buzău",
       "city": "Buzău",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-12749316636",
@@ -8092,7 +8108,7 @@
       "city": "Cluj-Napoca",
       "location_basis": "municipal_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/cluj-napoca/cluj-napoca/petra-smiles-cluj.html"
     },
     {
       "id": "osm-node-4128268908",
@@ -8752,6 +8768,25 @@
       "location_basis": "addr:city",
       "name_basis": "generic",
       "checked": "2026-12-30"
+    },
+    {
+      "id": "osm-node-4524478734",
+      "name": "Cabinet stomatologic fără denumire în OSM",
+      "lat": 46.7766033,
+      "lon": 23.6288796,
+      "source": "https://www.openstreetmap.org/node/4524478734",
+      "address": "",
+      "website": "",
+      "phone": "",
+      "hours": "",
+      "source_type": "osm",
+      "status": "mapped_unconfirmed",
+      "county": "Cluj",
+      "city": "Cluj-Napoca",
+      "location_basis": "addr:city",
+      "name_basis": "generic",
+      "checked": "2026-12-30",
+      "city_original": "Cluj-Napocat"
     },
     {
       "id": "osm-node-5153331949",
@@ -10274,7 +10309,12 @@
       "city": "Cluj-Napoca",
       "location_basis": "addr:city",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "possible_overlap": true,
+      "source_conflict": {
+        "note": "Site-ul clinicii indică Str. Republicii 102, nu Calea Dorobanților 105; nu se confirmă acest punct cartografic.",
+        "source": "https://smartdental.ro/contact/",
+        "profile_path": "dentisti/cluj-napoca/cluj-napoca/smart-dental-cluj-napoca.html"
+      }
     },
     {
       "id": "osm-node-13269660201",
@@ -10430,24 +10470,6 @@
       "county": "Cluj",
       "city": "Cluj-Napoca",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
-    },
-    {
-      "id": "osm-node-4524478734",
-      "name": "Cabinet stomatologic fără denumire în OSM",
-      "lat": 46.7766033,
-      "lon": 23.6288796,
-      "source": "https://www.openstreetmap.org/node/4524478734",
-      "address": "",
-      "website": "",
-      "phone": "",
-      "hours": "",
-      "source_type": "osm",
-      "status": "mapped_unconfirmed",
-      "county": "Cluj",
-      "city": "Cluj-Napocat",
-      "location_basis": "addr:city",
-      "name_basis": "generic",
       "checked": "2026-12-30"
     },
     {
@@ -12104,7 +12126,13 @@
       "county": "Dolj",
       "city": "Craiova",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "source_conflict": {
+        "note": "Site-ul clinicii indică Ștefan cel Mare 67, nu Împăratul Traian 10; punctul cartografic nu este confirmat.",
+        "source": "https://dental32.ro/contact/",
+        "profile_path": "dentisti/craiova/craiova/dental32-craiova.html"
+      },
+      "possible_overlap": true
     },
     {
       "id": "osm-node-12637268230",
@@ -14217,9 +14245,10 @@
       "source_type": "osm",
       "status": "mapped_unconfirmed",
       "county": "Iași",
-      "city": "Iasi",
+      "city": "Iași",
       "location_basis": "addr:city",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "city_original": "Iasi"
     },
     {
       "id": "osm-node-9836492999",
@@ -18187,7 +18216,8 @@
       "county": "Timiș",
       "city": "Timișoara",
       "location_basis": "municipal_boundary",
-      "checked": "2026-12-30"
+      "checked": "2026-12-30",
+      "possible_overlap": true
     },
     {
       "id": "osm-node-7216196077",
@@ -18754,7 +18784,7 @@
       "city": "Râmnicu Vâlcea",
       "location_basis": "municipal_boundary",
       "checked": "2026-12-30",
-      "possible_overlap": true
+      "official_path": "dentisti/ramnicu-valcea/ramnicu-valcea/bluedent-hanul-haiducilor-ramnicu-valcea.html"
     },
     {
       "id": "osm-node-13198124264",

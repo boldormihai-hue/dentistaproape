@@ -1,0 +1,35 @@
+{
+  "audit_date": "2026-12-31",
+  "source_rows": {
+    "official": 225,
+    "osm": 1028,
+    "osm_linked": 84,
+    "cas": 3698
+  },
+  "national_search_records": 4951,
+  "documented_profile_fields": {
+    "name": 225,
+    "address": 225,
+    "county": 225,
+    "city": 225,
+    "phone": 225,
+    "website": 225,
+    "hours": 129,
+    "email": 43,
+    "booking_source": 58,
+    "services": 60,
+    "price_source": 17,
+    "geo": 19
+  },
+  "profiles_with_service_links_or_documented_services": 111,
+  "profiles_with_tariff_source_or_nav_link": 61,
+  "review_status": {
+    "unavailable": 44,
+    "manual_source_checked": 66,
+    "branch_matched": 67,
+    "source_accessible": 48
+  },
+  "map_possible_overlap": 45,
+  "map_address_conflicts": 4,
+  "map_normalized_locality": 3
+}

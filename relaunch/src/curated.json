@@ -16,7 +16,10 @@
       "Urgențe stomatologice"
     ],
     "status": "sourced",
-    "hours": "Luni–duminică 08:00–22:00 (conform site-ului)"
+    "hours": "Luni–duminică 08:00–22:00 (conform site-ului)",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "a-smile-implant-dentar-cluj",
@@ -48,7 +51,10 @@
       "Stomatologie copii": "https://asmile.ro/tratamente/",
       "Parodontologie": "https://asmile.ro/tratamente/"
     },
-    "price_source": "https://asmile.ro/tarife-stomatologie-zorilor-cluj-pret-tratamente/"
+    "price_source": "https://asmile.ro/tarife-stomatologie-zorilor-cluj-pret-tratamente/",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "nest-dental-clinic-cluj-napoca",
@@ -65,7 +71,10 @@
       "Ortodonție",
       "Albire dentară"
     ],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "life-dental-spa-cluj-napoca",
@@ -102,7 +111,15 @@
       "Igienizare dentară": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
       "Tratament carii": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/"
     },
-    "price_source": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/"
+    "price_source": "https://www.lifedentalspa.ro/lista-preturi-clinicile-life-dental-spa/",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Cluj"
   },
   {
     "id": "dental-elite-brasov-centrul-nou",
@@ -116,7 +133,14 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–21:00; sâmbătă 09:00–15:00"
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 09:00–15:00",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.dentalelite.ro/contact/",
+    "hours_source": "https://www.dentalelite.ro/contact/",
+    "email": "contact@dentalelite.ro",
+    "contact_source": "https://www.dentalelite.ro/contact/",
+    "county": "Brașov"
   },
   {
     "id": "dental-elite-brasov-coresi",
@@ -129,7 +153,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.dentalelite.ro/contact/",
+    "hours": "Luni–marți 13:00–20:00; miercuri 08:00–15:00; joi/vineri 08:00–15:00 sau 13:00–20:00 alternativ; sâmbătă 09:00–15:00 alternativ",
+    "hours_source": "https://www.dentalelite.ro/contact/",
+    "email": "coresi@dentalelite.ro",
+    "contact_source": "https://www.dentalelite.ro/contact/",
+    "county": "Brașov"
   },
   {
     "id": "dent-estet-brasov-brasov-centru-zona-cetate",
@@ -143,7 +175,17 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–14:00"
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–14:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/locatii/brasov"
+    },
+    "county": "Brașov"
   },
   {
     "id": "dental-premier-bucuresti-maria-rosetti-universitate",
@@ -157,7 +199,29 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 09:00–21:00"
+    "hours": "Luni–vineri 09:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://www.dentalpremier.ro/stomatologie-bucuresti/",
+    "site_price_link": "https://www.dentalpremier.ro/preturi-stomatologie/",
+    "site_service_links": {
+      "Implantologie": "https://www.dentalpremier.ro/implant-dentar/",
+      "Protetică": "https://www.dentalpremier.ro/protetica-dentara/",
+      "Ortodonție": "https://www.dentalpremier.ro/aparat-dentar/",
+      "Chirurgie dentară": "https://www.dentalpremier.ro/chirurgie-dentara/",
+      "Endodonție": "https://www.dentalpremier.ro/endodontie/",
+      "Albire dentară": "https://www.dentalpremier.ro/albirea-dintilor/",
+      "Radiologie dentară": "https://www.dentalpremier.ro/radiologie-radiografie-dentara/",
+      "Tratament carii": "https://www.dentalpremier.ro/terapie-dentara-tratament-carii/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.dentalpremier.ro/contact/",
+      "site_price_link": "https://www.dentalpremier.ro/contact/"
+    },
+    "email": "contact@dentalpremier.ro",
+    "contact_source": "https://www.dentalpremier.ro/contact/",
+    "booking_source": "https://www.dentalpremier.ro/contact/",
+    "county": "București"
   },
   {
     "id": "dent-estet-stomatologie-premium-si-estetica-dentara-bucuresti-aviatorilor-sector-1",
@@ -170,7 +234,17 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/contact"
+    },
+    "county": "București"
   },
   {
     "id": "dent-estet-aviatorilor-98",
@@ -183,7 +257,22 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/contact"
+    },
+    "booking_source": "https://dentestet.ro/locatii/bucuresti",
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–14:00",
+    "hours_source": "https://dentestet.ro/locatii/bucuresti",
+    "email": "smile.primaverii@dentestet.ro",
+    "contact_source": "https://dentestet.ro/locatii/bucuresti",
+    "county": "București"
   },
   {
     "id": "dent-estet-unirii",
@@ -196,7 +285,17 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/contact"
+    },
+    "county": "București"
   },
   {
     "id": "dental-elite-dorobanti",
@@ -209,7 +308,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.dentalelite.ro/contact/",
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă închis conform paginii de contact",
+    "hours_source": "https://www.dentalelite.ro/contact/",
+    "email": "dorobanti@dentalelite.ro",
+    "contact_source": "https://www.dentalelite.ro/contact/",
+    "county": "București"
   },
   {
     "id": "dental-elite-afi",
@@ -222,7 +329,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.dentalelite.ro/contact/",
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 09:00–15:00",
+    "hours_source": "https://www.dentalelite.ro/contact/",
+    "email": "afi@dentalelite.ro",
+    "contact_source": "https://www.dentalelite.ro/contact/",
+    "county": "București"
   },
   {
     "id": "dent-estet-sibiu",
@@ -235,7 +350,20 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_price_link": "https://dentestet.ro/tarife",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar",
+      "Parodontologie": "https://dentestet.ro/tratamente/parodontologie"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/locatii/sibiu",
+      "site_price_link": "https://dentestet.ro/locatii/sibiu"
+    },
+    "county": "Sibiu"
   },
   {
     "id": "dent-estet-oradea",
@@ -248,7 +376,19 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 08:00–21:00; Sâmbătă 08:00–14:00",
+    "hours_source": "https://dentestet.ro/locatii/oradea",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/locatii/oradea"
+    },
+    "county": "Bihor"
   },
   {
     "id": "dent-estet-craiova",
@@ -261,7 +401,19 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 08:00–21:00; Sâmbătă 08:00–14:00",
+    "hours_source": "https://dentestet.ro/locatii/craiova",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/locatii/craiova"
+    },
+    "county": "Dolj"
   },
   {
     "id": "dent-estet-ploiesti",
@@ -274,7 +426,12 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 08:00–21:00; Sâmbătă 08:00–14:00",
+    "hours_source": "https://dentestet.ro/en/locations/ploiesti",
+    "county": "Prahova"
   },
   {
     "id": "dent-estet-kids-sibiu",
@@ -289,7 +446,20 @@
     "services": [
       "Stomatologie copii"
     ],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://dentestet.ro/tratamente",
+    "site_price_link": "https://dentestet.ro/tarife",
+    "site_service_links": {
+      "Implantologie": "https://dentestet.ro/specialitati/implant-dentar",
+      "Parodontologie": "https://dentestet.ro/tratamente/parodontologie"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentestet.ro/locatii/sibiu",
+      "site_price_link": "https://dentestet.ro/locatii/sibiu"
+    },
+    "county": "Sibiu"
   },
   {
     "id": "life-dental-spa-iasi",
@@ -302,7 +472,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Iași"
   },
   {
     "id": "life-dental-spa-brasov",
@@ -315,7 +493,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Brașov"
   },
   {
     "id": "life-dental-spa-pitesti",
@@ -328,7 +514,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Argeș"
   },
   {
     "id": "life-dental-spa-craiova",
@@ -341,7 +535,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Dolj"
   },
   {
     "id": "life-dental-spa-arad",
@@ -354,7 +556,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Arad"
   },
   {
     "id": "life-dental-spa-constanta",
@@ -367,7 +577,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Constanța"
   },
   {
     "id": "life-dental-spa-timisoara",
@@ -380,7 +598,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Timiș"
   },
   {
     "id": "life-dental-spa-oradea",
@@ -393,7 +619,15 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@lifedentalspa.ro",
+    "contact_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "booking_source": "https://www.lifedentalspa.ro/programare-consult/",
+    "contact_hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–16:00 (program telefonic, nu program confirmat al punctului de lucru)",
+    "contact_hours_source": "https://www.lifedentalspa.ro/contact-life-dental-spa/",
+    "county": "Bihor"
   },
   {
     "id": "betadent-clinic-cluj-napoca",
@@ -422,7 +656,10 @@
       "Chirurgie dentară": "https://www.betadentclinic.ro/despre-noi/",
       "Igienizare dentară": "https://www.betadentclinic.ro/despre-noi/"
     },
-    "price_source": "https://www.betadentclinic.ro/preturi/"
+    "price_source": "https://www.betadentclinic.ro/preturi/",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "gawe-dental-boutique-cluj-napoca",
@@ -454,7 +691,16 @@
       "Albire dentară": "https://gawedental.ro/tarife/",
       "Igienizare dentară": "https://gawedental.ro/tarife/"
     },
-    "price_source": "https://gawedental.ro/tarife/"
+    "price_source": "https://gawedental.ro/tarife/",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://gawedental.ro/servicii/",
+    "site_price_link": "https://gawedental.ro/tarife/",
+    "supplementary_sources": {
+      "services_directory": "https://gawedental.ro/contacte/",
+      "site_price_link": "https://gawedental.ro/contacte/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "deos-dental-cluj-napoca",
@@ -483,7 +729,10 @@
       "Chirurgie dentară": "https://deosdental.ro/despre-noi/",
       "Ortodonție": "https://deosdental.ro/despre-noi/",
       "Implantologie": "https://deosdental.ro/reabilitari-complexe-laser/implanturi-dentare-asistate-laser/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "swiss-smile-by-ml-cluj-napoca",
@@ -499,7 +748,23 @@
       "Implantologie"
     ],
     "status": "sourced",
-    "hours": "Luni–vineri 09:00–21:00"
+    "hours": "Luni–vineri 09:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://swisssmilegroup.ro/tarife/",
+    "services_directory": "https://swisssmilegroup.ro/tratamente-dentare/",
+    "site_service_links": {
+      "Urgențe stomatologice": "https://swisssmilegroup.ro/urgente-stomatologice/",
+      "Albire dentară": "https://swisssmilegroup.ro/albirea-dentara-cluj/",
+      "Endodonție": "https://swisssmilegroup.ro/endodontie/",
+      "Implantologie": "https://swisssmilegroup.ro/implant-dentar/",
+      "Ortodonție": "https://swisssmilegroup.ro/ortodontie/"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://swisssmilegroup.ro/contact/",
+      "services_directory": "https://swisssmilegroup.ro/contact/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "dentocalm-cluj-napoca",
@@ -523,7 +788,24 @@
       "Endodonție": "https://dentocalm.ro/en/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/",
       "Stomatologie copii": "https://dentocalm.ro/en/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/"
     },
-    "price_source": "https://dentocalm.ro/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/"
+    "price_source": "https://dentocalm.ro/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://dentocalm.ro/tarife-tratamente-stomatologice-preturi-clinica-dentara-dentocalm-cluj/",
+    "site_service_links": {
+      "Parodontologie": "https://dentocalm.ro/tratament-parodontoza-cluj-clinica-dentara-dentocalm",
+      "Implantologie": "https://dentocalm.ro/implanturi-dentare-cluj-clinica-stomatologica-dentocalm",
+      "Ortodonție": "https://dentocalm.ro/aparat-dentar-cluj-ortodontie-clinica-stomatologica-dentocalm",
+      "Endodonție": "https://dentocalm.ro/tratament-de-canal-cluj-endodontie-clinca-dentocalm",
+      "Stomatologie copii": "https://dentocalm.ro/stomatologie-pentru-copii-cluj-pedodontie-clinica-dentara-dentocalm",
+      "Protetică": "https://dentocalm.ro/protetica-dentara-coroane-fatete-dentare-cluj-clinica-dentocalm",
+      "Urgențe stomatologice": "https://dentocalm.ro/urgente-stomatologice-cluj-stomatologie-non-stop/",
+      "Albire dentară": "https://dentocalm.ro/estetica-albire-dinti-fatete-dentare-cluj-stomatologie-dentocalm/"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://dentocalm.ro/urgente-stomatologice-cluj-stomatologie-non-stop/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "dentis-smile-cliniq-cluj-napoca",
@@ -552,7 +834,23 @@
       "county": "Cluj",
       "date": "2026-03-31",
       "entity_source": "https://dentissmile.ro/politica-gdpr"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://dentissmile.ro/tratamente",
+    "site_price_link": "https://dentissmile.ro/",
+    "site_service_links": {
+      "Implantologie": "https://dentissmile.ro/implantologie",
+      "Ortodonție": "https://dentissmile.ro/ortodontie",
+      "Protetică": "https://dentissmile.ro/protetica-dentara",
+      "Parodontologie": "https://dentissmile.ro/parodontologie",
+      "Stomatologie copii": "https://dentissmile.ro/pedodontie"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentissmile.ro/contact",
+      "site_price_link": "https://dentissmile.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "aio-dental-clinic-cluj-napoca",
@@ -580,7 +878,16 @@
       "Endodonție": "https://aio-dental.com/preturi/",
       "Stomatologie copii": "https://aio-dental.com/preturi/"
     },
-    "price_source": "https://aio-dental.com/preturi/"
+    "price_source": "https://aio-dental.com/preturi/",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_service_links": {
+      "Endodonție": "https://aio-dental.com/preturi",
+      "Protetică": "https://aio-dental.com/preturi",
+      "Stomatologie copii": "https://aio-dental.com/preturi",
+      "Ortodonție": "https://aio-dental.com/preturi"
+    },
+    "county": "Cluj"
   },
   {
     "id": "platinum-dental-center-cluj-napoca",
@@ -600,7 +907,10 @@
     "service_sources": {
       "Chirurgie dentară": "https://platinumdentalcenter.ro/servicii/"
     },
-    "price_source": "https://platinumdentalcenter.ro/servicii/"
+    "price_source": "https://platinumdentalcenter.ro/servicii/",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "id-dental-house-cluj-napoca",
@@ -623,7 +933,10 @@
       "Tratament carii": "https://iddentalhouse.ro/tarife/",
       "Endodonție": "https://iddentalhouse.ro/tarife/"
     },
-    "price_source": "https://iddentalhouse.ro/tarife/"
+    "price_source": "https://iddentalhouse.ro/tarife/",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "dentetico-dental-esthetic-clinic-brasov-centrul-nou",
@@ -636,7 +949,10 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Brașov"
   },
   {
     "id": "mon-blanc-dental-brasov-astra-centrul-nou",
@@ -650,7 +966,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 10:00–18:00; sâmbătă 10:00–14:00"
+    "hours": "Luni–vineri 10:00–18:00; sâmbătă 10:00–14:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Brașov"
   },
   {
     "id": "esdent-carpatilor-brasov-astra",
@@ -663,7 +982,10 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Brașov"
   },
   {
     "id": "esdent-brasov-astra-calea-bucuresti",
@@ -677,7 +999,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–21:00"
+    "hours": "Luni–vineri 08:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Brașov"
   },
   {
     "id": "esdent-aurel-vlaicu-brasov",
@@ -691,7 +1016,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–21:00"
+    "hours": "Luni–vineri 08:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Brașov"
   },
   {
     "id": "dental-inn-brasov-garii-centrul-civic",
@@ -705,7 +1033,21 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–joi 09:00–20:00; vineri 09:00–18:00"
+    "hours": "Luni–joi 09:00–20:00; vineri 09:00–18:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://dentalinn.ro/tarife/",
+    "site_service_links": {
+      "Implantologie": "https://dentalinn.ro/implant-dentar/",
+      "Parodontologie": "https://dentalinn.ro/parodontologie/",
+      "Ortodonție": "https://dentalinn.ro/aparat-dentar-invizibil/",
+      "Stomatologie copii": "https://dentalinn.ro/stomatologie-copii/",
+      "Albire dentară": "https://dentalinn.ro/albire-dentara/"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://dentalinn.ro/contact/"
+    },
+    "county": "Brașov"
   },
   {
     "id": "dental-west-brasov-centrul-nou",
@@ -719,7 +1061,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–20:00"
+    "hours": "Luni–vineri 08:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Brașov"
   },
   {
     "id": "dental-west-astra-brasov",
@@ -733,7 +1078,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–20:00"
+    "hours": "Luni–vineri 08:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Brașov"
   },
   {
     "id": "dental-west-craiter-brasov",
@@ -747,7 +1095,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–20:00"
+    "hours": "Luni–vineri 08:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Brașov"
   },
   {
     "id": "doctor-vladau-studio-brasov-centrul-nou-afi",
@@ -761,7 +1112,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–20:00"
+    "hours": "Luni–vineri 08:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Brașov"
   },
   {
     "id": "ilies-dental-clinic-brasov-astra",
@@ -775,7 +1129,22 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–18:00"
+    "hours": "Luni–vineri 08:00–18:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://iliesdentalclinic.ro/servicii/",
+    "site_price_link": "https://iliesdentalclinic.ro/preturi/",
+    "site_service_links": {
+      "Implantologie": "https://iliesdentalclinic.ro/servicii/implant-dentar-brasov/",
+      "Protetică": "https://iliesdentalclinic.ro/servicii/protetica-dentara/",
+      "Chirurgie dentară": "https://iliesdentalclinic.ro/servicii/chirurgie-dentara/",
+      "Ortodonție": "https://iliesdentalclinic.ro/servicii/aparat-dentar/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://iliesdentalclinic.ro/contacte/",
+      "site_price_link": "https://iliesdentalclinic.ro/contacte/"
+    },
+    "county": "Brașov"
   },
   {
     "id": "deos-dental-stomatologie-laser-si-estetica-dentara-bucuresti-zona-universitate-sector-2",
@@ -789,7 +1158,10 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–21:00"
+    "hours": "Luni–vineri 08:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "București"
   },
   {
     "id": "dental-excellence-implant-dentar-si-stomatologie-digitala-bucuresti-sector-1",
@@ -803,7 +1175,16 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:00–21:00"
+    "hours": "Luni–vineri 08:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.dentalexcellence.ro/servicii-stomatologice/",
+    "site_price_link": "https://www.dentalexcellence.ro/preturi-stomatologie/",
+    "supplementary_sources": {
+      "services_directory": "https://www.dentalexcellence.ro/lp/",
+      "site_price_link": "https://www.dentalexcellence.ro/lp/"
+    },
+    "county": "București"
   },
   {
     "id": "crystal-dental-clinic-implant-dentar-si-stomatologie-digitala-bucuresti-piata-unirii-sector-3",
@@ -817,7 +1198,24 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 08:30–20:30; sâmbătă 08:30–14:30"
+    "hours": "Luni–vineri 08:30–20:30; sâmbătă 08:30–14:30",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://crystaldentalclinic.ro/tratamente/",
+    "site_service_links": {
+      "Stomatologie copii": "https://crystaldentalclinic.ro/tratamente/pedodontie/",
+      "Implantologie": "https://crystaldentalclinic.ro/tratamente/implantologie/",
+      "Parodontologie": "https://crystaldentalclinic.ro/tratamente/parodontologie/",
+      "Protetică": "https://crystaldentalclinic.ro/tratamente/protetica-dentara/",
+      "Endodonție": "https://crystaldentalclinic.ro/tratamente/endodontie/",
+      "Chirurgie dentară": "https://crystaldentalclinic.ro/tratamente/chirurgie-dentara/",
+      "Albire dentară": "https://crystaldentalclinic.ro/tratamente/estetica-dentara/albire-dentara/",
+      "Ortodonție": "https://crystaldentalclinic.ro/tratamente/ortodontie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://crystaldentalclinic.ro/contact/"
+    },
+    "county": "București"
   },
   {
     "id": "regina-maria-pallady",
@@ -831,7 +1229,10 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "București"
   },
   {
     "id": "regina-maria-arad",
@@ -845,7 +1246,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/arad-dental-clinics",
+    "hours": "Luni, marți și joi 12:00–20:00; miercuri și vineri 08:00–20:00",
+    "hours_source": "https://www.reginamaria.ro/dental/arad-dental-clinics",
+    "county": "Arad"
   },
   {
     "id": "regina-maria-pitesti",
@@ -859,7 +1266,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/pitesti-dental-clinics",
+    "hours": "Luni–vineri 09:00–21:00 (recepție)",
+    "hours_source": "https://www.reginamaria.ro/dental/pitesti-dental-clinics",
+    "county": "Argeș"
   },
   {
     "id": "regina-maria-craiova",
@@ -872,8 +1285,21 @@
     "source": "https://www.reginamaria.ro/dental/locatii",
     "source_type": "official",
     "checked": "2026-12-29",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Stomatologie copii",
+      "Radiologie dentară"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/craiova-dental-clinics",
+    "hours": "Luni–joi 09:00–21:00; vineri 09:00–19:00",
+    "hours_source": "https://www.reginamaria.ro/dental/craiova-dental-clinics",
+    "service_sources": {
+      "Stomatologie copii": "https://www.reginamaria.ro/dental/craiova-dental-clinics",
+      "Radiologie dentară": "https://www.reginamaria.ro/dental/craiova-dental-clinics"
+    },
+    "county": "Dolj"
   },
   {
     "id": "regina-maria-alba-iulia",
@@ -886,8 +1312,21 @@
     "source": "https://www.reginamaria.ro/dental/locatii",
     "source_type": "official",
     "checked": "2026-12-29",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Radiologie dentară",
+      "Stomatologie copii"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics",
+    "hours": "Luni–vineri 09:00–21:00 (recepție)",
+    "hours_source": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics",
+    "service_sources": {
+      "Radiologie dentară": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics",
+      "Stomatologie copii": "https://www.reginamaria.ro/dental/bucuresti-alba-iulia-dental-clinics"
+    },
+    "county": "București"
   },
   {
     "id": "regina-maria-cluj",
@@ -900,8 +1339,19 @@
     "source": "https://www.reginamaria.ro/dental/locatii",
     "source_type": "official",
     "checked": "2026-12-29",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Stomatologie copii"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/cluj-napoca-dental-hospital",
+    "hours": "Luni–vineri 09:00–21:00",
+    "hours_source": "https://www.reginamaria.ro/dental/cluj-napoca-dental-hospital",
+    "service_sources": {
+      "Stomatologie copii": "https://www.reginamaria.ro/dental/cluj-napoca-dental-hospital"
+    },
+    "county": "Cluj"
   },
   {
     "id": "regina-maria-galati",
@@ -915,7 +1365,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/galati-dental-clinics",
+    "hours": "Luni–vineri 09:00–21:00",
+    "hours_source": "https://www.reginamaria.ro/dental/galati-dental-clinics",
+    "county": "Galați"
   },
   {
     "id": "regina-maria-caramfil",
@@ -929,7 +1385,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/bucuresti-caramfil-dental-clinics",
+    "hours": "Luni–vineri 08:00–20:00 (recepție)",
+    "hours_source": "https://www.reginamaria.ro/dental/bucuresti-caramfil-dental-clinics",
+    "county": "București"
   },
   {
     "id": "regina-maria-rin",
@@ -943,7 +1405,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/bucuresti-rin-dental-clinics",
+    "hours": "Luni–vineri 09:00–21:00",
+    "hours_source": "https://www.reginamaria.ro/dental/bucuresti-rin-dental-clinics",
+    "county": "București"
   },
   {
     "id": "regina-maria-constanta",
@@ -957,7 +1425,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/constanta-dental-hospital",
+    "hours_note": "Programul publicat conține intervale suprapuse pentru vineri; confirmă telefonic.",
+    "hours_note_source": "https://www.reginamaria.ro/dental/constanta-dental-hospital",
+    "county": "Constanța"
   },
   {
     "id": "regina-maria-dental-clinics-brasov-brasov-centru-eroilor",
@@ -970,8 +1444,25 @@
     "source": "https://www.reginamaria.ro/dental/locatii",
     "source_type": "official",
     "checked": "2026-12-29",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Implantologie",
+      "Endodonție",
+      "Igienizare dentară",
+      "Protetică"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+    "hours": "Luni–vineri 08:00–20:00",
+    "hours_source": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+    "service_sources": {
+      "Implantologie": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+      "Endodonție": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+      "Igienizare dentară": "https://www.reginamaria.ro/dental/brasov-dental-clinics",
+      "Protetică": "https://www.reginamaria.ro/dental/brasov-dental-clinics"
+    },
+    "county": "Brașov"
   },
   {
     "id": "regina-maria-academia-spatiala",
@@ -987,7 +1478,16 @@
     "services": [
       "Stomatologie copii"
     ],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/bucuresti-academia-spatiala-dental-clinics",
+    "hours": "Luni–miercuri 14:00–20:00; joi 08:00–17:00; vineri 08:00–14:00",
+    "hours_source": "https://www.reginamaria.ro/dental/bucuresti-academia-spatiala-dental-clinics",
+    "service_sources": {
+      "Stomatologie copii": "https://www.reginamaria.ro/dental/bucuresti-academia-spatiala-dental-clinics"
+    },
+    "county": "București"
   },
   {
     "id": "regina-maria-ploiesti",
@@ -1001,7 +1501,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/ploiesti-dental-clinics",
+    "hours": "Luni–vineri 09:00–21:00",
+    "hours_source": "https://www.reginamaria.ro/dental/ploiesti-dental-clinics",
+    "county": "Prahova"
   },
   {
     "id": "regina-maria-sibiu",
@@ -1015,7 +1521,13 @@
     "source_type": "official",
     "checked": "2026-12-29",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/sibiu-dental-clinics",
+    "hours": "Luni–vineri 08:30–20:30 (recepție)",
+    "hours_source": "https://www.reginamaria.ro/dental/sibiu-dental-clinics",
+    "county": "Sibiu"
   },
   {
     "id": "regina-maria-iasi",
@@ -1028,8 +1540,21 @@
     "source": "https://www.reginamaria.ro/dental/locatii",
     "source_type": "official",
     "checked": "2026-12-29",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Stomatologie copii",
+      "Radiologie dentară"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "booking_source": "https://www.reginamaria.ro/dental/iasi-dental-clinics",
+    "hours": "Luni și joi 13:00–21:00; marți, miercuri, vineri 09:00–17:00",
+    "hours_source": "https://www.reginamaria.ro/dental/iasi-dental-clinics",
+    "service_sources": {
+      "Stomatologie copii": "https://www.reginamaria.ro/dental/iasi-dental-clinics",
+      "Radiologie dentară": "https://www.reginamaria.ro/dental/iasi-dental-clinics"
+    },
+    "county": "Iași"
   },
   {
     "id": "family-dental-care-cluj",
@@ -1043,7 +1568,24 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 09:00–21:00"
+    "hours": "Luni–vineri 09:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://familydentalcareclinic.ro/tratamente/",
+    "site_price_link": "https://familydentalcareclinic.ro/tarife/",
+    "site_service_links": {
+      "Implantologie": "https://familydentalcareclinic.ro/implantologie-dentara/",
+      "Endodonție": "https://familydentalcareclinic.ro/endodontie/",
+      "Ortodonție": "https://familydentalcareclinic.ro/ortodontie/",
+      "Protetică": "https://familydentalcareclinic.ro/protetica/",
+      "Stomatologie copii": "https://familydentalcareclinic.ro/pedodontie/",
+      "Parodontologie": "https://familydentalcareclinic.ro/parodontologie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://familydentalcareclinic.ro/contact/",
+      "site_price_link": "https://familydentalcareclinic.ro/contact/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "alexadent-cluj-napoca",
@@ -1064,7 +1606,10 @@
     "service_sources": {
       "Urgențe stomatologice": "https://alexadent.ro/contact/",
       "Endodonție": "https://alexadent.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "petra-smiles-cluj",
@@ -1078,7 +1623,14 @@
     "checked": "2026-12-29",
     "services": [],
     "status": "sourced",
-    "hours": "Luni–vineri 09:00–21:00"
+    "hours": "Luni–vineri 09:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "contact@petrasmiles.ro",
+    "contact_source": "https://petrasmiles.ro/contact/",
+    "booking_source": "https://petrasmiles.ro/contact/",
+    "services_directory": "https://petrasmiles.ro/servicii-stomatologice/dentist-cluj-napoca/",
+    "county": "Cluj"
   },
   {
     "id": "anadent-cluj-napoca",
@@ -1093,7 +1645,22 @@
     "services": [],
     "status": "sourced",
     "hours": "Luni–vineri 08:00–20:00; sâmbătă 09:00–12:00",
-    "price_source": "https://ana-dent.ro/tarife-servicii-stomatologice/"
+    "price_source": "https://ana-dent.ro/tarife-servicii-stomatologice/",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "geo": {
+      "lat": 46.774953,
+      "lon": 23.595421,
+      "source": "https://ana-dent.ro/contact/"
+    },
+    "site_price_link": "https://ana-dent.ro/tarife-servicii-stomatologice/",
+    "supplementary_sources": {
+      "site_price_link": "https://ana-dent.ro/contact/"
+    },
+    "email": "contact@ana-dent.ro",
+    "contact_source": "https://ana-dent.ro/contact/",
+    "booking_source": "https://ana-dent.ro/contact/",
+    "county": "Cluj"
   },
   {
     "id": "anadent-kids-cluj",
@@ -1113,7 +1680,22 @@
     "service_sources": {
       "Stomatologie copii": "https://ana-dent.ro/contact/"
     },
-    "price_source": "https://ana-dent.ro/tarife-servicii-stomatologice/"
+    "price_source": "https://ana-dent.ro/tarife-servicii-stomatologice/",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "geo": {
+      "lat": 46.7749829,
+      "lon": 23.58952,
+      "source": "https://ana-dent.ro/contact/"
+    },
+    "site_price_link": "https://ana-dent.ro/tarife-servicii-stomatologice/",
+    "supplementary_sources": {
+      "site_price_link": "https://ana-dent.ro/contact/"
+    },
+    "email": "contact@ana-dent.ro",
+    "contact_source": "https://ana-dent.ro/contact/",
+    "booking_source": "https://ana-dent.ro/contact/",
+    "county": "Cluj"
   },
   {
     "id": "dentosan-med-cluj",
@@ -1139,7 +1721,10 @@
       "Ortodonție": "https://dentosanmed.ro/",
       "Albire dentară": "https://dentosanmed.ro/"
     },
-    "emergency_phone": "0733 974 497"
+    "emergency_phone": "0733 974 497",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "dentalcare-sirbu-cluj",
@@ -1158,7 +1743,26 @@
     "hours": "Program anunțat din 4 ianuarie 2027: luni și miercuri 12:00–20:30; marți, joi, vineri și sâmbătă 10:00–18:30. Confirmă programul actual.",
     "service_sources": {
       "Urgențe stomatologice": "https://www.dentalcaresirbu.ro/contact"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.dentalcaresirbu.ro/tratamente",
+    "site_price_link": "https://www.dentalcaresirbu.ro/tarife",
+    "site_service_links": {
+      "Stomatologie copii": "https://www.dentalcaresirbu.ro/tratamente/stomatologie-copii-cluj",
+      "Implantologie": "https://www.dentalcaresirbu.ro/implant-dentar-cluj",
+      "Chirurgie dentară": "https://www.dentalcaresirbu.ro/chirurgie-dentara-cluj",
+      "Ortodonție": "https://www.dentalcaresirbu.ro/ortodontie-cluj",
+      "Endodonție": "https://www.dentalcaresirbu.ro/tratamente/endodontie-cluj",
+      "Urgențe stomatologice": "https://www.dentalcaresirbu.ro/tratamente/urgente-stomatologice-cluj",
+      "Protetică": "https://www.dentalcaresirbu.ro/tratamente/protetica-dentara-cluj",
+      "Tratament carii": "https://www.dentalcaresirbu.ro/tratamente/obturatie-dentara-cluj"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.dentalcaresirbu.ro/contact",
+      "site_price_link": "https://www.dentalcaresirbu.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "onda-dental-cluj-napoca",
@@ -1181,7 +1785,24 @@
       "Stomatologie copii": "https://ondadental.ro/"
     },
     "emergency_phone": "0743 028 778",
-    "price_source": "https://ondadental.ro/preturi/"
+    "price_source": "https://ondadental.ro/preturi/",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://ondadental.ro/toate-serviciile/",
+    "site_price_link": "https://ondadental.ro/preturi/",
+    "site_service_links": {
+      "Implantologie": "https://ondadental.ro/implanturi-dentare/",
+      "Ortodonție": "https://ondadental.ro/aparate-dentare/",
+      "Tratament carii": "https://ondadental.ro/tratament-carii/",
+      "Parodontologie": "https://ondadental.ro/parodontologie-afectiuni-gingivale/",
+      "Stomatologie copii": "https://ondadental.ro/stomatologie-copii/",
+      "Urgențe stomatologice": "https://ondadental.ro/urgente-stomatologice/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://ondadental.ro/programare/",
+      "site_price_link": "https://ondadental.ro/programare/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "empire-dental-cluj-napoca",
@@ -1202,7 +1823,10 @@
     "service_sources": {
       "Implantologie": "https://empiredental.ro/en/rezerva-online/",
       "Radiologie dentară": "https://empiredental.ro/en/rezerva-online/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "refresh-dent-cluj-napoca",
@@ -1228,7 +1852,10 @@
       "Tratament carii": "https://refreshdent.ro/",
       "Endodonție": "https://refreshdent.ro/"
     },
-    "emergency_phone": "0743 933 219"
+    "emergency_phone": "0743 933 219",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "the-dentist-cluj-napoca",
@@ -1245,7 +1872,24 @@
     "hours": "Luni–joi 08:00–20:00; vineri 08:00–14:00",
     "price_source": "https://thedentist-cluj.ro/preturi/",
     "hours_note": "Conform anunțului clinicii: închis între 24 decembrie 2026 și 10 ianuarie 2027; revenire anunțată la 11 ianuarie.",
-    "hours_note_source": "https://thedentist-cluj.ro/preturi/"
+    "hours_note_source": "https://thedentist-cluj.ro/preturi/",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "geo": {
+      "lat": 46.775669,
+      "lon": 23.603675,
+      "source": "https://thedentist-cluj.ro/"
+    },
+    "site_price_link": "https://thedentist-cluj.ro/preturi/",
+    "site_service_links": {
+      "Implantologie": "https://thedentist-cluj.ro/implantologie/",
+      "Albire dentară": "https://thedentist-cluj.ro/albire-dentara/",
+      "Ortodonție": "https://thedentist-cluj.ro/ortodontie/"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://thedentist-cluj.ro/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "megadent-cluj-izlazului",
@@ -1264,7 +1908,20 @@
     "hours": "Luni–vineri 09:00–20:00; sâmbătă cu programare",
     "service_sources": {
       "Implantologie": "https://clinica.megadentcluj.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://megadentcluj.ro/lista-preturi-stomatologie",
+    "site_service_links": {
+      "Implantologie": "https://megadentcluj.ro/servicii/implant-dentar",
+      "Ortodonție": "https://megadentcluj.ro/servicii/ortodontie",
+      "Endodonție": "https://megadentcluj.ro/servicii/endodontie",
+      "Stomatologie copii": "https://megadentcluj.ro/servicii/stomatologie-copii"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://megadentcluj.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "megadent-cluj-primaverii",
@@ -1283,7 +1940,25 @@
     "hours": "Luni–vineri 09:00–20:00; sâmbătă cu programare",
     "service_sources": {
       "Implantologie": "https://clinica.megadentcluj.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "geo": {
+      "lat": 46.7548851,
+      "lon": 23.5567789,
+      "source": "https://megadentcluj.ro/contact"
+    },
+    "site_price_link": "https://megadentcluj.ro/lista-preturi-stomatologie",
+    "site_service_links": {
+      "Implantologie": "https://megadentcluj.ro/servicii/implant-dentar",
+      "Ortodonție": "https://megadentcluj.ro/servicii/ortodontie",
+      "Endodonție": "https://megadentcluj.ro/servicii/endodontie",
+      "Stomatologie copii": "https://megadentcluj.ro/servicii/stomatologie-copii"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://megadentcluj.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "dr-andrei-stan-implant-dentar-cluj-dinti-ficsi-in-24-ore",
@@ -1302,7 +1977,22 @@
     "hours": "Luni–vineri 08:00–16:00, numai cu programare",
     "service_sources": {
       "Implantologie": "https://drandreistan.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "geo": {
+      "lat": 46.7583316,
+      "lon": 23.5934776,
+      "source": "https://drandreistan.ro/contact"
+    },
+    "site_price_link": "https://drandreistan.ro/preturi",
+    "site_service_links": {
+      "Implantologie": "https://drandreistan.ro/implant-dentar"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://drandreistan.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "alverna-dental-studio-cluj",
@@ -1323,7 +2013,28 @@
     "service_sources": {
       "Implantologie": "https://alvernadental.com/",
       "Chirurgie dentară": "https://alvernadental.com/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://alvernadental.com/servicii/",
+    "site_price_link": "https://alvernadental.com/tarife/",
+    "site_service_links": {
+      "Ortodonție": "https://alvernadental.com/servicii/aparat-dentar/",
+      "Stomatologie copii": "https://alvernadental.com/servicii/stomatologie-copii/",
+      "Chirurgie dentară": "https://alvernadental.com/servicii/chirurgie-dentara/",
+      "Endodonție": "https://alvernadental.com/servicii/endodontie/",
+      "Implantologie": "https://alvernadental.com/servicii/implant-dentar/",
+      "Protetică": "https://alvernadental.com/servicii/protetica/",
+      "Urgențe stomatologice": "https://alvernadental.com/servicii/urgente-stomatologice/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://alvernadental.com/",
+      "site_price_link": "https://alvernadental.com/"
+    },
+    "email": "contact@alvernadental.com",
+    "contact_source": "https://alvernadental.com/contact/",
+    "booking_source": "https://alvernadental.com/contact/",
+    "county": "Cluj"
   },
   {
     "id": "stomestet-cluj",
@@ -1342,7 +2053,10 @@
     "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–14:00, programări și urgențe",
     "service_sources": {
       "Urgențe stomatologice": "https://stomestet.ro/contact/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "angelescu-dental-clinic-cluj",
@@ -1361,7 +2075,28 @@
     "service_sources": {
       "Urgențe stomatologice": "https://www.angelescudentalclinic.ro/contact"
     },
-    "emergency_phone": "0746 229 968"
+    "emergency_phone": "0746 229 968",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni 09:00–18:00; Marți 09:00–19:00; Miercuri 12:00–20:00; Joi 09:00–16:00; Vineri 09:00–15:00",
+    "hours_source": "https://www.angelescudentalclinic.ro/contact",
+    "geo": {
+      "lat": 46.7550193,
+      "lon": 23.5838685,
+      "source": "https://www.angelescudentalclinic.ro/contact"
+    },
+    "site_price_link": "https://www.angelescudentalclinic.ro/tarife",
+    "site_service_links": {
+      "Ortodonție": "https://www.angelescudentalclinic.ro/tratamente/ortodontie-cluj",
+      "Implantologie": "https://www.angelescudentalclinic.ro/tratamente/implant-dentar-cluj",
+      "Protetică": "https://www.angelescudentalclinic.ro/tratamente/proteza-dentara-cluj",
+      "Stomatologie copii": "https://www.angelescudentalclinic.ro/tratamente/stomatologie-copii-cluj",
+      "Albire dentară": "https://www.angelescudentalclinic.ro/tratamente/albire-dentara-cluj"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://www.angelescudentalclinic.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "smile-central-cluj-napoca",
@@ -1381,7 +2116,10 @@
     "service_sources": {
       "Protetică": "https://smilecentral.ro/doctor/dr-mihai-vidican/"
     },
-    "price_source": "https://smilecentral.ro/tarife-smile-central/"
+    "price_source": "https://smilecentral.ro/tarife-smile-central/",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "dentaljoy-cluj-napoca",
@@ -1416,7 +2154,13 @@
       "Parodontologie": "https://dentaljoy.ro/",
       "Urgențe stomatologice": "https://dentaljoy.ro/",
       "Albire dentară": "https://dentaljoy.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@dentaljoy.ro",
+    "contact_source": "https://dentaljoy.ro/book-appointment/",
+    "booking_source": "https://dentaljoy.ro/book-appointment/",
+    "county": "Cluj"
   },
   {
     "id": "smile-dental-clinic-zorilor-cluj",
@@ -1435,7 +2179,23 @@
     "service_sources": {
       "Urgențe stomatologice": "https://www.smiledentalclinic.ro/contact-clinica-dentara-cluj-stomatologie-dental-clinic/"
     },
-    "emergency_phone": "0730 952 884"
+    "emergency_phone": "0730 952 884",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.smiledentalclinic.ro/tratamente-dentare-stomatologie-cluj/",
+    "site_price_link": "https://www.smiledentalclinic.ro/tarife-tratamente-dentare-pret-stomatologie-cluj/",
+    "site_service_links": {
+      "Implantologie": "https://www.smiledentalclinic.ro/implant-dentar-cluj-clinica-implantologie-cluj-napoca/",
+      "Protetică": "https://www.smiledentalclinic.ro/protetica-dentara-coroane-dentare-cluj/",
+      "Chirurgie dentară": "https://www.smiledentalclinic.ro/chirurgie-orala-cluj-clinica-stomatologie/",
+      "Endodonție": "https://www.smiledentalclinic.ro/tratament-endodontic-cluj-endodontie/",
+      "Ortodonție": "https://www.smiledentalclinic.ro/tratamente-dentare-stomatologie-cluj/ortodontie-cluj-aparat-dentar-cluj/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.smiledentalclinic.ro/contact-clinica-dentara-cluj-stomatologie-dental-clinic/",
+      "site_price_link": "https://www.smiledentalclinic.ro/contact-clinica-dentara-cluj-stomatologie-dental-clinic/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "crinadent-cluj",
@@ -1469,7 +2229,10 @@
       "Chirurgie dentară": "https://crinadent.ro/",
       "Urgențe stomatologice": "https://crinadent.ro/"
     },
-    "emergency_phone": "0740 224 935"
+    "emergency_phone": "0740 224 935",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "stomatologie-cluj-motilor",
@@ -1490,7 +2253,25 @@
     "service_sources": {
       "Urgențe stomatologice": "https://stomatologiecluj.com/contact/",
       "Implantologie": "https://stomatologiecluj.com/contact/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://stomatologiecluj.com/",
+    "site_price_link": "https://stomatologiecluj.com/tarife/",
+    "site_service_links": {
+      "Urgențe stomatologice": "https://stomatologiecluj.com/urgente-stomatologice/",
+      "Albire dentară": "https://stomatologiecluj.com/albire-dentara/",
+      "Endodonție": "https://stomatologiecluj.com/endodontie/",
+      "Ortodonție": "https://stomatologiecluj.com/ortodontie/",
+      "Igienizare dentară": "https://stomatologiecluj.com/detartraj/",
+      "Tratament carii": "https://stomatologiecluj.com/tratament-carii/",
+      "Implantologie": "https://stomatologiecluj.com/implant-dentar-cluj/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://stomatologiecluj.com/contact/",
+      "site_price_link": "https://stomatologiecluj.com/contact/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "dentoscop-cluj",
@@ -1516,7 +2297,10 @@
       "Tratament carii": "https://www.dentoscop.ro/servicii",
       "Albire dentară": "https://www.dentoscop.ro/servicii"
     },
-    "price_source": "https://www.dentoscop.ro/servicii"
+    "price_source": "https://www.dentoscop.ro/servicii",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "county": "Cluj"
   },
   {
     "id": "alb-studio-cluj",
@@ -1537,7 +2321,10 @@
     "service_sources": {
       "Ortodonție": "https://www.albstudio.ro/",
       "Stomatologie copii": "https://www.albstudio.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "stadent-cluj-napoca",
@@ -1568,7 +2355,10 @@
       "Ortodonție": "https://stadent.ro/",
       "Igienizare dentară": "https://stadent.ro/",
       "Tratament carii": "https://stadent.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "arteeth-cluj",
@@ -1588,7 +2378,14 @@
     "service_sources": {
       "Urgențe stomatologice": "https://arteethcluj.ro/contact"
     },
-    "emergency_phone": "0773 988 959"
+    "emergency_phone": "0773 988 959",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://arteethcluj.ro/servicii.html",
+    "supplementary_sources": {
+      "services_directory": "https://arteethcluj.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "prodent-cluj-napoca",
@@ -1606,7 +2403,30 @@
       "Urgențe stomatologice"
     ],
     "status": "sourced",
-    "hours": "L–V 09:00–20:00; în weekend, urgențe la programare; confirmă telefonic"
+    "hours": "L–V 09:00–20:00; în weekend, urgențe la programare; confirmă telefonic",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "geo": {
+      "lat": 46.7547403,
+      "lon": 23.6065313,
+      "source": "https://prodent.clinic/contact"
+    },
+    "site_price_link": "https://prodent.clinic/preturi",
+    "services_directory": "https://prodent.clinic/",
+    "site_service_links": {
+      "Igienizare dentară": "https://prodent.clinic/igienizare-dentara-cluj",
+      "Albire dentară": "https://prodent.clinic/albire-dentara-cluj",
+      "Implantologie": "https://prodent.clinic/implant-dentar-cluj",
+      "Ortodonție": "https://prodent.clinic/aparat-dentar-cluj",
+      "Stomatologie copii": "https://prodent.clinic/stomatologie-copii-cluj",
+      "Endodonție": "https://prodent.clinic/tratament-canal-cluj",
+      "Urgențe stomatologice": "https://prodent.clinic/urgente-stomatologice-cluj"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://prodent.clinic/contact",
+      "services_directory": "https://prodent.clinic/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "exq-clinic-cluj-napoca",
@@ -1620,7 +2440,19 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 09:00–20:00"
+    "hours": "L–V 09:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "geo": {
+      "lat": 46.7532,
+      "lon": 23.5646,
+      "source": "https://exqclinic.ro/contact"
+    },
+    "site_price_link": "https://exqclinic.ro/preturi",
+    "supplementary_sources": {
+      "site_price_link": "https://exqclinic.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "md-clinic-cluj-napoca",
@@ -1653,7 +2485,21 @@
       "Parodontologie": "https://mdclinic.ro/servicii/",
       "Radiologie dentară": "https://mdclinic.ro/servicii/",
       "Stomatologie copii": "https://mdclinic.ro/servicii/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://mdclinic.ro/servicii/",
+    "site_price_link": "https://mdclinic.ro/tarife/",
+    "site_service_links": {
+      "Chirurgie dentară": "https://mdclinic.ro/chirurgie-orala-cluj/",
+      "Endodonție": "https://mdclinic.ro/endodontie-cluj-tratamentul-dintilor-si-tratamentul-de-canal/",
+      "Radiologie dentară": "https://mdclinic.ro/radiologie-dentara-digitala-cluj-radiografii-panoramice-mari-mici/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://mdclinic.ro/contact/",
+      "site_price_link": "https://mdclinic.ro/contact/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "medicalcor-cluj-napoca",
@@ -1674,7 +2520,14 @@
     "service_sources": {
       "Implantologie": "https://medicalcor.ro/",
       "Protetică": "https://medicalcor.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://medicalcor.ro/preturi/",
+    "supplementary_sources": {
+      "site_price_link": "https://medicalcor.ro/contact/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "dentelo-clinic-cluj-napoca",
@@ -1688,7 +2541,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 08:30–20:30; S–D închis"
+    "hours": "L–V 08:30–20:30; S–D închis",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "bradenta-dental-art-cluj-napoca",
@@ -1713,7 +2569,10 @@
       "Protetică": "https://bradenta.ro/",
       "Albire dentară": "https://bradenta.ro/",
       "Igienizare dentară": "https://bradenta.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "dental-chic-cluj-napoca",
@@ -1733,7 +2592,34 @@
     "service_sources": {
       "Implantologie": "https://dentalchic.ro/",
       "Protetică": "https://dentalchic.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi 09:00–20:00; Vineri 09:00–18:30",
+    "hours_source": "https://dentalchic.ro/stomatologie-cluj-clinica-dentara-tratamente-dentare/contact-clinica-dentara-cluj/",
+    "geo": {
+      "lat": 46.767221,
+      "lon": 23.619121,
+      "source": "https://dentalchic.ro/stomatologie-cluj-clinica-dentara-tratamente-dentare/contact-clinica-dentara-cluj/"
+    },
+    "services_directory": "https://dentalchic.ro/tratamente-dentare-cluj-napoca/",
+    "site_price_link": "https://dentalchic.ro/tarife-stomatologie-adulti-cluj-napoca/",
+    "booking_source": "https://dentalchic.ro/programeaza-te/",
+    "site_service_links": {
+      "Implantologie": "https://dentalchic.ro/implant-dentar-cluj-clinica-implantologie/",
+      "Albire dentară": "https://dentalchic.ro/estetica-dentara-cluj-napoca/albire-dentara-cluj-napoca/",
+      "Chirurgie dentară": "https://dentalchic.ro/tratamente-dentare-cluj-napoca/chirurgie-dentara-cluj-napoca/",
+      "Ortodonție": "https://dentalchic.ro/tratamente-dentare-cluj-napoca/aparat-dentar-cluj-ortodontie-cluj/",
+      "Protetică": "https://dentalchic.ro/proteze-dentare-cluj-napoca/",
+      "Tratament carii": "https://dentalchic.ro/tratamente-dentare-cluj-napoca/tratament-carii-dentare-cluj-napoca/",
+      "Radiologie dentară": "https://dentalchic.ro/radiologie-dentara-cluj-napoca/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentalchic.ro/stomatologie-cluj-clinica-dentara-tratamente-dentare/contact-clinica-dentara-cluj/",
+      "site_price_link": "https://dentalchic.ro/stomatologie-cluj-clinica-dentara-tratamente-dentare/contact-clinica-dentara-cluj/",
+      "booking_source": "https://dentalchic.ro/stomatologie-cluj-clinica-dentara-tratamente-dentare/contact-clinica-dentara-cluj/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "dent-for-life-cluj-napoca",
@@ -1748,7 +2634,23 @@
     "services": [],
     "status": "sourced",
     "hours": "L 10:00–20:00; Ma 12:00–20:00; Mi–V 09:00–17:00",
-    "price_source": "https://www.dentforlife.ro/prices.html"
+    "price_source": "https://www.dentforlife.ro/prices.html",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://dentforlife.ro/prices.html",
+    "site_service_links": {
+      "Urgențe stomatologice": "https://dentforlife.ro/urgente.html",
+      "Parodontologie": "https://dentforlife.ro/periodontology.html",
+      "Implantologie": "https://dentforlife.ro/implantology.html",
+      "Ortodonție": "https://dentforlife.ro/orthodontics.html",
+      "Endodonție": "https://dentforlife.ro/endodontics1.html",
+      "Stomatologie copii": "https://dentforlife.ro/pedodontie.html",
+      "Radiologie dentară": "https://dentforlife.ro/radiology.html"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://dentforlife.ro/contact.html"
+    },
+    "county": "Cluj"
   },
   {
     "id": "clinica-arcada-cluj-napoca",
@@ -1770,7 +2672,10 @@
       "Ortodonție": "https://www.arcadaclinic.org/about",
       "Chirurgie dentară": "https://www.arcadaclinic.org/about"
     },
-    "price_source": "https://www.arcadaclinic.org/tarife"
+    "price_source": "https://www.arcadaclinic.org/tarife",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "msmile-orto-cluj-napoca",
@@ -1789,7 +2694,10 @@
     "hours": "L–V 09:00–20:00",
     "service_sources": {
       "Ortodonție": "https://msmileorto.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "dent-complet-zorilor-cluj-napoca",
@@ -1812,7 +2720,10 @@
       "Implantologie": "https://dentcomplet.ro/",
       "Chirurgie dentară": "https://dentcomplet.ro/",
       "Endodonție": "https://dentcomplet.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "dent-complet-marasti-cluj-napoca",
@@ -1835,7 +2746,10 @@
       "Implantologie": "https://dentcomplet.ro/",
       "Chirurgie dentară": "https://dentcomplet.ro/",
       "Endodonție": "https://dentcomplet.ro/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "magic-smile-cluj-cluj-napoca",
@@ -1849,7 +2763,27 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 10:00–20:00; S 10:00–14:00"
+    "hours": "L–V 10:00–20:00; S 10:00–14:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "geo": {
+      "lat": 46.777406,
+      "lon": 23.637474,
+      "source": "https://magicsmile-cluj.ro/"
+    },
+    "services_directory": "https://magicsmile-cluj.ro/index.php/tratamente/",
+    "site_price_link": "https://magicsmile-cluj.ro/index.php/elementor-1322/",
+    "site_service_links": {
+      "Implantologie": "https://magicsmile-cluj.ro/index.php/implantologie-2/",
+      "Endodonție": "https://magicsmile-cluj.ro/index.php/edodontie/",
+      "Protetică": "https://magicsmile-cluj.ro/index.php/protetica/",
+      "Ortodonție": "https://magicsmile-cluj.ro/index.php/ortodontie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://magicsmile-cluj.ro/",
+      "site_price_link": "https://magicsmile-cluj.ro/"
+    },
+    "county": "Cluj"
   },
   {
     "id": "clinica-implantfix-cluj-napoca",
@@ -1862,7 +2796,10 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Cluj"
   },
   {
     "id": "mb-dental-cluj-napoca",
@@ -1884,7 +2821,10 @@
       "Endodonție"
     ],
     "status": "sourced",
-    "hours": "L–V 10:00–19:00"
+    "hours": "L–V 10:00–19:00",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "oral-design-clinic-cluj-napoca",
@@ -1898,7 +2838,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L, J 12:00–20:00; Ma, Mi, V 09:00–17:30; S–D închis"
+    "hours": "L, J 12:00–20:00; Ma, Mi, V 09:00–17:30; S–D închis",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "perfect-dental-clinic-cluj-napoca",
@@ -1916,7 +2859,22 @@
       "Endodonție",
       "Stomatologie copii"
     ],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://perfectdental.ro/servicii",
+    "site_price_link": "https://perfectdental.ro/tarife",
+    "site_service_links": {
+      "Protetică": "https://perfectdental.ro/protetica-dentara",
+      "Endodonție": "https://perfectdental.ro/endodontie",
+      "Stomatologie copii": "https://perfectdental.ro/pedodontie",
+      "Ortodonție": "https://perfectdental.ro/ortodontia"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://perfectdental.ro/contact",
+      "site_price_link": "https://perfectdental.ro/contact"
+    },
+    "county": "Cluj"
   },
   {
     "id": "prisma-dental-cluj-napoca",
@@ -1930,7 +2888,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L 15:00–19:00; Ma, J 09:00–13:00 și 15:00–19:00; Mi 10:00–13:00 și 15:00–19:00; V 09:00–14:00; S–D închis"
+    "hours": "L 15:00–19:00; Ma, J 09:00–13:00 și 15:00–19:00; Mi 10:00–13:00 și 15:00–19:00; V 09:00–14:00; S–D închis",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Cluj"
   },
   {
     "id": "diadent-petru-rares-iasi",
@@ -1944,7 +2905,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 08:00–20:00"
+    "hours": "L–V 08:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Iași"
   },
   {
     "id": "diadent-cerna-iasi",
@@ -1958,7 +2922,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 08:00–20:00"
+    "hours": "L–V 08:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Iași"
   },
   {
     "id": "daniel-dental-iasi",
@@ -1972,7 +2939,16 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 09:00–19:00"
+    "hours": "L–V 09:00–19:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://daniel-dental.ro/servicii/",
+    "site_price_link": "https://daniel-dental.ro/preturi/",
+    "supplementary_sources": {
+      "services_directory": "https://daniel-dental.ro/contact/",
+      "site_price_link": "https://daniel-dental.ro/contact/"
+    },
+    "county": "Iași"
   },
   {
     "id": "artem-dental-iasi",
@@ -1986,7 +2962,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 10:00–18:00"
+    "hours": "L–V 10:00–18:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "county": "Iași"
   },
   {
     "id": "tia-dent-iasi",
@@ -2000,7 +2979,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 09:00–19:00; S–D închis"
+    "hours": "L–V 09:00–19:00; S–D închis",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Iași"
   },
   {
     "id": "clinica-rugina-timisoara",
@@ -2018,7 +3000,10 @@
     "status": "sourced",
     "service_sources": {
       "Implantologie": "https://www.clinicarugina.ro/implant-dentar-timisoara/"
-    }
+    },
+    "review_date": "2026-12-31",
+    "review_status": "unavailable",
+    "county": "Timiș"
   },
   {
     "id": "smile-vision-timisoara",
@@ -2032,7 +3017,13 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 09:00–20:00"
+    "hours": "L–V 09:00–20:00",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "office@smilevision.ro",
+    "contact_source": "https://smilevision.ro/contact/",
+    "booking_source": "https://smilevision.ro/contact/",
+    "county": "Timiș"
   },
   {
     "id": "estetical-dentis-dr-vesa-oradea",
@@ -2046,7 +3037,10 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L, Mi, V 08:00–16:00; Ma, J 13:00–21:00"
+    "hours": "L, Mi, V 08:00–16:00; Ma, J 13:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible",
+    "county": "Bihor"
   },
   {
     "id": "alegra-dental-office-oradea",
@@ -2060,7 +3054,18 @@
     "checked": "2026-12-30",
     "services": [],
     "status": "sourced",
-    "hours": "L–V 09:00–21:00"
+    "hours": "L–V 09:00–21:00",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://alegra-dental.ro/servicii-stomatologice/",
+    "site_service_links": {
+      "Implantologie": "https://alegra-dental.ro/servicii-stomatologice/implant-dentar/",
+      "Protetică": "https://alegra-dental.ro/servicii-stomatologice/proteze-dentare/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://alegra-dental.ro/contact/"
+    },
+    "county": "Bihor"
   },
   {
     "name": "YDS Aesthetic",
@@ -2074,7 +3079,17 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.ydsaesthetic.ro/tratamente",
+    "site_price_link": "https://www.ydsaesthetic.ro/preturi",
+    "booking_source": "https://www.ydsaesthetic.ro/contact.php",
+    "supplementary_sources": {
+      "services_directory": "https://www.ydsaesthetic.ro/contact",
+      "site_price_link": "https://www.ydsaesthetic.ro/contact",
+      "booking_source": "https://www.ydsaesthetic.ro/contact"
+    }
   },
   {
     "name": "SYS Dental",
@@ -2088,7 +3103,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Clinica Stomatologică Dentastic",
@@ -2102,7 +3119,19 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 08:00–20:00",
+    "hours_source": "https://www.dentastic.ro/",
+    "geo": {
+      "lat": 47.7423,
+      "lon": 26.6575,
+      "source": "https://www.dentastic.ro/"
+    },
+    "site_service_links": {
+      "Protetică": "https://www.dentastic.ro/implant-dentar"
+    }
   },
   {
     "name": "Dental Alex – Prunului",
@@ -2118,7 +3147,22 @@
     "services": [],
     "status": "sourced",
     "hours_note": "Site-ul clinicii anunță lucrări de reamenajare la această locație; confirmă disponibilitatea înainte de deplasare.",
-    "hours_note_source": "https://www.dentalalex.ro/despre-noi/clinici"
+    "hours_note_source": "https://www.dentalalex.ro/despre-noi/clinici",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.dentalalex.ro/tratamente/servicii",
+    "booking_source": "https://www.dentalalex.ro/programare-rapida",
+    "site_service_links": {
+      "Chirurgie dentară": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Ortodonție": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Protetică": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Endodonție": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Parodontologie": "https://www.dentalalex.ro/despre-noi/clinici"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.dentalalex.ro/despre-noi/clinici",
+      "booking_source": "https://www.dentalalex.ro/despre-noi/clinici"
+    }
   },
   {
     "name": "Dentrix",
@@ -2132,7 +3176,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Barbu Dental Clinic",
@@ -2146,7 +3192,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Ciso Medical",
@@ -2160,7 +3208,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Clinica Dentara Militari",
@@ -2174,7 +3224,27 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://www.clinicadentaramilitari.ro/servicii/",
+    "site_service_links": {
+      "Implantologie": "https://www.clinicadentaramilitari.ro/chirurgie-si-implantologie/",
+      "Ortodonție": "https://www.clinicadentaramilitari.ro/ortodontie/",
+      "Endodonție": "https://www.clinicadentaramilitari.ro/endodontie/",
+      "Protetică": "https://www.clinicadentaramilitari.ro/protetica/",
+      "Stomatologie copii": "https://www.clinicadentaramilitari.ro/pedodontie/",
+      "Parodontologie": "https://www.clinicadentaramilitari.ro/parodontologie/",
+      "Tratament carii": "https://www.clinicadentaramilitari.ro/odontologie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.clinicadentaramilitari.ro/contact/"
+    },
+    "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+    "hours_source": "https://www.clinicadentaramilitari.ro/contact/",
+    "contact_source": "https://www.clinicadentaramilitari.ro/contact/",
+    "email": "clinicadentaramilitari@gmail.com",
+    "booking_source": "https://www.clinicadentaramilitari.ro/contact/"
   },
   {
     "name": "Dentago",
@@ -2188,7 +3258,29 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://dentago.ro/servicii-dentare/",
+    "site_price_link": "https://dentago.ro/preturi/",
+    "site_service_links": {
+      "Urgențe stomatologice": "https://dentago.ro/servicii-dentare/urgente-stomatologice/",
+      "Igienizare dentară": "https://dentago.ro/servicii-dentare/detartraj/",
+      "Implantologie": "https://dentago.ro/servicii-dentare/implantologie/",
+      "Stomatologie copii": "https://dentago.ro/servicii-dentare/terapie-dentara-copii/",
+      "Ortodonție": "https://dentago.ro/servicii-dentare/tratament-ortodontic/",
+      "Endodonție": "https://dentago.ro/servicii-dentare/endodontie-tratamentul-de-canal/",
+      "Parodontologie": "https://dentago.ro/servicii-dentare/parodontologie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentago.ro/contact/",
+      "site_price_link": "https://dentago.ro/contact/"
+    },
+    "hours": "Luni–vineri 09:00–21:00",
+    "hours_source": "https://dentago.ro/contact/",
+    "email": "office@dentago.ro",
+    "contact_source": "https://dentago.ro/contact/",
+    "booking_source": "https://dentago.ro/contact/"
   },
   {
     "name": "DentaField Clinic",
@@ -2202,7 +3294,27 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 09:00–19:00",
+    "hours_source": "https://dentafield-clinic.com/contact",
+    "geo": {
+      "lat": 44.3908419,
+      "lon": 26.1095315,
+      "source": "https://dentafield-clinic.com/contact"
+    },
+    "services_directory": "https://dentafield-clinic.com/servicii",
+    "site_price_link": "https://dentafield-clinic.com/tarife",
+    "site_service_links": {
+      "Radiologie dentară": "https://dentafield-clinic.com/radiologie-dentara",
+      "Implantologie": "https://dentafield-clinic.com/servicii/implant-dentar",
+      "Urgențe stomatologice": "https://dentafield-clinic.com/servicii/urgente-stomatologice"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentafield-clinic.com/contact",
+      "site_price_link": "https://dentafield-clinic.com/contact"
+    }
   },
   {
     "name": "Dental Style",
@@ -2216,7 +3328,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Dental Planet",
@@ -2230,7 +3344,31 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 09:00–20:00",
+    "hours_source": "https://dentalplanet.ro/dentist-dristor-contact/",
+    "geo": {
+      "lat": 44.42788,
+      "lon": 26.14947,
+      "source": "https://dentalplanet.ro/dentist-dristor-contact/"
+    },
+    "services_directory": "https://dentalplanet.ro/servicii-stomatologice-sector-3/",
+    "site_price_link": "https://dentalplanet.ro/tarife-stomatologie-bucuresti/",
+    "booking_source": "https://dentalplanet.ro/programare-dentist-sector-3/",
+    "site_service_links": {
+      "Implantologie": "https://dentalplanet.ro/servicii/implant-dentar-sector-3-bucuresti/",
+      "Ortodonție": "https://dentalplanet.ro/servicii/ortodontie-sector-3-bucuresti/",
+      "Protetică": "https://dentalplanet.ro/servicii/protetica-dentara-sector-3-bucuresti/",
+      "Stomatologie copii": "https://dentalplanet.ro/servicii/stomatologie-copii-sector-3-bucuresti/",
+      "Urgențe stomatologice": "https://dentalplanet.ro/servicii/urgente-stomatologice-sector-3-bucuresti/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentalplanet.ro/dentist-dristor-contact/",
+      "site_price_link": "https://dentalplanet.ro/dentist-dristor-contact/",
+      "booking_source": "https://dentalplanet.ro/dentist-dristor-contact/"
+    }
   },
   {
     "name": "Dr. Roșca",
@@ -2244,7 +3382,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "DentoCare",
@@ -2258,7 +3398,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Favorit Dental Clinic",
@@ -2272,7 +3414,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Karies Dent",
@@ -2285,8 +3429,41 @@
     "website": "https://kariesdent.ro/contact",
     "source_type": "official",
     "checked": "2026-12-30",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Implantologie",
+      "Albire dentară",
+      "Chirurgie dentară",
+      "Endodonție",
+      "Parodontologie",
+      "Igienizare dentară",
+      "Ortodonție",
+      "Stomatologie copii",
+      "Protetică"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "site_service_links": {
+      "Parodontologie": "https://kariesdent.ro/servicii/parodontologie",
+      "Ortodonție": "https://kariesdent.ro/servicii/ortodontie",
+      "Implantologie": "https://kariesdent.ro/servicii/implantologie",
+      "Endodonție": "https://kariesdent.ro/servicii/endodontie",
+      "Protetică": "https://kariesdent.ro/servicii/protetica",
+      "Stomatologie copii": "https://kariesdent.ro/servicii/pedodontie"
+    },
+    "hours": "Luni–vineri 14:00–20:00",
+    "hours_source": "https://kariesdent.ro/contact",
+    "service_sources": {
+      "Implantologie": "https://kariesdent.ro/contact",
+      "Albire dentară": "https://kariesdent.ro/contact",
+      "Chirurgie dentară": "https://kariesdent.ro/contact",
+      "Endodonție": "https://kariesdent.ro/contact",
+      "Parodontologie": "https://kariesdent.ro/contact",
+      "Igienizare dentară": "https://kariesdent.ro/contact",
+      "Ortodonție": "https://kariesdent.ro/contact",
+      "Stomatologie copii": "https://kariesdent.ro/contact",
+      "Protetică": "https://kariesdent.ro/contact"
+    }
   },
   {
     "name": "No Pain",
@@ -2300,7 +3477,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Omnia Dental",
@@ -2314,7 +3493,14 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "hours": "Luni–vineri 10:00–19:00; sâmbătă 10:00–14:00",
+    "hours_source": "https://www.omniadental.ro/contact/",
+    "email": "office@omniadental.ro",
+    "contact_source": "https://www.omniadental.ro/contact/",
+    "booking_source": "https://www.omniadental.ro/contact/"
   },
   {
     "name": "New Dent",
@@ -2328,7 +3514,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Q-Dent",
@@ -2342,7 +3530,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Biodent",
@@ -2356,7 +3546,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Stephanie's Dental Clinic",
@@ -2370,7 +3562,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Paris Dental Clinic",
@@ -2384,7 +3578,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Mirdent",
@@ -2398,7 +3594,16 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://mirdent.ro/8352-2/",
+    "site_service_links": {
+      "Protetică": "https://mirdent.ro/protetica-dentara/"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://mirdent.ro/contact/"
+    }
   },
   {
     "name": "Smart Dental",
@@ -2412,7 +3617,27 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://smartdental.ro/servicii/",
+    "booking_source": "https://smartdental.ro/contact/",
+    "site_service_links": {
+      "Implantologie": "https://smartdental.ro/implantologie/",
+      "Parodontologie": "https://smartdental.ro/parodontologie/",
+      "Ortodonție": "https://smartdental.ro/ortodontie/",
+      "Protetică": "https://smartdental.ro/protetica/",
+      "Endodonție": "https://smartdental.ro/endodontie/",
+      "Stomatologie copii": "https://smartdental.ro/pedodontie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://smartdental.ro/",
+      "booking_source": "https://smartdental.ro/"
+    },
+    "hours": "Luni–vineri 08:00–20:00",
+    "hours_source": "https://smartdental.ro/contact/",
+    "email": "office@smartdental.ro",
+    "contact_source": "https://smartdental.ro/contact/"
   },
   {
     "name": "Medical Dent",
@@ -2426,7 +3651,20 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 09:00–19:00; Sâmbătă 10:00–14:00",
+    "hours_source": "https://www.medicaldent2000.ro/contact",
+    "geo": {
+      "lat": 44.17822,
+      "lon": 28.63689,
+      "source": "https://www.medicaldent2000.ro/contact"
+    },
+    "services_directory": "https://www.medicaldent2000.ro/tratamente",
+    "supplementary_sources": {
+      "services_directory": "https://www.medicaldent2000.ro/contact"
+    }
   },
   {
     "name": "Dr. Alina Botezat",
@@ -2440,7 +3678,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Zircomed Dental",
@@ -2454,7 +3694,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "StomaArt",
@@ -2468,7 +3710,18 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://stomaart.ro/servicii-stomatologice-craiova/",
+    "site_price_link": "https://stomaart.ro/preturi/",
+    "site_service_links": {
+      "Ortodonție": "https://stomaart.ro/ortodontie-craiova/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://stomaart.ro/contact/",
+      "site_price_link": "https://stomaart.ro/contact/"
+    }
   },
   {
     "name": "dentID",
@@ -2482,7 +3735,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched"
   },
   {
     "name": "Smile Care Drobeta Turnu Severin",
@@ -2496,7 +3751,16 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 09:00–20:00",
+    "hours_source": "https://dintificsi.smilecare.ro/",
+    "geo": {
+      "lat": 44.6263881,
+      "lon": 22.6524883,
+      "source": "https://dintificsi.smilecare.ro/"
+    }
   },
   {
     "name": "Dental Catted",
@@ -2510,7 +3774,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched"
   },
   {
     "name": "CharmDental Dr. Enachescu",
@@ -2524,7 +3790,13 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_price_link": "https://www.virtualdentist.ro/tarife",
+    "supplementary_sources": {
+      "site_price_link": "https://www.virtualdentist.ro/"
+    }
   },
   {
     "name": "Neoclinique Nord",
@@ -2538,7 +3810,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Neoclinique Unirii",
@@ -2552,7 +3826,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "Nistor Dental Clinic",
@@ -2566,7 +3842,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Dental Point Clinic",
@@ -2580,7 +3858,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "name": "Imperial Dent Clinic",
@@ -2594,7 +3874,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "name": "PARA-LUXADENT",
@@ -2608,7 +3890,16 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi, Vineri 09:00–21:00",
+    "hours_source": "https://paraluxadent.ro/en/contact/",
+    "geo": {
+      "lat": 45.76801,
+      "lon": 21.216082,
+      "source": "https://paraluxadent.ro/en/contact/"
+    }
   },
   {
     "name": "BlueDent",
@@ -2622,7 +3913,26 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "site_price_link": "https://bluedentvalcea.ro/tarife/",
+    "site_service_links": {
+      "Stomatologie copii": "https://bluedentvalcea.ro/stomatologie-copii/",
+      "Endodonție": "https://bluedentvalcea.ro/endodontie/",
+      "Igienizare dentară": "https://bluedentvalcea.ro/profilaxie/detartraj/",
+      "Albire dentară": "https://bluedentvalcea.ro/albirea-dintilor/",
+      "Chirurgie dentară": "https://bluedentvalcea.ro/chirurgie-dentara/",
+      "Ortodonție": "https://bluedentvalcea.ro/aparat-dentar/",
+      "Implantologie": "https://bluedentvalcea.ro/implant-dentar/"
+    },
+    "supplementary_sources": {
+      "site_price_link": "https://bluedentvalcea.ro/contact/"
+    },
+    "hours": "Luni–vineri 08:00–21:00",
+    "hours_source": "https://bluedentvalcea.ro/",
+    "email": "bluedentramnicuvalcea@gmail.com",
+    "contact_source": "https://bluedentvalcea.ro/"
   },
   {
     "id": "creative-dentline-alba-iulia",
@@ -2636,7 +3946,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "implant-esthetic-center-pitesti",
@@ -2650,7 +3962,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "lifedent-implant-bacau",
@@ -2664,7 +3978,11 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "email": "programari@lifedentimplant.ro",
+    "contact_source": "https://www.lifedentimplant.ro/contact"
   },
   {
     "id": "happydent-bacau",
@@ -2678,7 +3996,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "ldent-bacau",
@@ -2692,7 +4012,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "alp-dent-brasov",
@@ -2706,7 +4028,17 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://alpdent.ro/servicii/",
+    "site_price_link": "https://alpdent.ro/preturi-servicii-stomatologice/",
+    "booking_source": "https://alpdent.ro/contact",
+    "supplementary_sources": {
+      "services_directory": "https://alpdent.ro/contact/",
+      "site_price_link": "https://alpdent.ro/contact/",
+      "booking_source": "https://alpdent.ro/contact/"
+    }
   },
   {
     "id": "michelangelo-medical-concept-brasov",
@@ -2720,7 +4052,15 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "site_service_links": {
+      "Implantologie": "https://michelangelomedical.ro/implanturi-dentare-brasov/",
+      "Protetică": "https://michelangelomedical.ro/lucrari-dentare-protetica-brasov/",
+      "Parodontologie": "https://michelangelomedical.ro/parodontologie-si-tratamente-parodontoza-in-brasov/",
+      "Radiologie dentară": "https://michelangelomedical.ro/radiologie-dentara-digitala-brasov/"
+    }
   },
   {
     "id": "dental-west-centrul-civic-brasov",
@@ -2734,7 +4074,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "cmi-dr-vasarhelyi-andrei-traian-brasov",
@@ -2748,7 +4090,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched"
   },
   {
     "id": "felana-dent-targu-mures",
@@ -2762,7 +4106,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "auroclinic-targu-mures",
@@ -2776,7 +4122,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched"
   },
   {
     "id": "medestetic-piatra-neamt",
@@ -2790,7 +4138,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "implant-aria-dent-all-horezu",
@@ -2804,7 +4154,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "dentessa-ploiesti",
@@ -2818,7 +4170,14 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "hours": "Luni–vineri 08:00–20:30; sâmbătă 08:00–14:00",
+    "hours_source": "https://dentessa.ro/clinici/dentessa/",
+    "email": "office@dentessa.ro",
+    "contact_source": "https://dentessa.ro/contact/",
+    "booking_source": "https://dentessa.ro/contact/"
   },
   {
     "id": "essadent-ploiesti",
@@ -2832,7 +4191,14 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "hours": "Luni–vineri 08:00–14:00",
+    "hours_source": "https://dentessa.ro/contact/",
+    "email": "office@dentessa.ro",
+    "contact_source": "https://dentessa.ro/contact/",
+    "booking_source": "https://dentessa.ro/contact/"
   },
   {
     "id": "toldimed-dental-center-constanta",
@@ -2846,7 +4212,26 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://toldimed.ro/servicii/",
+    "site_price_link": "https://toldimed.ro/tarife/",
+    "site_service_links": {
+      "Implantologie": "https://toldimed.ro/implantologie-premium/",
+      "Protetică": "https://toldimed.ro/protetica-dentara/",
+      "Ortodonție": "https://toldimed.ro/ortodontie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://toldimed.ro/contacte/",
+      "site_price_link": "https://toldimed.ro/contacte/"
+    },
+    "hours": "Luni–vineri 09:00–19:00",
+    "hours_source": "https://toldimed.ro/contacte/",
+    "price_source": "https://toldimed.ro/tarife/",
+    "email": "office@toldimed.ro",
+    "contact_source": "https://toldimed.ro/contacte/",
+    "booking_source": "https://toldimed.ro/contacte/"
   },
   {
     "id": "tratadent-constanta",
@@ -2860,7 +4245,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "clinica-dr-m-craiova",
@@ -2874,7 +4261,14 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "hours": "Luni–vineri 09:00–21:00; sâmbătă 10:00–14:00",
+    "hours_source": "https://clinicadrm.ro/contact/",
+    "email": "office@clinicadrm.ro",
+    "contact_source": "https://clinicadrm.ro/contact/",
+    "booking_source": "https://clinicadrm.ro/contact/"
   },
   {
     "id": "centrul-medical-camen-craiova",
@@ -2888,7 +4282,13 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.camen.ro/ro/servicii",
+    "supplementary_sources": {
+      "services_directory": "https://www.camen.ro/ro/contact/date-de-contact"
+    }
   },
   {
     "id": "offident-cluj-napoca",
@@ -2902,7 +4302,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "offident-gherla",
@@ -2916,7 +4318,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "centrul-ortodontic-cluj-cluj-napoca",
@@ -2930,7 +4334,14 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "site_service_links": {
+      "Ortodonție": "https://ortolife.ro/aparate-dentare/"
+    },
+    "booking_source": "https://ortolife.ro/contact/",
+    "contact_source": "https://ortolife.ro/contact/"
   },
   {
     "id": "arident-cluj-napoca",
@@ -2944,7 +4355,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "dr-baldea-dental-clinic-mosnita-noua",
@@ -2958,7 +4371,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "eudent-sibiu",
@@ -2972,7 +4387,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "adorable-dentistry-independentei-braila",
@@ -2985,8 +4402,39 @@
     "source": "https://dentistry-adorable.ro/",
     "source_type": "official",
     "checked": "2026-12-30",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Urgențe stomatologice",
+      "Tratament carii",
+      "Igienizare dentară"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–14:00",
+    "hours_source": "https://dentistry-adorable.ro/",
+    "geo": {
+      "lat": 45.2712716,
+      "lon": 27.965298,
+      "source": "https://dentistry-adorable.ro/contact/"
+    },
+    "services_directory": "https://dentistry-adorable.ro/services/",
+    "site_price_link": "https://dentistry-adorable.ro/preturi/",
+    "site_service_links": {
+      "Implantologie": "https://dentistry-adorable.ro/implant-dentar-braila/",
+      "Protetică": "https://dentistry-adorable.ro/services/protetica-reabilitare-orala/",
+      "Ortodonție": "https://dentistry-adorable.ro/ortodontie-braila/",
+      "Chirurgie dentară": "https://dentistry-adorable.ro/chirurgie-orala-braila/",
+      "Urgențe stomatologice": "https://dentistry-adorable.ro/urgente-stomatologice-braila/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentistry-adorable.ro/",
+      "site_price_link": "https://dentistry-adorable.ro/"
+    },
+    "service_sources": {
+      "Urgențe stomatologice": "https://dentistry-adorable.ro/urgente-stomatologice-braila/",
+      "Tratament carii": "https://dentistry-adorable.ro/stomatologie-generala-braila/",
+      "Igienizare dentară": "https://dentistry-adorable.ro/stomatologie-generala-braila/"
+    }
   },
   {
     "id": "adorable-dentistry-1-decembrie-braila",
@@ -2999,8 +4447,39 @@
     "source": "https://dentistry-adorable.ro/",
     "source_type": "official",
     "checked": "2026-12-30",
-    "services": [],
-    "status": "sourced"
+    "services": [
+      "Urgențe stomatologice",
+      "Tratament carii",
+      "Igienizare dentară"
+    ],
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "hours": "Luni–vineri 08:00–20:00; sâmbătă 08:00–14:00",
+    "hours_source": "https://dentistry-adorable.ro/",
+    "geo": {
+      "lat": 45.2712372,
+      "lon": 27.9627339,
+      "source": "https://dentistry-adorable.ro/contact/"
+    },
+    "services_directory": "https://dentistry-adorable.ro/services/",
+    "site_price_link": "https://dentistry-adorable.ro/preturi/",
+    "site_service_links": {
+      "Implantologie": "https://dentistry-adorable.ro/implant-dentar-braila/",
+      "Protetică": "https://dentistry-adorable.ro/services/protetica-reabilitare-orala/",
+      "Ortodonție": "https://dentistry-adorable.ro/ortodontie-braila/",
+      "Chirurgie dentară": "https://dentistry-adorable.ro/chirurgie-orala-braila/",
+      "Urgențe stomatologice": "https://dentistry-adorable.ro/urgente-stomatologice-braila/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://dentistry-adorable.ro/",
+      "site_price_link": "https://dentistry-adorable.ro/"
+    },
+    "service_sources": {
+      "Urgențe stomatologice": "https://dentistry-adorable.ro/urgente-stomatologice-braila/",
+      "Tratament carii": "https://dentistry-adorable.ro/stomatologie-generala-braila/",
+      "Igienizare dentară": "https://dentistry-adorable.ro/stomatologie-generala-braila/"
+    }
   },
   {
     "id": "hello-clinic-buzau",
@@ -3014,7 +4493,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "albu-dental-clinic-resita",
@@ -3028,7 +4509,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "albu-dental-clinic-mosnita-noua",
@@ -3042,7 +4525,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "barkodent-sfantu-gheorghe",
@@ -3056,7 +4541,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "fusion-dental-clinic-sfantu-gheorghe",
@@ -3070,7 +4557,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "dentiquette-medical-center-targoviste",
@@ -3084,7 +4573,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "clinica-dentara-victoria-targoviste",
@@ -3098,7 +4589,20 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "site_service_links": {
+      "Ortodonție": "https://clinicavictoria.ro/targoviste/ortodontie/",
+      "Endodonție": "https://clinicavictoria.ro/targoviste/endodontie/",
+      "Stomatologie copii": "https://clinicavictoria.ro/targoviste/pedodontie/",
+      "Tratament carii": "https://clinicavictoria.ro/targoviste/odontoterapie/",
+      "Protetică": "https://clinicavictoria.ro/targoviste/protetica/"
+    },
+    "hours": "Luni–vineri 08:00–20:00",
+    "hours_source": "https://clinicavictoria.ro/targoviste/contact/",
+    "email": "targoviste@clinicavictoria.ro",
+    "contact_source": "https://clinicavictoria.ro/targoviste/contact/"
   },
   {
     "id": "clinica-dentara-dr-saptefrati-giurgiu",
@@ -3112,7 +4616,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "suafdent-targu-jiu",
@@ -3126,7 +4632,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "hevadent-targu-jiu",
@@ -3140,7 +4648,26 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni, Marți, Miercuri, Joi 08:30–19:30; Vineri 08:30–15:00",
+    "hours_source": "https://hevadent.ro/contact/",
+    "services_directory": "https://hevadent.ro/servicii/",
+    "site_price_link": "https://hevadent.ro/tarife/",
+    "booking_source": "https://hevadent.ro/programare/",
+    "site_service_links": {
+      "Endodonție": "https://hevadent.ro/servicii/endodontie/",
+      "Ortodonție": "https://hevadent.ro/servicii/ortodontie/",
+      "Protetică": "https://hevadent.ro/servicii/protetica-dentara/",
+      "Implantologie": "https://hevadent.ro/servicii/implantologie-dentara/",
+      "Parodontologie": "https://hevadent.ro/servicii/parodontologie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://hevadent.ro/contact/",
+      "site_price_link": "https://hevadent.ro/contact/",
+      "booking_source": "https://hevadent.ro/contact/"
+    }
   },
   {
     "id": "modval-dental-gheorgheni",
@@ -3154,7 +4681,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "unavailable"
   },
   {
     "id": "mdentis-deva",
@@ -3168,7 +4697,20 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://mdentis.ro/servicii/",
+    "site_service_links": {
+      "Implantologie": "https://mdentis.ro/implantologie/",
+      "Ortodonție": "https://mdentis.ro/ortodontie/",
+      "Endodonție": "https://mdentis.ro/endodontie/",
+      "Stomatologie copii": "https://mdentis.ro/pedodontie/",
+      "Tratament carii": "https://mdentis.ro/odontoterapie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://mdentis.ro/"
+    }
   },
   {
     "id": "mdentis-hunedoara",
@@ -3182,7 +4724,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "clinica-biomed-slobozia",
@@ -3196,7 +4740,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "dentart-baia-mare",
@@ -3210,7 +4756,23 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://clinicadentart.ro/servicii/",
+    "site_price_link": "https://clinicadentart.ro/tarife/",
+    "booking_source": "https://clinicadentart.ro/contact/",
+    "supplementary_sources": {
+      "services_directory": "https://clinicadentart.ro/contact/",
+      "site_price_link": "https://clinicadentart.ro/contact/",
+      "booking_source": "https://clinicadentart.ro/locatii/"
+    },
+    "hours": "Luni–vineri 10:00–20:00; sâmbătă 10:00–12:00",
+    "hours_source": "https://clinicadentart.ro/contact/",
+    "hours_note": "Program special: 31.12.2026 10:00–12:00; 01.01.2027 închis.",
+    "hours_note_source": "https://clinicadentart.ro/contact/",
+    "email": "contact@clinicadentart.ro",
+    "contact_source": "https://clinicadentart.ro/contact/"
   },
   {
     "id": "clinica-dentara-victoria-slatina",
@@ -3224,7 +4786,20 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "site_service_links": {
+      "Ortodonție": "https://clinicavictoria.ro/slatina/ortodontie/",
+      "Endodonție": "https://clinicavictoria.ro/slatina/endodontie/",
+      "Stomatologie copii": "https://clinicavictoria.ro/slatina/pedodontie/",
+      "Tratament carii": "https://clinicavictoria.ro/slatina/odontoterapie/",
+      "Protetică": "https://clinicavictoria.ro/slatina/protetica/"
+    },
+    "hours": "Luni–vineri 08:00–20:00",
+    "hours_source": "https://clinicavictoria.ro/slatina/contact/",
+    "email": "slatina@clinicavictoria.ro",
+    "contact_source": "https://clinicavictoria.ro/slatina/contact/"
   },
   {
     "id": "art-dental-studio-satu-mare",
@@ -3238,7 +4813,22 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.artdentalstudio.ro/servicii",
+    "site_price_link": "https://www.artdentalstudio.ro/preturi",
+    "site_service_links": {
+      "Implantologie": "https://www.artdentalstudio.ro/implant-dentar-satu-mare",
+      "Ortodonție": "https://www.artdentalstudio.ro/ortodontie",
+      "Protetică": "https://www.artdentalstudio.ro/protetica-dentara",
+      "Albire dentară": "https://www.artdentalstudio.ro/albirea-dintilor",
+      "Endodonție": "https://www.artdentalstudio.ro/endodontie"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.artdentalstudio.ro/contact",
+      "site_price_link": "https://www.artdentalstudio.ro/contact"
+    }
   },
   {
     "id": "bote-san-clinique-satu-mare",
@@ -3252,7 +4842,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "newdent-suceava",
@@ -3266,7 +4858,15 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://newdent.ro/servicii-dentare-suceava/",
+    "site_price_link": "https://newdent.ro/preturi/",
+    "supplementary_sources": {
+      "services_directory": "https://newdent.ro/contact/",
+      "site_price_link": "https://newdent.ro/contact/"
+    }
   },
   {
     "id": "newdent-radauti",
@@ -3280,7 +4880,15 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://newdent.ro/servicii-dentare-suceava/",
+    "site_price_link": "https://newdent.ro/preturi/",
+    "supplementary_sources": {
+      "services_directory": "https://newdent.ro/contact/",
+      "site_price_link": "https://newdent.ro/contact/"
+    }
   },
   {
     "id": "stodent-zalau",
@@ -3294,7 +4902,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "prima-dental-clinic-turnu-magurele",
@@ -3308,7 +4918,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "edent-clinic-tulcea",
@@ -3322,7 +4934,30 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://edentclinic.ro/servicii/",
+    "site_price_link": "https://edentclinic.ro/tarife/",
+    "site_service_links": {
+      "Albire dentară": "https://edentclinic.ro/albire-dentara/",
+      "Ortodonție": "https://edentclinic.ro/aparat-dentar/",
+      "Chirurgie dentară": "https://edentclinic.ro/servicii/chirurgie-orala/",
+      "Endodonție": "https://edentclinic.ro/servicii/endodontie/",
+      "Igienizare dentară": "https://edentclinic.ro/igienizare-dentara/",
+      "Implantologie": "https://edentclinic.ro/implant-dentar/",
+      "Tratament carii": "https://edentclinic.ro/servicii/odontoterapie/",
+      "Parodontologie": "https://edentclinic.ro/servicii/parodontologie/",
+      "Protetică": "https://edentclinic.ro/servicii/protetica-dentara/",
+      "Stomatologie copii": "https://edentclinic.ro/stomatologie-copii/",
+      "Urgențe stomatologice": "https://edentclinic.ro/servicii/urgente-stomatologice/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://edentclinic.ro/contact/",
+      "site_price_link": "https://edentclinic.ro/contact/"
+    },
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–15:30",
+    "hours_source": "https://edentclinic.ro/contact/"
   },
   {
     "id": "edent-kids-tulcea",
@@ -3336,7 +4971,30 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://edentclinic.ro/servicii/",
+    "site_price_link": "https://edentclinic.ro/tarife/",
+    "site_service_links": {
+      "Albire dentară": "https://edentclinic.ro/albire-dentara/",
+      "Ortodonție": "https://edentclinic.ro/aparat-dentar/",
+      "Chirurgie dentară": "https://edentclinic.ro/servicii/chirurgie-orala/",
+      "Endodonție": "https://edentclinic.ro/servicii/endodontie/",
+      "Igienizare dentară": "https://edentclinic.ro/igienizare-dentara/",
+      "Implantologie": "https://edentclinic.ro/implant-dentar/",
+      "Tratament carii": "https://edentclinic.ro/servicii/odontoterapie/",
+      "Parodontologie": "https://edentclinic.ro/servicii/parodontologie/",
+      "Protetică": "https://edentclinic.ro/servicii/protetica-dentara/",
+      "Stomatologie copii": "https://edentclinic.ro/stomatologie-copii/",
+      "Urgențe stomatologice": "https://edentclinic.ro/servicii/urgente-stomatologice/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://edentclinic.ro/contact/",
+      "site_price_link": "https://edentclinic.ro/contact/"
+    },
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–15:30",
+    "hours_source": "https://edentclinic.ro/contact/"
   },
   {
     "id": "edent-clinic-bucuresti",
@@ -3350,7 +5008,30 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "services_directory": "https://edentclinic.ro/servicii/",
+    "site_price_link": "https://edentclinic.ro/tarife/",
+    "site_service_links": {
+      "Albire dentară": "https://edentclinic.ro/albire-dentara/",
+      "Ortodonție": "https://edentclinic.ro/aparat-dentar/",
+      "Chirurgie dentară": "https://edentclinic.ro/servicii/chirurgie-orala/",
+      "Endodonție": "https://edentclinic.ro/servicii/endodontie/",
+      "Igienizare dentară": "https://edentclinic.ro/igienizare-dentara/",
+      "Implantologie": "https://edentclinic.ro/implant-dentar/",
+      "Tratament carii": "https://edentclinic.ro/servicii/odontoterapie/",
+      "Parodontologie": "https://edentclinic.ro/servicii/parodontologie/",
+      "Protetică": "https://edentclinic.ro/servicii/protetica-dentara/",
+      "Stomatologie copii": "https://edentclinic.ro/stomatologie-copii/",
+      "Urgențe stomatologice": "https://edentclinic.ro/servicii/urgente-stomatologice/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://edentclinic.ro/contact/",
+      "site_price_link": "https://edentclinic.ro/contact/"
+    },
+    "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–15:30",
+    "hours_source": "https://edentclinic.ro/contact/"
   },
   {
     "id": "lucasdent-vaslui",
@@ -3364,7 +5045,25 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "hours": "Luni 08:00–20:00; Marți 08:00–20:00; Miercuri 08:00–20:00; Joi 08:00–20:00; Vineri 08:00–20:00",
+    "hours_source": "https://clinicalucasdent.com/",
+    "geo": {
+      "lat": 46.635759,
+      "lon": 27.723518,
+      "source": "https://clinicalucasdent.com/"
+    },
+    "services_directory": "https://clinicalucasdent.com/servicii.html",
+    "site_service_links": {
+      "Implantologie": "https://clinicalucasdent.com/implant.html",
+      "Tratament carii": "https://clinicalucasdent.com/carii.html",
+      "Chirurgie dentară": "https://clinicalucasdent.com/chirurgie.html"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://clinicalucasdent.com/"
+    }
   },
   {
     "id": "art-dentistry-focsani",
@@ -3378,7 +5077,9 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "source_accessible"
   },
   {
     "id": "modent-clinic-alexandria",
@@ -3392,7 +5093,21 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://modent.ro/servicii/",
+    "site_service_links": {
+      "Albire dentară": "https://modent.ro/albirea-dintilor/",
+      "Protetică": "https://modent.ro/protetica/",
+      "Endodonție": "https://modent.ro/endodontie/",
+      "Implantologie": "https://modent.ro/implantologie/",
+      "Chirurgie dentară": "https://modent.ro/chirurgie-orala/",
+      "Parodontologie": "https://modent.ro/parodontologie/"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://modent.ro/contact/"
+    }
   },
   {
     "id": "dental-alex-carpatilor-brasov",
@@ -3406,7 +5121,22 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.dentalalex.ro/tratamente/servicii",
+    "booking_source": "https://www.dentalalex.ro/programare-rapida",
+    "site_service_links": {
+      "Chirurgie dentară": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Ortodonție": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Protetică": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Endodonție": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Parodontologie": "https://www.dentalalex.ro/despre-noi/clinici"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.dentalalex.ro/despre-noi/clinici",
+      "booking_source": "https://www.dentalalex.ro/despre-noi/clinici"
+    }
   },
   {
     "id": "denterra-clinic-brasov",
@@ -3420,6 +5150,266 @@
     "source_type": "official",
     "checked": "2026-12-30",
     "services": [],
-    "status": "sourced"
+    "status": "sourced",
+    "review_date": "2026-12-31",
+    "review_status": "branch_matched",
+    "services_directory": "https://www.dentalalex.ro/tratamente/servicii",
+    "booking_source": "https://www.dentalalex.ro/programare-rapida",
+    "site_service_links": {
+      "Chirurgie dentară": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Ortodonție": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Protetică": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Endodonție": "https://www.dentalalex.ro/despre-noi/clinici",
+      "Parodontologie": "https://www.dentalalex.ro/despre-noi/clinici"
+    },
+    "supplementary_sources": {
+      "services_directory": "https://www.dentalalex.ro/despre-noi/clinici",
+      "booking_source": "https://www.dentalalex.ro/despre-noi/clinici"
+    }
+  },
+  {
+    "id": "new-dental-bucuresti-rosenthal",
+    "name": "New Dental",
+    "city": "București",
+    "county": "București",
+    "address": "Str. Pictor Daniel Rosenthal 41, Sector 1",
+    "phone": "0755800300",
+    "source": "https://newdental.ro/contacte/",
+    "hours": "Luni–vineri 09:00–21:00; sâmbătă 10:00–15:00",
+    "email": "newdentallounge@gmail.com",
+    "booking_source": "https://newdental.ro/contacte/",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://newdental.ro/contacte/",
+    "contact_source": "https://newdental.ro/contacte/",
+    "hours_source": "https://newdental.ro/contacte/"
+  },
+  {
+    "id": "lifedent-implant-bacau-razboieni",
+    "name": "LifeDent Implant – Războieni",
+    "city": "Bacău",
+    "county": "Bacău",
+    "address": "Str. Războieni 21",
+    "phone": "0775370876",
+    "source": "https://www.lifedentimplant.ro/contact",
+    "hours": "Luni–vineri 08:00–20:00",
+    "email": "programari@lifedentimplant.ro",
+    "booking_source": "https://www.lifedentimplant.ro/contact",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://www.lifedentimplant.ro/contact",
+    "contact_source": "https://www.lifedentimplant.ro/contact",
+    "hours_source": "https://www.lifedentimplant.ro/contact"
+  },
+  {
+    "id": "bluedent-hanul-haiducilor-ramnicu-valcea",
+    "name": "BlueDent – Hanul Haiducilor",
+    "city": "Râmnicu Vâlcea",
+    "county": "Vâlcea",
+    "address": "Calea lui Traian 171, bl. 7, parter, unitatea 61",
+    "phone": "0350429400",
+    "source": "https://bluedentvalcea.ro/",
+    "email": "bluedentramnicuvalcea@gmail.com",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://bluedentvalcea.ro/",
+    "contact_source": "https://bluedentvalcea.ro/"
+  },
+  {
+    "id": "bluedent-vladesti",
+    "name": "BlueDent Vlădești",
+    "city": "Vlădești",
+    "county": "Vâlcea",
+    "address": "Căminul Cultural Vlădești",
+    "phone": "0350429400",
+    "source": "https://bluedentvalcea.ro/",
+    "hours": "Luni și vineri 14:30–18:30; marți 16:00–19:00; miercuri și joi 11:00–14:00",
+    "email": "bluedentvladesti@gmail.com",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://bluedentvalcea.ro/",
+    "contact_source": "https://bluedentvalcea.ro/",
+    "hours_source": "https://bluedentvalcea.ro/"
+  },
+  {
+    "id": "bluedent-baile-olanesti",
+    "name": "BlueDent Băile Olănești",
+    "city": "Băile Olănești",
+    "county": "Vâlcea",
+    "address": "Str. 1 Decembrie 6, bl. C, sc. B, parter",
+    "phone": "0350429400",
+    "source": "https://bluedentvalcea.ro/",
+    "hours": "Luni 10:30–13:30; marți și miercuri 14:30–17:30; joi 11:30–14:30; vineri 17:00–20:00",
+    "email": "bluedentolanesti@gmail.com",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://bluedentvalcea.ro/",
+    "contact_source": "https://bluedentvalcea.ro/",
+    "hours_source": "https://bluedentvalcea.ro/"
+  },
+  {
+    "id": "nova-dental-alba-iulia",
+    "name": "Nova Dental",
+    "city": "Alba Iulia",
+    "county": "Alba",
+    "address": "Str. Arieșului 16A, Ampoi 3",
+    "phone": "0721930038",
+    "source": "https://nova-dental.ro/contact/",
+    "hours": "Luni–vineri 12:30–20:30",
+    "email": "zambeste@nova-dental.ro",
+    "booking_source": "https://nova-dental.ro/programari/",
+    "services": [
+      "Endodonție",
+      "Tratament carii"
+    ],
+    "service_sources": {
+      "Endodonție": "https://nova-dental.ro/",
+      "Tratament carii": "https://nova-dental.ro/"
+    },
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://nova-dental.ro/contact/",
+    "contact_source": "https://nova-dental.ro/contact/",
+    "hours_source": "https://nova-dental.ro/contact/"
+  },
+  {
+    "id": "dental-evolution-center-campulung",
+    "name": "Dental Evolution Center",
+    "city": "Câmpulung",
+    "county": "Argeș",
+    "address": "Str. Constantin Brâncoveanu 13",
+    "phone": "0752107010",
+    "source": "https://www.dec.ro/",
+    "hours": "Luni–vineri 09:00–20:00",
+    "email": "contact@dec.ro",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://www.dec.ro/",
+    "contact_source": "https://www.dec.ro/",
+    "hours_source": "https://www.dec.ro/"
+  },
+  {
+    "id": "dentexpert-trend-buzau",
+    "name": "DentExpert Trend",
+    "city": "Buzău",
+    "county": "Buzău",
+    "address": "Bd. Nicolae Bălcescu, bloc Camelia, parter",
+    "phone": "0758807777",
+    "source": "https://dentexpertbuzau.ro/contact/",
+    "hours": "Luni–vineri 09:00–19:00",
+    "email": "office@dentexpertbuzau.ro",
+    "emergency_phone": "0758807777",
+    "services": [
+      "Implantologie",
+      "Chirurgie dentară",
+      "Endodonție",
+      "Tratament carii",
+      "Igienizare dentară",
+      "Urgențe stomatologice"
+    ],
+    "service_sources": {
+      "Implantologie": "https://dentexpertbuzau.ro/",
+      "Chirurgie dentară": "https://dentexpertbuzau.ro/",
+      "Endodonție": "https://dentexpertbuzau.ro/stomatologie-generala/",
+      "Tratament carii": "https://dentexpertbuzau.ro/stomatologie-generala/",
+      "Igienizare dentară": "https://dentexpertbuzau.ro/stomatologie-generala/",
+      "Urgențe stomatologice": "https://dentexpertbuzau.ro/contact/"
+    },
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://dentexpertbuzau.ro/contact/",
+    "contact_source": "https://dentexpertbuzau.ro/contact/",
+    "hours_source": "https://dentexpertbuzau.ro/contact/"
+  },
+  {
+    "id": "dental32-craiova",
+    "name": "Dental32",
+    "city": "Craiova",
+    "county": "Dolj",
+    "address": "Str. Ștefan cel Mare 67",
+    "phone": "0720205689",
+    "source": "https://dental32.ro/",
+    "hours": "Luni–vineri 11:00–19:00",
+    "email": "dentalstudio32@yahoo.com",
+    "contact_source": "https://dental32.ro/contact/",
+    "services": [
+      "Stomatologie copii",
+      "Urgențe stomatologice"
+    ],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://dental32.ro/",
+    "hours_source": "https://dental32.ro/"
+  },
+  {
+    "id": "regina-maria-oradea",
+    "name": "Regina Maria Dental Clinics",
+    "city": "Oradea",
+    "county": "Bihor",
+    "address": "Calea Aradului 4A, Complex Luceafal",
+    "phone": "0219777",
+    "source": "https://www.reginamaria.ro/dental/oradea-dental-clinics",
+    "hours": "Luni și miercuri 13:00–21:00; marți și joi 09:00–17:30; vineri 09:00–17:00",
+    "booking_source": "https://www.reginamaria.ro/dental/oradea-dental-clinics",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://www.reginamaria.ro/dental/oradea-dental-clinics",
+    "hours_source": "https://www.reginamaria.ro/dental/oradea-dental-clinics"
+  },
+  {
+    "id": "regina-maria-timisoara",
+    "name": "Regina Maria Dental Hospital",
+    "city": "Timișoara",
+    "county": "Timiș",
+    "address": "Str. Cozia 71",
+    "phone": "0219777",
+    "source": "https://www.reginamaria.ro/dental/timisoara-dental-hospital",
+    "hours": "Luni–vineri 09:00–21:00",
+    "booking_source": "https://www.reginamaria.ro/dental/timisoara-dental-hospital",
+    "services": [],
+    "source_type": "official",
+    "status": "sourced",
+    "checked": "2026-12-31",
+    "review_date": "2026-12-31",
+    "review_status": "manual_source_checked",
+    "website": "https://www.reginamaria.ro/dental/timisoara-dental-hospital",
+    "hours_source": "https://www.reginamaria.ro/dental/timisoara-dental-hospital"
   }
 ]

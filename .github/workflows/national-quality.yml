@@ -1,7 +1,7 @@
 name: National directory - build and quality
 on:
   push:
-    branches: [national-expansion-2026-12-30]
+    branches: [national-expansion-2026-12-30, profile-completion-2026-12-31]
     paths:
       - 'relaunch/src/**'
       - '.github/workflows/national-quality.yml'
@@ -17,5 +17,6 @@ jobs:
       - run: python3 relaunch/src/validate.py
       - run: python3 relaunch/src/test_national_dedup.py
       - run: python3 relaunch/src/test_review_queue.py
+      - run: if [ -f relaunch/src/test_completion.py ]; then python3 relaunch/src/test_completion.py; fi
       - run: for f in relaunch/src/test*.js; do node "$f" || exit; done
       - run: php -l relaunch/site/metric.php && php -l relaunch/site/request.php && php -l relaunch/site/profil.php

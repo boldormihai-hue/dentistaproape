@@ -1,7 +1,50 @@
 {
-  "osm-node-1495075440": {"official_id":"implant-esthetic-center-pitesti","evidence":"Same brand and official domain, OSM street name inverted, same number 2."},
-  "osm-node-2834526109": {"official_id":"arident-cluj-napoca","evidence":"Same brand and official domain; house number 44 is within the official address 42–44."},
-  "osm-way-375814088": {"official_id":"tratadent-constanta","evidence":"Same brand, source domain and number 55 on abbreviated street Ion Gheorghe Duca; official page includes the mapped phone as alternate."},
-  "osm-node-10594516015": {"official_id":"exq-clinic-cluj-napoca","evidence":"Exact distinctive clinic name, locality and unique documented business contact phone."},
-  "osm-node-9240111368": {"official_id":"the-dentist-cluj-napoca","evidence":"Same clinic name with locality suffix on official site; unique documented business phone."}
+  "osm-node-1495075440": {
+    "official_id": "implant-esthetic-center-pitesti",
+    "evidence": "Same brand and official domain, OSM street name inverted, same number 2."
+  },
+  "osm-node-2834526109": {
+    "official_id": "arident-cluj-napoca",
+    "evidence": "Same brand and official domain; house number 44 is within the official address 42–44."
+  },
+  "osm-way-375814088": {
+    "official_id": "tratadent-constanta",
+    "evidence": "Same brand, source domain and number 55 on abbreviated street Ion Gheorghe Duca; official page includes the mapped phone as alternate."
+  },
+  "osm-node-10594516015": {
+    "official_id": "exq-clinic-cluj-napoca",
+    "evidence": "Exact distinctive clinic name, locality and unique documented business contact phone."
+  },
+  "osm-node-9240111368": {
+    "official_id": "the-dentist-cluj-napoca",
+    "evidence": "Same clinic name with locality suffix on official site; unique documented business phone."
+  },
+  "osm-node-13626316401": {
+    "official_id": "dental-premier-bucuresti-maria-rosetti-universitate",
+    "evidence": "Identical address Maria Rosetti 26A and provider name; https://www.dentalpremier.ro/contact/"
+  },
+  "osm-node-5212513955": {
+    "official_id": "new-dental-bucuresti-rosenthal",
+    "evidence": "Distinct exact brand and street address 41, not New Dent; https://newdental.ro/contacte/"
+  },
+  "osm-node-11491274865": {
+    "official_id": "petra-smiles-cluj",
+    "evidence": "Official announcement explicitly identifies former Alverna Dental Studio 2 as Petra Smiles at Viilor 52B; https://alvernadental.com/anunt-important-despre-locatiile-alverna-dental-studio/"
+  },
+  "osm-node-14312474130": {
+    "official_id": "bluedent-hanul-haiducilor-ramnicu-valcea",
+    "evidence": "Official source explicitly documents distinct location and exact address 171; https://bluedentvalcea.ro/"
+  },
+  "osm-node-2267927361": {
+    "official_id": "dentafield-clinic-bucuresti",
+    "evidence": "Unique name/locality and first-party coordinate within 65 m: https://dentafield-clinic.com/contact"
+  },
+  "osm-node-14210106801": {
+    "official_id": "dental-planet-bucuresti",
+    "evidence": "Unique name/locality and first-party coordinate within 65 m: https://dentalplanet.ro/dentist-dristor-contact/"
+  },
+  "osm-node-13652902801": {
+    "official_id": "para-luxadent-timisoara",
+    "evidence": "Unique name/locality and first-party coordinate within 65 m: https://paraluxadent.ro/en/contact/"
+  }
 }
