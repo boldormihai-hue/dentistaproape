@@ -1,0 +1,1063 @@
+{
+  "checked": "2026-12-31",
+  "base_commit": "070a688bc2fe2f8117430213af69d02511a0f2d0",
+  "new": [
+    {
+      "id": "clinica-dr-ardeleanu-braila",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Brăila",
+      "county": "Brăila",
+      "address": "Str. Radu S. Campiniu 22",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 10:00–20:00; sâmbătă 09:00–17:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-focsani",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Focșani",
+      "county": "Vrancea",
+      "address": "Str. Cernei 10",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 10:00–20:00; sâmbătă 09:00–17:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-targoviste",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "address": "Calea Câmpulung 30",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 10:00–20:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-calarasi",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Călărași",
+      "county": "Călărași",
+      "address": "Str. Pompieri 8",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–17:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-slobozia",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "address": "Str. Mărăcineanu Walter 8",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 10:00–20:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-cotroceni-bucuresti",
+      "name": "Clinica Dr. Ardeleanu – Cotroceni",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Progresului 1",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 10:00–20:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-oltenita",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Oltenița",
+      "county": "Călărași",
+      "address": "Str. Argeșului 23",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–17:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-giurgiu",
+      "name": "Clinica Dr. Ardeleanu",
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "address": "Str. Ștefan cel Mare 2",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–17:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "clinica-dr-ardeleanu-dorobanti-bucuresti",
+      "name": "Clinica Dr. Ardeleanu – Dorobanți",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Lt. Av. Iuliu Tetrat 23",
+      "phone": "0319963",
+      "source": "https://clinicileardeleanu.ro/contact/",
+      "phone_note": "Număr comun al rețelei",
+      "email": "programari@ardeleanu.ro",
+      "hours": "Luni–vineri 12:00–20:00",
+      "booking_source": "https://clinicileardeleanu.ro/contact/"
+    },
+    {
+      "id": "senso-dento-dristor-bucuresti",
+      "name": "Senso Dento – Dristor",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Dristorului 112, bl. 13, sc. B, ap. 45",
+      "phone": "0722105803",
+      "source": "https://www.sensodento.ro/contact/",
+      "email": "office@sensodento.ro",
+      "hours": "Luni, marți, joi 09:00–19:00; miercuri și vineri 09:00–13:00; închis 21.12.2026–10.01.2027 conform site-ului"
+    },
+    {
+      "id": "senso-dento-aviatiei-bucuresti",
+      "name": "Senso Dento – Aviației",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Avionului 34, sector 1",
+      "phone": "0729105804",
+      "source": "https://www.sensodento.ro/contact/",
+      "email": "office@sensodento.ro",
+      "hours": "Luni, marți, joi 12:00–19:00; miercuri și vineri 10:00–14:00; închis 21.12.2026–10.01.2027 conform site-ului"
+    },
+    {
+      "id": "lc-dental-bucuresti",
+      "name": "LC Dental",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Viorele 51, bl. 37, parter",
+      "phone": "0723453058",
+      "source": "https://www.lcdental.ro/",
+      "hours": "Luni–vineri 10:00–20:00; weekend doar urgențe și programări la cerere",
+      "services": [
+        "Implantologie"
+      ],
+      "service_sources": {
+        "Implantologie": "https://www.lcdental.ro/"
+      }
+    },
+    {
+      "id": "nikosmile-bucuresti",
+      "name": "NikoSmile",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Sergent Alexandru Cutieru 25A, bl. 2, sc. 3, ap. 271",
+      "phone": "0759072512",
+      "source": "https://www.dr-nicoleta-turcitu.ro/",
+      "hours": "Luni–vineri 09:00–20:30",
+      "booking_source": "https://www.dr-nicoleta-turcitu.ro/"
+    },
+    {
+      "id": "plaza-dent-bucuresti",
+      "name": "Plaza Dent",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Gheorghe Rostogolea 1, sector 6",
+      "phone": "0722160925",
+      "source": "https://plazadent.ro/contact/",
+      "email": "programari@plazadent.ro",
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:30–16:00",
+      "booking_source": "https://plazadent.ro/contact/",
+      "services": [
+        "Implantologie",
+        "Protetică",
+        "Urgențe stomatologice",
+        "Estetică dentară"
+      ],
+      "service_sources": {
+        "Implantologie": "https://plazadent.ro/contact/",
+        "Protetică": "https://plazadent.ro/contact/",
+        "Urgențe stomatologice": "https://plazadent.ro/contact/",
+        "Estetică dentară": "https://plazadent.ro/contact/"
+      }
+    },
+    {
+      "id": "lyrdent-orhideea-bucuresti",
+      "name": "Lyrdent Orhideea",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Orhideelor 19, sc. 2, ap. 77, sector 6",
+      "phone": "0722518617",
+      "source": "https://www.clinicalyrdent.ro/contact",
+      "hours": "Luni–vineri 10:00–19:30; sâmbătă cu programare",
+      "booking_source": "https://www.clinicalyrdent.ro/contact"
+    },
+    {
+      "id": "dentalclinica-bucuresti",
+      "name": "DentalClinica",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Matei Voievod 112, sector 2",
+      "phone": "0749521499",
+      "source": "https://dentalclinica.ro/contact-us/",
+      "hours": "Luni–vineri 09:00–21:00",
+      "services": [
+        "Urgențe stomatologice"
+      ],
+      "service_sources": {
+        "Urgențe stomatologice": "https://dentalclinica.ro/contact-us/"
+      }
+    },
+    {
+      "id": "aesthetica-cluj-napoca",
+      "name": "Centru Stomatologic Aesthetica",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Heltai Gáspár 22",
+      "phone": "0264421770",
+      "source": "https://clinica-aesthetica.ro/contact/",
+      "email": "office@clinica-aesthetica.ro",
+      "hours": "Luni–vineri 10:00–20:00"
+    },
+    {
+      "id": "ayman-orthodontics-cluj-napoca",
+      "name": "Ayman's Orthodontics",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Rapsodiei 6A",
+      "phone": "0749978778",
+      "source": "https://cabinetortodontic.ro/contact.html",
+      "email": "dr.ayman.hamdan1@gmail.com",
+      "hours": "Luni–vineri 10:00–20:00; sâmbătă doar urgențe",
+      "services": [
+        "Ortodonție"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://cabinetortodontic.ro/contact.html"
+      }
+    },
+    {
+      "id": "dentastyle-galati",
+      "name": "DentaStyle – Dr. Munteanu Manuela-Alina",
+      "city": "Galați",
+      "county": "Galați",
+      "address": "Str. Alexandru Lăpușneanu 28A",
+      "phone": "0755203076",
+      "source": "https://dentastyle.ro/",
+      "email": "dentastyleclinic@gmail.com",
+      "hours": "Dr. Munteanu: luni și miercuri 12:00–19:00; marți și joi 08:00–14:00; vineri 08:00–12:00",
+      "booking_source": "https://dentastyle.ro/"
+    },
+    {
+      "id": "dentastyle-tudor-vladimirescu-galati",
+      "name": "DentaStyle – Dr. Munteanu Manuela-Alina",
+      "city": "Tudor Vladimirescu",
+      "county": "Galați",
+      "address": "Dispensarul Medical Uman, comuna Tudor Vladimirescu",
+      "phone": "0755203076",
+      "source": "https://dentastyle.ro/",
+      "email": "dentastyleclinic@gmail.com",
+      "hours": "Dr. Munteanu: luni și miercuri 08:00–10:30; marți și joi 17:00–20:00",
+      "booking_source": "https://dentastyle.ro/"
+    },
+    {
+      "id": "implantodent-bucuresti",
+      "name": "Implantodent",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Ioan Vodă Caragea 6, sector 1",
+      "phone": "0785264009",
+      "source": "https://www.implantodent.ro/contact/",
+      "email": "bucuresti@implantodent.ro",
+      "hours": "Luni–vineri 09:00–18:00",
+      "booking_source": "https://www.implantodent.ro/contact/"
+    },
+    {
+      "id": "implantodent-constanta",
+      "name": "Implantodent",
+      "city": "Constanța",
+      "county": "Constanța",
+      "address": "Bd. Mamaia 1",
+      "phone": "0729437700",
+      "source": "https://www.implantodent.ro/contact/",
+      "phone_note": "Număr comun locațiilor Constanța și Ovidiu",
+      "booking_source": "https://www.implantodent.ro/contact/"
+    },
+    {
+      "id": "implantodent-ovidiu",
+      "name": "Implantodent",
+      "city": "Ovidiu",
+      "county": "Constanța",
+      "address": "Str. A 86",
+      "phone": "0729437700",
+      "source": "https://www.implantodent.ro/contact/",
+      "phone_note": "Număr comun locațiilor Constanța și Ovidiu",
+      "booking_source": "https://www.implantodent.ro/contact/"
+    },
+    {
+      "id": "leahu-dental-center-constanta",
+      "name": "Leahu Dental Center",
+      "city": "Constanța",
+      "county": "Constanța",
+      "address": "Bd. Mamaia 266, parter",
+      "phone": "0241549590",
+      "source": "https://leahudental.ro/contact/",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+      "email": "office@leahudental.ro",
+      "booking_source": "https://leahudental.ro/contact/"
+    }
+  ],
+  "confirmed_links": {
+    "osm-node-11727115795": {
+      "official_id": "clinica-dr-ardeleanu-cotroceni-bucuresti",
+      "evidence": "Identitate, adresa Progresului 1, domeniu și număr de programare identice."
+    },
+    "osm-node-4434318792": {
+      "official_id": "senso-dento-dristor-bucuresti",
+      "evidence": "Identitate, domeniu și adresă Dristorului 112 identice."
+    },
+    "osm-node-12546067060": {
+      "official_id": "lc-dental-bucuresti",
+      "evidence": "Identitate, domeniu și adresa Viorele 51 identice."
+    },
+    "osm-node-12196791051": {
+      "official_id": "nikosmile-bucuresti",
+      "evidence": "Nume actual NikoSmile pe domeniul clinicii indicat în OSM; același număr 25A și telefon."
+    },
+    "osm-way-1107771586": {
+      "official_id": "plaza-dent-bucuresti",
+      "evidence": "Identitate, domeniu și adresă Rostogolea 1; telefon alternativ confirmat."
+    },
+    "osm-node-12318869854": {
+      "official_id": "lyrdent-orhideea-bucuresti",
+      "evidence": "Identitate, domeniu, adresă Orhideelor 19 și telefon identice."
+    }
+  },
+  "conflicts": {
+    "osm-node-9899492465": {
+      "profile_id": "dentastyle-galati",
+      "source": "https://dentastyle.ro/",
+      "note": "Pagina cabinetului indică Str. Alexandru Lăpușneanu 28A, nu 39; punctul OSM nu este confirmat."
+    }
+  },
+  "possible_overlaps": {
+    "osm-node-10936678889": "dentalclinica-bucuresti",
+    "osm-node-4582412690": "aesthetica-cluj-napoca",
+    "osm-node-4128061527": "ayman-orthodontics-cluj-napoca",
+    "osm-node-10618572800": "implantodent-constanta",
+    "osm-node-13006606811": "leahu-dental-center-constanta"
+  },
+  "map_verified_details": {
+    "osm-node-12329486901": {
+      "name": "YTS Dental View – Colentina",
+      "kind": "Radiologie dentară și imagistică",
+      "address": "Șos. Colentina 23, bl. 1B, parter, București",
+      "phone": "0219878",
+      "source": "https://dentalview.ro/contact/",
+      "checked": "2026-12-31",
+      "services": "Radiologie dentară",
+      "email": "office@dentalview.ro",
+      "service_source": "https://dentalview.ro/",
+      "booking_note": "Pentru radiografii nu este necesară programarea; pentru alte investigații operatorul recomandă confirmarea.",
+      "identity_evidence": "Identitate, adresa, domeniu și telefon identice.",
+      "hours": "Program general publicat: luni–vineri 08:00–21:00; sâmbătă 08:00–14:00; verificați orarul centrului",
+      "hours_source": "https://dentalview.ro/contact/"
+    },
+    "osm-node-3947252936": {
+      "name": "YTS Dental View – Piața Muncii",
+      "kind": "Radiologie dentară și imagistică",
+      "address": "Șos. Mihai Bravu 223, clădirea Optidol, București",
+      "phone": "0219878",
+      "source": "https://dentalview.ro/contact/",
+      "checked": "2026-12-31",
+      "services": "Radiologie dentară",
+      "email": "office@dentalview.ro",
+      "service_source": "https://dentalview.ro/",
+      "booking_note": "Pentru radiografii nu este necesară programarea; pentru alte investigații operatorul recomandă confirmarea.",
+      "identity_evidence": "Identitate, domeniu și număr stradal identice.",
+      "hours": "Program general publicat: luni–vineri 08:00–21:00; sâmbătă 08:00–14:00; verificați orarul centrului",
+      "hours_source": "https://dentalview.ro/contact/"
+    },
+    "osm-node-4890280186": {
+      "name": "YTS Dental View – Piața Sudului",
+      "kind": "Radiologie dentară și imagistică",
+      "address": "Șos. Olteniței 87–99, et. 1, București",
+      "phone": "0219878",
+      "source": "https://dentalview.ro/contact/",
+      "checked": "2026-12-31",
+      "services": "Radiologie dentară",
+      "email": "office@dentalview.ro",
+      "service_source": "https://dentalview.ro/",
+      "booking_note": "Pentru radiografii nu este necesară programarea; pentru alte investigații operatorul recomandă confirmarea.",
+      "identity_evidence": "Numele și adresa exactă coincid cu lista operatorului.",
+      "hours": "Program general publicat: luni–vineri 08:00–21:00; sâmbătă 08:00–14:00; verificați orarul centrului",
+      "hours_source": "https://dentalview.ro/contact/"
+    },
+    "osm-node-10182384626": {
+      "name": "YTS Dental View – Bucureștii Noi",
+      "kind": "Radiologie dentară și imagistică",
+      "address": "Bd. Bucureștii Noi 53 (lista generală indică 53A, et. 1; confirmați numărul), București",
+      "phone": "0219878",
+      "source": "https://dentalview.ro/radiografie-dentara-bucurestii-noi/",
+      "checked": "2026-12-31",
+      "services": "Radiologie dentară",
+      "email": "office@dentalview.ro",
+      "service_source": "https://dentalview.ro/",
+      "booking_note": "Pentru radiografii nu este necesară programarea; pentru alte investigații operatorul recomandă confirmarea.",
+      "identity_evidence": "Nume, domeniu, telefon și aceeași locație; numărul 53/53A diferă între două pagini ale operatorului.",
+      "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–14:00",
+      "hours_source": "https://dentalview.ro/radiografie-dentara-bucurestii-noi/"
+    }
+  },
+  "source_review": [
+    {
+      "id": "osm-node-4524262790",
+      "website": "http://www.espertodentista.com/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-10603866609",
+      "website": "https://www.medici-stomatologi.ro/crisdent-consulting",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.medici-stomatologi.ro/cmi-dr-filimon-razvan",
+        "https://www.medici-stomatologi.ro/sebes"
+      ]
+    },
+    {
+      "id": "osm-node-5838912685",
+      "website": "https://cmi-dr-pantelimon.business.site",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-10173669779",
+      "website": "https://wittenberger.ro/contact/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://wittenberger.ro/contact/",
+        "https://wittenberger.ro/locatii/"
+      ]
+    },
+    {
+      "id": "osm-node-13756295858",
+      "website": "https://www.scjarad.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.scjarad.ro/contact/",
+        "https://www.scjarad.ro/ambulatoriu/"
+      ]
+    },
+    {
+      "id": "osm-node-4171860536",
+      "website": "https://www.teddycare.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-3895802588",
+      "website": "https://www.firstorthodent.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-5864909347",
+      "website": "http://sanodent.org/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-11929170248",
+      "website": "https://viziodent.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://viziodent.ro/contactati-ne/",
+        "https://viziodent.ro/pentru-pacienti/"
+      ]
+    },
+    {
+      "id": "osm-node-9999553695",
+      "website": "https://www.paginiaurii.ro/firmy/COM.+H%C4%82RMAN/q_cabinet+stomatologic+dr+voinescu+doina+srl/1/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.paginiaurii.ro/contact/",
+        "https://www.paginiaurii.ro/legalterms/"
+      ]
+    },
+    {
+      "id": "osm-node-12128443366",
+      "website": "https://www.smile.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-2614716083",
+      "website": "https://www.biodentix.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-4470940789",
+      "website": "http://www.sanodent.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-1756131618",
+      "website": "http://www.medicultaudentist.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-4209266192",
+      "website": "https://www.drcatan.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-way-1545459472",
+      "website": "https://www.deltasmile.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-12616232010",
+      "website": "https://ddsdental.ro",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://ddsdental.ro/ro/contact/",
+        "https://ddsdental.ro/ro/clinica-stomatologica/",
+        "https://ddsdental.ro/ro/despre-noi/clinica-stomatologica"
+      ]
+    },
+    {
+      "id": "osm-node-10936678889",
+      "website": "https://dentalclinica.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentalclinica-bucuresti",
+      "sources": [
+        "https://dentalclinica.ro/contact-us/",
+        "https://dentalclinica.ro/despre_noi/",
+        "https://dentalclinica.ro/echipa/"
+      ]
+    },
+    {
+      "id": "osm-node-11727115795",
+      "website": "https://clinicileardeleanu.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "clinica-dr-ardeleanu-cotroceni-bucuresti",
+      "sources": [
+        "https://edu.clinicileardeleanu.ro/contact",
+        "https://clinicileardeleanu.ro/orase/bucuresti/",
+        "https://clinicileardeleanu.ro/contact/"
+      ]
+    },
+    {
+      "id": "osm-node-5425460737",
+      "website": "https://emmadentalcare.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-3707528309",
+      "website": "https://www.fmmedident.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": []
+    },
+    {
+      "id": "osm-node-1808646522",
+      "website": "http://www.imagedent.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-3932107833",
+      "website": "https://www.imperialdent.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.imperialdent.ro/contact/",
+        "https://www.imperialdent.ro/",
+        "https://www.imperialdent.ro/despre-noi/"
+      ]
+    },
+    {
+      "id": "osm-node-5722816421",
+      "website": "https://www.highcare.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.highcare.ro/pdf/promotii-stomatologie.pdf#page=1"
+      ]
+    },
+    {
+      "id": "osm-node-12638014801",
+      "website": "https://jikodent.com/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-12546067060",
+      "website": "https://lcdental.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "lc-dental-bucuresti",
+      "sources": [
+        "https://www.lcdental.ro/",
+        "https://www.lcdental.ro/tarife.html",
+        "https://www.lcdental.ro/albire_dentara.html"
+      ]
+    },
+    {
+      "id": "osm-node-12318869854",
+      "website": "http://clinicalyrdent.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "lyrdent-orhideea-bucuresti",
+      "sources": [
+        "https://www.clinicalyrdent.ro/medicamente/contact/",
+        "https://www.clinicalyrdent.ro/contact",
+        "https://www.clinicalyrdent.ro/medicamente/program/"
+      ]
+    },
+    {
+      "id": "osm-way-1100701113",
+      "website": "https://m3dent.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://m3dent.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-12196791051",
+      "website": "https://www.dr-nicoleta-turcitu.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "nikosmile-bucuresti",
+      "sources": [
+        "https://www.dr-nicoleta-turcitu.ro/",
+        "https://www.dr-nicoleta-turcitu.ro/echipa/",
+        "https://www.dr-nicoleta-turcitu.ro/echipa/dr-nicoleta-turcitu/"
+      ]
+    },
+    {
+      "id": "osm-node-12214811169",
+      "website": "https://urgentestomatologice.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-way-1107771586",
+      "website": "https://plazadent.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "plaza-dent-bucuresti",
+      "sources": [
+        "https://plazadent.ro/contact/",
+        "https://plazadent.ro/",
+        "https://plazadent.ro/banca-transilvania/"
+      ]
+    },
+    {
+      "id": "osm-node-4434318792",
+      "website": "https://www.sensodento.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "senso-dento-dristor-bucuresti",
+      "sources": [
+        "https://www.sensodento.ro/contact/",
+        "https://www.sensodento.ro/politica-de-confidentialitate/",
+        "https://www.sensodento.ro/info-utile/"
+      ]
+    },
+    {
+      "id": "osm-node-8026543707",
+      "website": "https://soladent.info",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-11821977814",
+      "website": "https://lumoral.ro",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://lumoral.ro/wp-content/uploads/2022/07/Cards.png"
+      ]
+    },
+    {
+      "id": "osm-node-10182384626",
+      "website": "https://dentalview.ro",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/despre-noi/",
+        "https://dentalview.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-12329486901",
+      "website": "https://dentalview.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://dentalview.ro/contact/",
+        "https://dentalview.ro/despre-noi/",
+        "https://dentalview.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-3947252936",
+      "website": "https://www.dentalview.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": []
+    },
+    {
+      "id": "osm-node-12042408796",
+      "website": "https://www.zambetdent.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-4582412690",
+      "website": "https://clinica-aesthetica.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "aesthetica-cluj-napoca",
+      "sources": [
+        "https://clinica-aesthetica.ro/contact/",
+        "https://clinica-aesthetica.ro/termeni-si-conditii/"
+      ]
+    },
+    {
+      "id": "osm-node-8257484111",
+      "website": "https://www.arialdent.com/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-4128061527",
+      "website": "https://cabinetortodontic.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "ayman-orthodontics-cluj-napoca",
+      "sources": [
+        "https://cabinetortodontic.ro/contact.html",
+        "https://cabinetortodontic.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-8257938810",
+      "website": "https://www.dentavision.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-6356373118",
+      "website": "http://www.maseluta.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-2671968924",
+      "website": "https://www.facebook.com/pages/CMI-Dr-Maghear-Andrei-Stefan",
+      "checked": "2026-12-31",
+      "result": "blocked",
+      "sources": [
+        "https://www.facebook.com/business/help/698045821051774"
+      ]
+    },
+    {
+      "id": "osm-node-3406137493",
+      "website": "https://kreativdentalurania.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-11357704315",
+      "website": "http://www.m-estetic.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-8010209653",
+      "website": "https://cermed.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://cermed.ro/en/contact/",
+        "https://cermed.ro/"
+      ]
+    },
+    {
+      "id": "osm-way-876449564",
+      "website": "https://dentalcity.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://dentalcity.ro/contact/",
+        "https://dentalcity.ro/preturi/"
+      ]
+    },
+    {
+      "id": "osm-way-1155017816",
+      "website": "https://dentalcity.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://dentalcity.ro/contact/",
+        "https://dentalcity.ro/preturi/"
+      ]
+    },
+    {
+      "id": "osm-node-10618572800",
+      "website": "https://www.implantodent.ro/contact/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "implantodent-constanta",
+      "sources": [
+        "https://www.implantodent.ro/contact/",
+        "https://www.implantodent.ro/clinici/constanta/"
+      ]
+    },
+    {
+      "id": "osm-node-13006606811",
+      "website": "https://leahudental.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "leahu-dental-center-constanta",
+      "sources": [
+        "https://leahudental.ro/politica-de-confidentialitate/",
+        "https://leahudental.ro/contact/"
+      ]
+    },
+    {
+      "id": "osm-node-8290432794",
+      "website": "https://www.tudent.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-9287972847",
+      "website": "https://dotadent.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-10209533723",
+      "website": "http://whdent.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-way-446401905",
+      "website": "https://www.facebook.com/mndentalgroup",
+      "checked": "2026-12-31",
+      "result": "blocked",
+      "sources": [
+        "https://www.facebook.com/business/help/698045821051774"
+      ]
+    },
+    {
+      "id": "osm-node-9899492465",
+      "website": "https://dentastyle.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentastyle-galati",
+      "sources": [
+        "https://dentastyle.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-4761205183",
+      "website": "https://www.facebook.com/CMIDrCheluCosminAlin/?fref=ts",
+      "checked": "2026-12-31",
+      "result": "blocked",
+      "sources": [
+        "https://www.facebook.com/business/help/698045821051774"
+      ]
+    },
+    {
+      "id": "osm-node-3175072318",
+      "website": "http://www.udvarhelyifogaszat.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-way-334681247",
+      "website": "https://dentistiasi.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://dentistiasi.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-14016715801",
+      "website": "https://digiray.ro/",
+      "checked": "2026-12-31",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://digiray.ro/contact/",
+        "https://digiray.ro/programari/"
+      ]
+    },
+    {
+      "id": "osm-node-4090008724",
+      "website": "https://www.sadighian.ro/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.sadighian.ro/wp-content/uploads/2016/08/FII-MEDICUL-TAU-STOMATOLOG_SADIGHIAN.pdf#page=2",
+        "https://www.sadighian.ro/politica-confidentialitate/"
+      ]
+    },
+    {
+      "id": "osm-node-9481223139",
+      "website": "https://dentexpert.com.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-14394778801",
+      "website": "https://ro.linkedin.com/in/dumitrescu-codrut-catalin-1762912a",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://ro.linkedin.com/in/av-petruta-popescu-ciobanu-541a191a1",
+        "https://ro.linkedin.com/company/bipa-romania-drogheria"
+      ]
+    },
+    {
+      "id": "osm-node-13006850462",
+      "website": "https://simetria-medical.ro",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.simetria-medical.ro/despre-noi",
+        "https://www.simetria-medical.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-7415397538",
+      "website": "https://wiessdental.business.site/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-620038725",
+      "website": "http://www.fagetan.ro/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-2688242423",
+      "website": "https://stomatologrosca.wordpress.com/",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-4370305896",
+      "website": "http://www.deodent.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-2720476636",
+      "website": "http://www.calivitavelcu.ro/cabinet-stomatologic.html",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-4397493694",
+      "website": "https://dentapple.com/",
+      "checked": "2026-12-31",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://dentapple.com/contact",
+        "https://dentapple.com/en"
+      ]
+    },
+    {
+      "id": "osm-node-5935692585",
+      "website": "http://www.dentist-tim.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-13808559400",
+      "website": "https://policlinicavictoria.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    },
+    {
+      "id": "osm-node-13147561768",
+      "website": "https://silverdental.ro",
+      "checked": "2026-12-31",
+      "result": "no_indexed_result",
+      "sources": []
+    }
+  ],
+  "notes": [
+    "Only exact verified addresses and first-party sources promoted. Hours of network call centers are not automatically copied to branches.",
+    "Other sources may be indexed but do not establish an additional point of care."
+  ]
+}

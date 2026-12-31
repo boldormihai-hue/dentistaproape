@@ -158,5 +158,29 @@
   "osm-way-889567915": {
     "official_id": "dental-hospital-romania-dristor-bucuresti",
     "evidence": "Identical provider name and exact Str. Răcari 5 location, confirmed by operator: https://dentalro.ro/spitalul-de-stomatologie-4/"
+  },
+  "osm-node-11727115795": {
+    "official_id": "clinica-dr-ardeleanu-cotroceni-bucuresti",
+    "evidence": "Identitate, adresa Progresului 1, domeniu și număr de programare identice."
+  },
+  "osm-node-4434318792": {
+    "official_id": "senso-dento-dristor-bucuresti",
+    "evidence": "Identitate, domeniu și adresă Dristorului 112 identice."
+  },
+  "osm-node-12546067060": {
+    "official_id": "lc-dental-bucuresti",
+    "evidence": "Identitate, domeniu și adresa Viorele 51 identice."
+  },
+  "osm-node-12196791051": {
+    "official_id": "nikosmile-bucuresti",
+    "evidence": "Nume actual NikoSmile pe domeniul clinicii indicat în OSM; același număr 25A și telefon."
+  },
+  "osm-way-1107771586": {
+    "official_id": "plaza-dent-bucuresti",
+    "evidence": "Identitate, domeniu și adresă Rostogolea 1; telefon alternativ confirmat."
+  },
+  "osm-node-12318869854": {
+    "official_id": "lyrdent-orhideea-bucuresti",
+    "evidence": "Identitate, domeniu, adresă Orhideelor 19 și telefon identice."
   }
 }
