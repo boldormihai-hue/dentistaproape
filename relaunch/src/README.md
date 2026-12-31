@@ -45,3 +45,6 @@ Additional 118 map lead searches produced explicitly sourced clinic points, inde
 
 ### Sixth review pass (2026-12-31)
 70 named map leads searched individually plus the second Rodenta record examined against provider branches. 30 documented profile additions; exact map links, address conflicts, and explicit scope annotations preserved. Evidence and dispositions: `../review/completion/recovery-round6-2026-12-31.json`. No live deployment is performed by CI.
+
+### Seventh review pass (2026-12-31)
+100 additional map leads reviewed individually; 26 new documented clinic points, 23 map-to-profile links, four conflicting addresses retained as distinct unconfirmed map points, one first-party radiology addition, three scope annotations, and two historical legal-entity associations. Renamed clinic at the same address/phone retains its existing ARTEM Dental URL. See `../review/completion/recovery-round7-2026-12-31.json` for source checks; no deploy performed by CI.
