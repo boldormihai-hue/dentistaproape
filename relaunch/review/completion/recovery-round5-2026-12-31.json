@@ -1,0 +1,2801 @@
+{
+  "checked": "2026-12-31",
+  "base_commit": "4cd30e313a1082e8e80dee91b69d216a1e197380",
+  "new": [
+    {
+      "id": "dentone-campulung",
+      "name": "DentOne Clinic",
+      "city": "Câmpulung",
+      "county": "Argeș",
+      "address": "Str. Maior Giurăscu 3",
+      "phone": "0799009390",
+      "source": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+      "email": "receptie@dentoneclinic.ro",
+      "hours": "Luni–joi 09:00–19:00; vineri–duminică închis",
+      "services": [
+        "Radiologie dentară",
+        "Tratament carii",
+        "Endodonție",
+        "Protetică",
+        "Chirurgie dentară",
+        "Implantologie",
+        "Parodontologie",
+        "Stomatologie copii",
+        "Ortodonție",
+        "Profilaxie"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Tratament carii": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Endodonție": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Protetică": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Chirurgie dentară": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Implantologie": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Parodontologie": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Stomatologie copii": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Ortodonție": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Profilaxie": "https://dentoneclinic.ro/contact/index.php?pag=contact"
+      }
+    },
+    {
+      "id": "clever-dental-bucuresti",
+      "name": "Clever Dental",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Jiului 15, sector 1",
+      "phone": "0750847798",
+      "source": "https://www.cleverdental.ro/",
+      "email": "cleverdentalclinic@gmail.com",
+      "hours": "Luni–vineri 09:00–21:00"
+    },
+    {
+      "id": "dentarbre-dental-clinic-bucuresti",
+      "name": "DentArbre Dental Clinic",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Colentina 16, bl. A1, sector 2",
+      "phone": "0787877799",
+      "source": "https://www.dentarbre.com/ro/contacte",
+      "email": "contact@dentarbre.com",
+      "hours": "Luni, marți, joi 12:30–20:30; miercuri și vineri 09:30–17:30",
+      "price_source": "https://www.dentarbre.com/ro/preturi-servicii-stomatologice",
+      "services": [
+        "Implantologie",
+        "Profilaxie",
+        "Chirurgie dentară",
+        "Ortodonție",
+        "Estetică dentară",
+        "Protetică",
+        "Tratament carii",
+        "Endodonție",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Implantologie": "https://www.dentarbre.com/ro/servicii",
+        "Profilaxie": "https://www.dentarbre.com/ro/servicii",
+        "Chirurgie dentară": "https://www.dentarbre.com/ro/servicii",
+        "Ortodonție": "https://www.dentarbre.com/ro/servicii",
+        "Estetică dentară": "https://www.dentarbre.com/ro/servicii",
+        "Protetică": "https://www.dentarbre.com/ro/servicii",
+        "Tratament carii": "https://www.dentarbre.com/ro/servicii",
+        "Endodonție": "https://www.dentarbre.com/ro/servicii",
+        "Stomatologie copii": "https://www.dentarbre.com/ro/servicii"
+      }
+    },
+    {
+      "id": "dinfinity-dealu-bradului-bucuresti",
+      "name": "Dinfinity – Dealul Bradului",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Dealul Bradului 97, bl. S7, parter, sector 4",
+      "phone": "0755157313",
+      "source": "https://dinfinity.ro/contact/",
+      "phone_note": "Număr public de contact al clinicii, confirmă locația",
+      "email": "contact@dinfinity.ro",
+      "hours": "Program publicat pe pagina comună: L–V 08:00–21:00; S 08:00–14:00, confirmați pentru locație",
+      "booking_source": "https://dinfinity.ro/contact/"
+    },
+    {
+      "id": "dinfinity-jilavei-bucuresti",
+      "name": "Dinfinity – Jilavei",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Jilavei 72, parter, sector 4",
+      "phone": "0755157313",
+      "source": "https://dinfinity.ro/contact/",
+      "phone_note": "Număr public de contact al clinicii, confirmă locația",
+      "email": "contact@dinfinity.ro",
+      "hours": "Program publicat pe pagina comună: L–V 08:00–21:00; S 08:00–14:00, confirmați pentru locație",
+      "booking_source": "https://dinfinity.ro/contact/"
+    },
+    {
+      "id": "dentvision-drumul-taberei-bucuresti",
+      "name": "DentVision L1",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Taberei 71, bl. TD42, sector 6",
+      "phone": "0723156293",
+      "source": "https://www.dentvision.ro/",
+      "email": "radutiu_bogdan@yahoo.com",
+      "hours": "Luni–vineri 10:00–20:00"
+    },
+    {
+      "id": "dentvision-moinesti-bucuresti",
+      "name": "DentVision L2",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Moinești 8, bl. 202",
+      "phone": "0724507886",
+      "source": "https://www.dentvision.ro/",
+      "email": "radutiu_bogdan@yahoo.com",
+      "hours": "Luni–vineri 13:00–21:00"
+    },
+    {
+      "id": "qmed-brancoveanu-bucuresti",
+      "name": "Qmed – Brâncoveanu",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Iarba Câmpului 2, sector 4",
+      "phone": "0766349559",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "office@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/"
+    },
+    {
+      "id": "qmed-resita-bucuresti",
+      "name": "Qmed – Reșița",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Reșița 37, bl. A5, sc. J, ap. 136, sector 4",
+      "phone": "0214507283",
+      "source": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+      "email": "resita@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": [
+        "Stomatologie generală",
+        "Protetică",
+        "Ortodonție",
+        "Urgențe stomatologice"
+      ],
+      "service_sources": {
+        "Stomatologie generală": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "Protetică": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "Ortodonție": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "Urgențe stomatologice": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/"
+      }
+    },
+    {
+      "id": "qmed-radiologie-bucuresti",
+      "name": "Qmed – Petrolului",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Petrolului 2A, sector 4",
+      "phone": "0216830828",
+      "source": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+      "email": "radiologie@qmed.ro",
+      "hours": "Luni–vineri 08:00–20:30",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": [
+        "Radiologie dentară",
+        "Ortodonție",
+        "Parodontologie",
+        "Stomatologie generală",
+        "Implantologie",
+        "Endodonție",
+        "Chirurgie dentară"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Ortodonție": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Parodontologie": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Stomatologie generală": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Implantologie": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Endodonție": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Chirurgie dentară": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/"
+      }
+    },
+    {
+      "id": "qmed-oltenitei-popesti-leordeni",
+      "name": "Qmed – Olteniței",
+      "city": "Popești-Leordeni",
+      "county": "Ilfov",
+      "address": "Str. Olteniței 66, et. 1 și 2",
+      "phone": "0786108873",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "popesti@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/"
+    },
+    {
+      "id": "qmed-fermei-popesti-leordeni",
+      "name": "Qmed – Drumul Fermei",
+      "city": "Popești-Leordeni",
+      "county": "Ilfov",
+      "address": "Drumul Fermei 80",
+      "phone": "0744425730",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "popesti.nou@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/"
+    },
+    {
+      "id": "qmed-tineretului-bucuresti",
+      "name": "Qmed – Tineretului",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Constantin Rădulescu-Motru 13, sector 4",
+      "phone": "0752291532",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "office@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/"
+    },
+    {
+      "id": "borhanci-dental-cluj-napoca",
+      "name": "Borhanci Dental",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Bocskai István 4, spațiul comercial 2",
+      "phone": "0771286062",
+      "source": "https://borhancidental.ro/"
+    },
+    {
+      "id": "cmi-dr-anca-florea-targu-mures",
+      "name": "CMI Dr. Anca Florea",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Bd. 1 Decembrie 1918 nr. 223, ap. 1",
+      "phone": "0745017058",
+      "source": "https://www.stomatologiemures.ro/contact.html",
+      "email": "ancaflorea2000@yahoo.com",
+      "services": [
+        "Ortodonție",
+        "Profilaxie",
+        "Tratament carii",
+        "Parodontologie",
+        "Chirurgie dentară",
+        "Protetică",
+        "Estetică dentară",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.stomatologiemures.ro/",
+        "Profilaxie": "https://www.stomatologiemures.ro/",
+        "Tratament carii": "https://www.stomatologiemures.ro/",
+        "Parodontologie": "https://www.stomatologiemures.ro/",
+        "Chirurgie dentară": "https://www.stomatologiemures.ro/",
+        "Protetică": "https://www.stomatologiemures.ro/",
+        "Estetică dentară": "https://www.stomatologiemures.ro/",
+        "Stomatologie copii": "https://www.stomatologiemures.ro/"
+      }
+    },
+    {
+      "id": "szava-dent-targu-mures",
+      "name": "Száva Dent",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Str. Bolyai 16, ap. 6",
+      "phone": "0728024983",
+      "source": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+      "email": "office@chirodermatologie.ro",
+      "services": [
+        "Estetică dentară",
+        "Ortodonție",
+        "Stomatologie copii",
+        "Parodontologie",
+        "Endodonție",
+        "Protetică",
+        "Tratament carii",
+        "Profilaxie"
+      ],
+      "service_sources": {
+        "Estetică dentară": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Ortodonție": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Stomatologie copii": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Parodontologie": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Endodonție": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Protetică": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Tratament carii": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Profilaxie": "https://chirodermatologie.ro/stomatologie-targu-mures/"
+      }
+    },
+    {
+      "id": "zip-dent-ramnicu-valcea",
+      "name": "ZIP DENT",
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "address": "Str. Eugen Ciorăscu 100, parter",
+      "phone": "0759831762",
+      "source": "https://zipdent.ro/contact-zip-dent/",
+      "email": "office@zipdent.ro",
+      "contact_source": "https://zipdent.ro/servicii/",
+      "hours": "Luni–vineri 09:00–19:00",
+      "hours_source": "https://zipdent.ro/servicii/",
+      "services_directory": "https://zipdent.ro/servicii/",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://zipdent.ro/servicii/"
+      }
+    },
+    {
+      "id": "zip-dent-francesti",
+      "name": "ZIP DENT",
+      "city": "Frâncești",
+      "county": "Vâlcea",
+      "address": "Dispensarul Uman, etaj 1, comuna Frâncești",
+      "phone": "0759831762",
+      "source": "https://zipdent.ro/contact-zip-dent/",
+      "phone_note": "Număr public de contact al clinicii ZIP DENT din Râmnicu Vâlcea; solicitați confirmarea programării la Frâncești",
+      "email": "office@zipdent.ro",
+      "contact_source": "https://zipdent.ro/servicii/"
+    },
+    {
+      "id": "dental-clinic-vajda-targu-mures",
+      "name": "Dental Clinic Vajda",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Str. Armoniei 45",
+      "phone": "0265249077",
+      "source": "https://www.vajdadent.ro/contact",
+      "email": "vajdaorsolya2000@yahoo.com",
+      "services": [
+        "Endodonție",
+        "Protetică",
+        "Tratament carii",
+        "Igienizare dentară",
+        "Albire dentară",
+        "Stomatologie copii",
+        "Ortodonție",
+        "Estetică dentară"
+      ],
+      "service_sources": {
+        "Endodonție": "https://www.vajdadent.ro/despre-noi",
+        "Protetică": "https://www.vajdadent.ro/despre-noi",
+        "Tratament carii": "https://www.vajdadent.ro/despre-noi",
+        "Igienizare dentară": "https://www.vajdadent.ro/despre-noi",
+        "Albire dentară": "https://www.vajdadent.ro/despre-noi",
+        "Stomatologie copii": "https://www.vajdadent.ro/despre-noi",
+        "Ortodonție": "https://www.vajdadent.ro/despre-noi",
+        "Estetică dentară": "https://www.vajdadent.ro/despre-noi"
+      }
+    },
+    {
+      "id": "soladent-bucuresti",
+      "name": "Soladent",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Ion Mihalache 150A, ap. 1, sector 1",
+      "phone": "0722289110",
+      "source": "https://www.soladent.ro/contact/",
+      "email": "contact@soladent.ro",
+      "hours": "Luni–vineri 09:00–19:00",
+      "price_source": "https://www.soladent.ro/tarife/",
+      "services": [
+        "Ortodonție",
+        "Estetică dentară",
+        "Protetică",
+        "Implantologie",
+        "Parodontologie",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.soladent.ro/",
+        "Estetică dentară": "https://www.soladent.ro/",
+        "Protetică": "https://www.soladent.ro/",
+        "Implantologie": "https://www.soladent.ro/",
+        "Parodontologie": "https://www.soladent.ro/",
+        "Stomatologie copii": "https://www.soladent.ro/"
+      }
+    },
+    {
+      "id": "intermedica-high-care-bucuresti",
+      "name": "Intermedica High Care",
+      "city": "București",
+      "county": "București",
+      "address": "Calea Vitan 28, et. 5, sector 3",
+      "phone": "0730005687",
+      "source": "https://highcare.ro/contact/",
+      "email": "clinica@highcare.ro",
+      "hours": "Luni, miercuri, vineri 09:00–17:00; marți și joi 11:00–19:00",
+      "booking_source": "https://highcare.ro/programare/"
+    },
+    {
+      "id": "dr-emil-ardelean-cluj-napoca",
+      "name": "Dr. Emil Ardelean",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Calea Dorobanților 102",
+      "phone": "0745268761",
+      "source": "https://emilardelean.ro/contact/",
+      "email": "ardelean.emil@gmail.com",
+      "hours": "Luni, miercuri și vineri 09:30–14:00; marți și joi 13:30–19:00",
+      "services": [
+        "Tratament carii",
+        "Endodonție",
+        "Parodontologie",
+        "Chirurgie dentară",
+        "Implantologie",
+        "Albire dentară"
+      ],
+      "service_sources": {
+        "Tratament carii": "https://emilardelean.ro/",
+        "Endodonție": "https://emilardelean.ro/",
+        "Parodontologie": "https://emilardelean.ro/",
+        "Chirurgie dentară": "https://emilardelean.ro/",
+        "Implantologie": "https://emilardelean.ro/",
+        "Albire dentară": "https://emilardelean.ro/"
+      }
+    },
+    {
+      "id": "arial-dent-cluj-napoca",
+      "name": "Arial Dent",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Vasile Lupu 14",
+      "phone": "0264550048",
+      "source": "https://arialdent.com/",
+      "services": [
+        "Stomatologie generală",
+        "Chirurgie dentară",
+        "Ortodonție"
+      ],
+      "service_sources": {
+        "Stomatologie generală": "https://arialdent.com/",
+        "Chirurgie dentară": "https://arialdent.com/",
+        "Ortodonție": "https://arialdent.com/"
+      }
+    },
+    {
+      "id": "wh-dent-craiova",
+      "name": "W&H Dent",
+      "city": "Craiova",
+      "county": "Dolj",
+      "address": "Bd. Decebal 9, parter",
+      "phone": "0799033569",
+      "source": "https://whdentstoma.com/cabinete/",
+      "hours": "Luni–vineri 09:00–19:00; sâmbătă 10:00–14:00",
+      "geo": {
+        "lat": 44.31485511941563,
+        "lon": 23.832754540571578,
+        "source": "https://whdentstoma.com/cabinete/"
+      }
+    },
+    {
+      "id": "wh-dent-branesti-gorj",
+      "name": "W&H Dent",
+      "city": "Brănești",
+      "county": "Gorj",
+      "address": "Str. Eroilor 2A (DN 66)",
+      "phone": "0758284518",
+      "source": "https://whdentstoma.com/cabinet-branesti/",
+      "hours": "Luni–vineri 09:00–19:00",
+      "cas_snapshot": {
+        "provider": "W&H DENT S.R.L.",
+        "county": "Gorj",
+        "date": "2026-03-31",
+        "entity_source": "https://whdentstoma.com/noutati/"
+      }
+    },
+    {
+      "id": "dentapple-timisoara",
+      "name": "DentApple Clinic",
+      "city": "Timișoara",
+      "county": "Timiș",
+      "address": "Calea Bogdăneștilor 22",
+      "phone": "0720061509",
+      "source": "https://www.dentapple.ro/",
+      "email": "clinica@dentapple.ro",
+      "services": [
+        "Ortodonție"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.dentapple.ro/"
+      }
+    },
+    {
+      "id": "advanced-dentistry-bucuresti",
+      "name": "Advanced Dentistry",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Libertății 12",
+      "phone": "0314338311",
+      "source": "https://smile.ro/contact/",
+      "hours": "Luni–joi 11:00–22:00; vineri 11:00–19:00",
+      "booking_source": "https://smile.ro/contact/"
+    },
+    {
+      "id": "clinica-dentara-victoria-ramnicu-valcea",
+      "name": "Clinica Dentară Victoria",
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "address": "Str. Știrbei Vodă 7",
+      "phone": "0350419555",
+      "source": "https://clinicavictoria.ro/ramnicu-valcea/contact/",
+      "email": "rmvalcea@clinicavictoria.ro",
+      "hours": "Luni 12:00–20:00; marți–joi 08:00–20:00; vineri 08:00–16:00"
+    },
+    {
+      "id": "dentexpert-targu-mures",
+      "name": "DentExpert",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Bd. 1848 nr. 20E, ap. 1–2",
+      "phone": "0728304084",
+      "source": "https://dentexpert.ro/contact/",
+      "email": "dentexpert@dentexpert.ro",
+      "hours": "Luni–vineri 08:30–20:00",
+      "booking_source": "https://dentexpert.ro/contact/",
+      "cas_snapshot": {
+        "provider": "DENTEXPERT",
+        "county": "Mureș",
+        "date": "2026-03-31",
+        "entity_source": "https://dentexpert.ro/gdpr/"
+      },
+      "services": [
+        "Profilaxie",
+        "Estetică dentară",
+        "Stomatologie copii",
+        "Tratament carii",
+        "Ortodonție",
+        "Implantologie",
+        "Albire dentară"
+      ],
+      "service_sources": {
+        "Profilaxie": "https://dentexpert.ro/servicii/",
+        "Estetică dentară": "https://dentexpert.ro/servicii/",
+        "Stomatologie copii": "https://dentexpert.ro/servicii/",
+        "Tratament carii": "https://dentexpert.ro/servicii/",
+        "Ortodonție": "https://dentexpert.ro/servicii/",
+        "Implantologie": "https://dentexpert.ro/servicii/",
+        "Albire dentară": "https://dentexpert.ro/servicii/"
+      }
+    },
+    {
+      "id": "simetria-orthodontics-bucuresti",
+      "name": "Simetria Orthodontics",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Giacomo Puccini 8A, et. 3",
+      "phone": "0759572215",
+      "source": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala",
+      "email": "office@simetria-medical.ro",
+      "services": [
+        "Ortodonție",
+        "Stomatologie generală",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala",
+        "Stomatologie generală": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala",
+        "Stomatologie copii": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala"
+      }
+    },
+    {
+      "id": "simetria-ploiesti",
+      "name": "Simetria Family Medical Clinic",
+      "city": "Ploiești",
+      "county": "Prahova",
+      "address": "Str. Vlad Țepeș 37, et. 1",
+      "phone": "0726300444",
+      "source": "https://www.simetria-medical.ro/servicii/stomatologie-generala",
+      "email": "office@simetria-medical.ro",
+      "price_source": "https://www.simetria-medical.ro/medici/monica-stavar",
+      "services": [
+        "Stomatologie generală"
+      ],
+      "service_sources": {
+        "Stomatologie generală": "https://www.simetria-medical.ro/servicii/stomatologie-generala"
+      }
+    },
+    {
+      "id": "excel-dent-drumul-taberei-bucuresti",
+      "name": "ExcelDent",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Taberei 120, bl. OD1",
+      "phone": "0217453384",
+      "source": "https://exceldent.clinic/contact/",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+      "price_source": "https://exceldent.clinic/lista-de-preturi/",
+      "services": [
+        "Stomatologie copii",
+        "Ortodonție",
+        "Estetică dentară",
+        "Parodontologie",
+        "Protetică",
+        "Endodonție",
+        "Profilaxie",
+        "Implantologie",
+        "Chirurgie dentară"
+      ],
+      "service_sources": {
+        "Stomatologie copii": "https://exceldent.clinic/",
+        "Ortodonție": "https://exceldent.clinic/",
+        "Estetică dentară": "https://exceldent.clinic/",
+        "Parodontologie": "https://exceldent.clinic/",
+        "Protetică": "https://exceldent.clinic/",
+        "Endodonție": "https://exceldent.clinic/",
+        "Profilaxie": "https://exceldent.clinic/",
+        "Implantologie": "https://exceldent.clinic/",
+        "Chirurgie dentară": "https://exceldent.clinic/"
+      }
+    },
+    {
+      "id": "stoma-ortho-plus-targu-mures",
+      "name": "Stoma Ortho Plus",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Str. Secerei 35",
+      "phone": "0770558499",
+      "source": "https://stomaorthoplus.ro/contact/",
+      "email": "office@stomaorthoplus.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://stomaorthoplus.ro/contact/",
+      "services": [
+        "Ortodonție",
+        "Protetică",
+        "Profilaxie",
+        "Tratament carii",
+        "Endodonție",
+        "Chirurgie dentară",
+        "Implantologie"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://stomaorthoplus.ro/",
+        "Protetică": "https://stomaorthoplus.ro/",
+        "Profilaxie": "https://stomaorthoplus.ro/",
+        "Tratament carii": "https://stomaorthoplus.ro/",
+        "Endodonție": "https://stomaorthoplus.ro/",
+        "Chirurgie dentară": "https://stomaorthoplus.ro/",
+        "Implantologie": "https://stomaorthoplus.ro/"
+      },
+      "address_note": "Adresa provine din harta integrată pe pagina oficială."
+    }
+  ],
+  "confirmed_links": {
+    "osm-node-13825273281": {
+      "official_id": "dentone-campulung",
+      "evidence": "Nume, adresă exactă și număr de telefon coincid cu pagina clinicii."
+    },
+    "osm-node-11793072270": {
+      "official_id": "dentarbre-dental-clinic-bucuresti",
+      "evidence": "Nume, adresă exactă și număr de telefon coincid."
+    },
+    "osm-node-13008507488": {
+      "official_id": "dinfinity-dealu-bradului-bucuresti",
+      "evidence": "Nume, strada și număr de telefon identice; operatorul are altă filială pe altă stradă."
+    },
+    "osm-node-12042408794": {
+      "official_id": "dentvision-moinesti-bucuresti",
+      "evidence": "Medicul este în echipa oficială, același telefon individual și adresă Moinești 8 la L2."
+    },
+    "osm-node-2288470853": {
+      "official_id": "qmed-resita-bucuresti",
+      "evidence": "Nume, adresă exactă și număr comun de programări identice."
+    },
+    "osm-node-9734227962": {
+      "official_id": "borhanci-dental-cluj-napoca",
+      "evidence": "Nume, adresă exactă și telefon identice."
+    },
+    "osm-node-9481667438": {
+      "official_id": "cmi-dr-anca-florea-targu-mures",
+      "evidence": "Nume medic, adresa exactă și telefon identice."
+    },
+    "osm-node-7010823155": {
+      "official_id": "szava-dent-targu-mures",
+      "evidence": "Denumire din titlul paginii proprii și adresă Bolyai 16 coincid; telefonul oficial diferă."
+    },
+    "osm-node-10923529279": {
+      "official_id": "zip-dent-ramnicu-valcea",
+      "evidence": "Nume, stradă și telefon identice; locația Frâncești este într-o altă localitate."
+    },
+    "osm-node-10563314138": {
+      "official_id": "dental-clinic-vajda-targu-mures",
+      "evidence": "Nume, adresă exactă și telefon identice."
+    },
+    "osm-node-8500256218": {
+      "official_id": "soladent-bucuresti",
+      "evidence": "Nume, adresă exactă 150A și orar coincid cu sursa clinicii."
+    },
+    "osm-node-9481223139": {
+      "official_id": "dentexpert-targu-mures",
+      "evidence": "Nume, adresă exactă și număr OSM confirmat în politica de confidențialitate oficială."
+    },
+    "osm-node-4397493694": {
+      "official_id": "dentapple-timisoara",
+      "evidence": "Nume, stradă și telefon identice pe noul site.ro; vechiul domeniu .com este neasociat."
+    },
+    "osm-node-10272229855": {
+      "official_id": "stoma-ortho-plus-targu-mures",
+      "evidence": "Nume și adresa exactă Secerei 35, publicată în harta integrată pe pagina oficială; telefonul afișat este cel actual publicat."
+    },
+    "osm-node-10209533723": {
+      "official_id": "wh-dent-craiova",
+      "evidence": "Nume și localitate unice; coordonatele publicate de operator sunt la circa 64 m de punctul OSM, fără adresă contradictorie. Numărul public actual diferă."
+    }
+  },
+  "conflicts": {
+    "osm-node-10743323643": {
+      "profile_id": "clever-dental-bucuresti",
+      "source": "https://www.cleverdental.ro/",
+      "note": "Clinica indică Str. Jiului 15, nu 17; același număr de telefon. Punctul cartografic nu este confirmat."
+    },
+    "osm-node-8026543707": {
+      "profile_id": "soladent-bucuresti",
+      "source": "https://www.soladent.ro/contact/",
+      "note": "Pagina clinicii indică Bd. Ion Mihalache 150A, nu 150; punctul cartografic nu este confirmat."
+    }
+  },
+  "possible_overlaps": {
+    "osm-node-12128443366": "advanced-dentistry-bucuresti",
+    "osm-node-5722816421": "intermedica-high-care-bucuresti",
+    "osm-node-8257484111": "arial-dent-cluj-napoca",
+    "osm-node-6356373118": "dr-emil-ardelean-cluj-napoca",
+    "osm-node-13808559400": "clinica-dentara-victoria-ramnicu-valcea",
+    "osm-node-11573016846": "simetria-orthodontics-bucuresti",
+    "osm-node-13006850462": "simetria-ploiesti",
+    "osm-node-4132672399": "excel-dent-drumul-taberei-bucuresti"
+  },
+  "scope_annotations": {
+    "osm-way-1100701113": {
+      "label": "Centru de consultații, tratament în altă țară",
+      "note": "Operatorul precizează că evaluarea inițială și planul se fac la București, iar intervențiile și tratamentele se efectuează la clinica din Sofia. Nu este confirmat un cabinet de tratament la această adresă.",
+      "source": "https://m3dent.ro/",
+      "checked": "2026-12-31"
+    },
+    "osm-node-8010209653": {
+      "label": "Serviciu stomatologic al rețelei; punct de lucru neconfirmat",
+      "note": "Cermed descrie servicii stomatologice și două adrese de contact. Nu am stabilit din această pagină la care adresă se prestează efectiv stomatologia.",
+      "source": "https://cermed.ro/servicii/stomatologie-constanta/",
+      "checked": "2026-12-31"
+    },
+    "osm-node-11929170248": {
+      "label": "Centru de radiologie, adresă cartografică insuficientă",
+      "note": "Operatorul publică mai multe centre de radiologie dentară în Brașov. Înregistrarea cartografică nu indică adresă sau telefon, astfel nu confirmăm unul dintre punctele de lucru.",
+      "source": "https://viziodent.ro/contactati-ne/",
+      "checked": "2026-12-31"
+    },
+    "osm-node-4132672399": {
+      "label": "Posibilă altă locație",
+      "note": "Site-ul ExcelDent descrie cabinetul de pe Drumul Taberei 120. Nu confirmăm că punctul din Bd. Constantin Brâncoveanu este același cabinet.",
+      "source": "https://exceldent.clinic/contact/",
+      "checked": "2026-12-31"
+    }
+  },
+  "map_verified_details": {
+    "osm-node-13403839753": {
+      "name": "DigiRay – Nicolae Titulescu",
+      "kind": "Radiologie dentară și imagistică",
+      "address": "Bd. Nicolae Titulescu 18, Cluj-Napoca (OSM indică 18A; confirmați accesul)",
+      "phone": "0773376705",
+      "source": "https://digiray.ro/cluj-napoca/",
+      "checked": "2026-12-31",
+      "services": "Radiologie dentară",
+      "hours": "Luni–vineri 08:00–19:30; sâmbătă 09:00–12:30",
+      "hours_source": "https://digiray.ro/cluj-napoca/",
+      "booking_note": "Pentru radiografii nu este nevoie de programare; fotografiile ortodontice și scanările intraorale necesită programare.",
+      "service_source": "https://digiray.ro/cluj-napoca/",
+      "identity_evidence": "Același număr unic al filialei, aceeași stradă; numărul stradal 18/18A diferă. Sursa operatorului indică 18."
+    }
+  },
+  "historical_association_updates": {
+    "estetical-dentis-dr-vesa-oradea": {
+      "provider": "ESTETICAL DENTIS DR,VESA",
+      "county": "Bihor",
+      "date": "2026-03-31",
+      "entity_source": "https://esteticaldentis.ro/politica-de-confidentialitate/"
+    },
+    "para-luxadent-timisoara": {
+      "provider": "S.C. PARA-LUXADENT S.R.L.",
+      "county": "Timiș",
+      "date": "2026-03-31",
+      "entity_source": "https://paraluxadent.ro/termeni-si-conditii/"
+    }
+  },
+  "source_review": [
+    {
+      "id": "osm-node-8728639518",
+      "name": "DemiDent",
+      "city": "Arad",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N8728639518",
+        "https://tripgo.ro/firma/demident-arad/",
+        "https://www.doctori.biz/arad/doctor-cabinet-medical-individual-stomatologie-demident-dr-demian-daniel-eugen-cui19334109.html",
+        "https://consultamedic.ro/clinici/demident-arad"
+      ]
+    },
+    {
+      "id": "osm-node-8647605517",
+      "name": "Dr. Corina Lupu",
+      "city": "Arad",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://romania-streets.openalfa.com/arad_arad/health",
+        "https://www.scribd.com/document/412345481/participanti-luna-colgate-adresa-cabinet-pdf"
+      ]
+    },
+    {
+      "id": "osm-node-2578482302",
+      "name": "Cmi dr nistor ovidiu",
+      "city": "Pecica",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N2578482302",
+        "https://www.cjarad.ro/wp-content/uploads/2025/07/Anexa-9-2.pdf#page=41",
+        "https://www.cjarad.ro/wp-content/uploads/2025/07/Anexa-9-1.pdf#page=41",
+        "https://romania-streets.openalfa.com/streets/strada-422-pecica-pecica"
+      ]
+    },
+    {
+      "id": "osm-node-13825273281",
+      "name": "DentOne",
+      "city": "Câmpulung",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentone-campulung",
+      "sources": [
+        "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "https://www.dentoneclinic.ro/index.php?pag=despre",
+        "https://campulung.cylex.ro/firma/dentone%2Bclinic-1394443.html",
+        "https://dentoneclinic.ro/wp-content/themes/denta/js/mousewheel.min.js?ver=1.0.0"
+      ]
+    },
+    {
+      "id": "osm-node-14124734655",
+      "name": "Geodent Smile",
+      "city": "Pitești",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://denthub.ro/clinica/geodent-smile-pitesti",
+        "https://atlasdentar.ro/clinici/arges/pitesti/geodent-smile-0qxkgyr9",
+        "https://dentalmap.ro/en/clinic/geodent-smile-pitesti",
+        "https://mapcarta.com/N14124734655"
+      ]
+    },
+    {
+      "id": "osm-node-11268886876",
+      "name": "C.M.I. de Medicină dentară Dr. Gavril Elena",
+      "city": "Brașov",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://cenumar.ro/numar/0742046628",
+        "https://romania-streets.openalfa.com/bra%C8%99ov/health",
+        "https://strazi-romanesti.openalfa.com/bra%C8%99ov_bra%C8%99ov/s%C4%83n%C4%83tate",
+        "https://strazi-romanesti.openalfa.com/zona-metropolitana-bra%C8%99ov/s%C4%83n%C4%83tate"
+      ]
+    },
+    {
+      "id": "osm-node-11917782832",
+      "name": "GH Dent",
+      "city": "Brașov",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.dentists10.com/RO/Brasov/354335328769749/Gh-Dent-Bra%C8%99ov",
+        "https://mapcarta.com/ro/N11917782832",
+        "https://brasov24.com/firme/stomatologie/gh-dent-clinica-stomatologica",
+        "https://brasoveni.ro/firme/gh-dent/"
+      ]
+    },
+    {
+      "id": "osm-node-12153938105",
+      "name": "A2 Dental",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.medici-stomatologi.ro/32dental",
+        "https://cityindex.ro/firme/a2-dental-sectorul-6-a8c311/",
+        "https://www.dentists10.com/RO/Bucharest/323972094319087/A2-dental",
+        "https://m.ghidul.ro/a2dental/P1Tcoroane-dentare"
+      ]
+    },
+    {
+      "id": "osm-node-10743323643",
+      "name": "Clever Dental",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "clever-dental-bucuresti",
+      "sources": [
+        "https://www.cleverdental.ro/",
+        "https://www.bucuresteni.ro/despre/clever-dental/",
+        "https://www.medici-stomatologi.ro/clever-dental",
+        "https://denthub.ro/clinica/clever-dental-bucuresti"
+      ]
+    },
+    {
+      "id": "osm-node-6320945546",
+      "name": "Clinica de stomatologie Dr. Laufer",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://romania-streets.openalfa.com/streets/drumul-padurea-neagra-greenfield-residence-sector-1",
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/27/",
+        "https://romania-streets.openalfa.com/bucharest/health",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/bulevardul-platanilor-greenfield-sector-1-bucure%C8%99ti"
+      ]
+    },
+    {
+      "id": "osm-node-6053554486",
+      "name": "Dental Campus",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://bucuresti.cylex.ro/firma/dental%2Bcampus%2B-%2Bdr%2Biliasa-1333321.html",
+        "https://tripgo.ro/firma/dental-campus-bucuresti/",
+        "https://mcgesund.eu/ro-RO/companii/dental-campus",
+        "https://firmania.ro/bucuresti/dental-campus-dr-iliasa-291409"
+      ]
+    },
+    {
+      "id": "osm-node-11793072270",
+      "name": "Dentarbre Dental Clinic",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentarbre-dental-clinic-bucuresti",
+      "sources": [
+        "https://www.dentarbre.com/ro/contacte",
+        "https://www.dentarbre.com/ro/servicii",
+        "https://www.dentarbre.com/en",
+        "https://www.dentarbre.com/ro/termeni-si-conditii"
+      ]
+    },
+    {
+      "id": "osm-node-6053537389",
+      "name": "Dentisan Denta",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.medici-stomatologi.ro/dentisan--denta",
+        "https://www.romedic.ro/dentisan-denta",
+        "https://termene.ro/firma/14507837-DENTISAN-DENTA-SRL",
+        "https://listafirme.ro/dentisan-denta-srl-14507837/"
+      ]
+    },
+    {
+      "id": "osm-node-13008507488",
+      "name": "Dinfinity",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "dinfinity-dealu-bradului-bucuresti",
+      "sources": [
+        "https://dinfinity.ro/contact/",
+        "https://dinfinity.ro/",
+        "https://dinfinity.ro/politica-de-confidentialitate/",
+        "https://bucuresti.cylex.ro/firma/clinica%2Bdinfinity%2B-%2Bdoctor%2Boana%2Bmih%C4%83e%C5%9F-1398478.html"
+      ]
+    },
+    {
+      "id": "osm-node-12134264660",
+      "name": "Dr. Geanta Daniela",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N12134264660",
+        "https://mapcarta.com/N12134264660",
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/11/",
+        "https://romania-streets.openalfa.com/sector-6/health"
+      ]
+    },
+    {
+      "id": "osm-node-12042408797",
+      "name": "Dr. Mihaela Camelia Bondoc",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://centrulimplantdentar.ro/clinica/implant-dentar-bucuresti-zambetdent",
+        "https://romania-streets.openalfa.com/bucharest/health",
+        "https://romania-streets.openalfa.com/sector-6/health",
+        "https://strazi-romanesti.openalfa.com/sector-6/s%C4%83n%C4%83tate"
+      ]
+    },
+    {
+      "id": "osm-node-4422913689",
+      "name": "Dr. Mohamad Ag Almuzain",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://romania-streets.openalfa.com/streets/aleea-circului-tei-sector-2-bucharest",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/aleea-circului-tei-sector-2-bucure%C8%99ti",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/%C8%98oseaua-%C8%98tefan-cel-mare-tei-sector-2-bucure%C8%99ti",
+        "https://romania-streets.openalfa.com/bucharest/health"
+      ]
+    },
+    {
+      "id": "osm-node-2912416960",
+      "name": "Dr. Popa Ruxandra",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://strazi-romanesti.openalfa.com/sector-6/s%C4%83n%C4%83tate",
+        "https://romania-streets.openalfa.com/sector-6/health",
+        "https://doctormax.ro/medici/dermatovenerologie/bucuresti?pagina=2",
+        "https://www.soimiistomatologiei.ro/all-laureates?page=2"
+      ]
+    },
+    {
+      "id": "osm-node-12042408794",
+      "name": "Dr. Radutiu Bogdan",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentvision-moinesti-bucuresti",
+      "sources": [
+        "https://www.dentvision.ro/",
+        "https://mapcarta.com/N12042408794",
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/11/",
+        "https://bucuresti.cylex.ro/sector-6/detartraj.html"
+      ]
+    },
+    {
+      "id": "osm-node-12132351081",
+      "name": "Eurosmile",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://bucuresti.cylex.ro/firma/eurosmile%2Bcabinet%2Bstomatologic-801329.html",
+        "https://www.soimiistomatologiei.ro/profile-8245-eurosmile",
+        "https://www.cabinet-stomatologic.com/cabinet-stomatologic-eurosmile/",
+        "https://la-dentist.ro/stomatologie-sector-6-bucuresti/1236-eurosmile-cabinet-stomatologic-sector-6"
+      ]
+    },
+    {
+      "id": "osm-node-4132672399",
+      "name": "Excel Dent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "excel-dent-drumul-taberei-bucuresti",
+      "sources": [
+        "https://exceldent.clinic/despre/",
+        "https://mapcarta.com/ro/N4132672399",
+        "https://www.medici-stomatologi.ro/excel-dent",
+        "https://www.romedic.ro/excel-dent"
+      ]
+    },
+    {
+      "id": "osm-node-12324393268",
+      "name": "Pars Dent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://undei.ro/bucuresti/militari/cabinete-stomatologice",
+        "https://mapcarta.com/N12324393267",
+        "https://mapcarta.com/ro/N12324393267",
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/29/"
+      ]
+    },
+    {
+      "id": "osm-node-12324393254",
+      "name": "Princess Cabinet",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://cityindex.ro/firme/princess-cabinet-sectorul-6-b584cc/",
+        "https://tripgo.ro/firma/princess-cabinet-bucuresti/",
+        "https://mapcarta.com/ro/N12324393254",
+        "https://bucuresti.cylex.ro/firma/princess%2Bcabinet%2Bs.r.l-653456.html"
+      ]
+    },
+    {
+      "id": "osm-node-2288470853",
+      "name": "Qmed",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "qmed-resita-bucuresti",
+      "sources": [
+        "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "https://www.qmed.ro/clinica-stomatologica/",
+        "https://www.qmed.ro/medici-qmed/dr-barbuceanu-codrut-stomatologie-generala/",
+        "https://www.qmed.ro/medici-qmed/dr-simona-cadir/"
+      ]
+    },
+    {
+      "id": "osm-node-12300368242",
+      "name": "Sanus Dentes",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N12300368242",
+        "https://www.medici-stomatologi.ro/dentist",
+        "https://mapcarta.com/N12300368242",
+        "https://consultamedic.ro/clinici/sanus-dentes-bucuresti"
+      ]
+    },
+    {
+      "id": "osm-node-12042408788",
+      "name": "Vera Med",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://santeveramed.ro/contact/",
+        "https://mapcarta.com/ro/N12042408788",
+        "https://santeveramed.ro/",
+        "https://consultamedic.ro/clinici/vera-med-bucuresti"
+      ]
+    },
+    {
+      "id": "osm-node-9734227962",
+      "name": "Borhanci Dental",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "borhanci-dental-cluj-napoca",
+      "sources": [
+        "https://stomatologi-cluj.ro/clinica/borhanci-dental-cluj-napoca/",
+        "https://borhancidental.ro/",
+        "https://romania-streets.openalfa.com/streets/strada-bocskai-istvan-borhanci-cluj-napoca",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-bocskai-istvan-borhanci-cluj-napoca"
+      ]
+    },
+    {
+      "id": "osm-node-11684010222",
+      "name": "Cabinet de medicină dentară Dr. Anca Artenie",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://undei.ro/cluj-napoca/manastur/cabinete-stomatologice?pagina=2",
+        "https://romania-streets.openalfa.com/cluj/health",
+        "https://strazi-romanesti.openalfa.com/cluj-napoca/s%C4%83n%C4%83tate",
+        "https://romania-streets.openalfa.com/cluj-metropolitan-area/health"
+      ]
+    },
+    {
+      "id": "osm-node-2817551007",
+      "name": "Cabinet stomatologic Dr. Gafta Persida",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://privabon.ro/harta-strada/cluj/cluj-napoca/strada-horea/",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/podul-horea-centru-cluj-napoca",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-horea-cluj-napoca",
+        "https://undei.ro/cluj-napoca/gruia/cabinete-stomatologice"
+      ]
+    },
+    {
+      "id": "osm-node-13403839753",
+      "name": "DigiRay",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_radiology_detail",
+      "sources": [
+        "https://digiray.ro/cluj-napoca/",
+        "https://digiray.ro/contact/",
+        "https://dentalmap.ro/clinica/digiray-radiologie-si-tomografie-dentara-cluj-napoca",
+        "https://digiray.ro/lucrari-protetice/"
+      ]
+    },
+    {
+      "id": "osm-node-3219889307",
+      "name": "Dr. Luana Mija",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://strazi-romanesti.openalfa.com/cluj-napoca/s%C4%83n%C4%83tate",
+        "https://www.firmadeaur.ro/29763-55/cluj-napoca/stomatologie",
+        "https://www.soimiisanatatii.ro/city-29763-cluj-napoca"
+      ]
+    },
+    {
+      "id": "osm-node-6925079092",
+      "name": "C.M.I Rusu A. Elena",
+      "city": "Constanța",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.mediculmeu.com/servicii-medicale/cabinete/constanta/",
+        "https://www.mediculmeu.com/servicii-medicale/cabinete/constanta/index.php"
+      ]
+    },
+    {
+      "id": "osm-node-6302830979",
+      "name": "dr. Simon István Zsolt",
+      "city": "Toplița",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://felho.hu/cegek/budapest/oldal/638",
+        "https://zti.btk.mta.hu/index.php/en/mza/hunmusic/134-szabo-performance-practice-in-hungary",
+        "https://zti.abtk.hu/en/mza/hunmusic/134-szabo-performance-practice-in-hungary",
+        "https://categories.org.au/archives/list/categories-list%40categories.org.au/latest?count=200&page=29"
+      ]
+    },
+    {
+      "id": "osm-way-34069566",
+      "name": "Centrul de Medicină, Tehnică și Radiologie Dentară",
+      "city": "Hunedoara",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://hunedoara.cylex.ro/firma/centrul%2Bde%2Bmedicina%2C%2Btehnica%2Bsi%2Bradiologie%2Bdentara-1328387.html",
+        "https://undei.ro/hunedoara/cabinete-stomatologice",
+        "https://tripgo.ro/stomatologi/hunedoara/",
+        "https://www.firmadeaur.ro/company/centrul-de-medicina-tehnica-si-radiologie-dentara-2069094"
+      ]
+    },
+    {
+      "id": "osm-node-9136929167",
+      "name": "Bos Dent",
+      "city": "Șoimuș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/bos-dent-soimus/",
+        "https://la-dentist.ro/stomatologie-hunedoara/22296-cabinet-stomatologic-bos-dent-soimus-hunedoara",
+        "https://mapcarta.com/ro/N9136929166",
+        "https://www.cartogiraffe.com/rom%C3%A2nia/hunedoara/%C8%99oimu%C8%99/autostrada%2Blugoj-deva/"
+      ]
+    },
+    {
+      "id": "osm-node-14135508200",
+      "name": "Alexandra Dental-Care",
+      "city": "Uricani",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.findhealthclinics.org/RO/Uricani/321819131570250/Alexandra-Dental-Care",
+        "https://mapcarta.com/N14135508200",
+        "https://harta.biz/uricani-hd/doctori/cabinet-stomatologic-alexandra-dental-care/",
+        "https://www.opendi.ro/uricani/127487.html"
+      ]
+    },
+    {
+      "id": "osm-node-6027209908",
+      "name": "CopouDent",
+      "city": "Iași",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.cabinetemedicaleiasi.ro/Cabinete-stomatologice/detalii-copoudent",
+        "https://stomalux.ro/contact/",
+        "https://www.sfatulmedicului.ro/clinici/copoudent_3896/contact",
+        "https://iasi.cylex.ro/firma/copoudent-1207683.html"
+      ]
+    },
+    {
+      "id": "osm-node-7176838285",
+      "name": "Dr. Liliana Panfil",
+      "city": "Iași",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-general-henri-mathias-berthelot-copou-ia%C8%99i-ia%C8%99i",
+        "https://mediciromania.ro/medici/liliana-ioana-panfil/",
+        "https://www.medici-stomatologi.ro/iasi/3",
+        "https://strazi-romanesti.openalfa.com/zona-metropolitana-ia%C8%99i/s%C4%83n%C4%83tate"
+      ]
+    },
+    {
+      "id": "osm-node-4342799492",
+      "name": "Dr. Moldoveanu Coralia-Mina",
+      "city": "Iași",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N4342799492",
+        "https://romania-streets.openalfa.com/streets/strada-misai-tatara%C8%99i-nord-ia%C8%99i",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-cap%C8%99unilor-moara-de-vant-ia%C8%99i-ia%C8%99i",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-apelor-moara-de-vant-ia%C8%99i-ia%C8%99i"
+      ]
+    },
+    {
+      "id": "osm-node-7811968281",
+      "name": "Cabinet Stomatologic Dr. Taerel",
+      "city": "Dobroești",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://romania-streets.openalfa.com/streets/intrarea-cuza-voda-bucure%C8%99ti-sector-3",
+        "https://romania-streets.openalfa.com/streets/strada-22-decembrie-1989-bucure%C8%99ti-sector-3",
+        "https://romania-streets.openalfa.com/streets/strada-gheorghe-doja-dobroe%C8%99ti-ilfov",
+        "https://romania-streets.openalfa.com/streets/strada-constantin-dobrogeanu-gherea-bucure%C8%99ti-sector-3"
+      ]
+    },
+    {
+      "id": "osm-way-816480170",
+      "name": "Cabinet Medical din Strâmtura",
+      "city": "Strâmtura",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://cautaundoctor.ro/spital/cabinet-medical-din-stramtura",
+        "https://cautaundoctor.ro/specialitate/stomatologie?p=7",
+        "https://mapcarta.com/ro/W816480175",
+        "https://mapcarta.com/N5669897138"
+      ]
+    },
+    {
+      "id": "osm-node-11813883146",
+      "name": "L’Occident Clinique",
+      "city": "Iernut",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.dentists10.com/RO/Iernut/1267374136731344/Cabinet-Stomatologic-si-Radiologie-Iernut-L%27Occident-Clinique",
+        "https://mapcarta.com/N11813883146",
+        "https://dentalmap.ro/en/clinic/cabinet-stomatologic-si-radiologie-iernut-loccident-clinique-iernut",
+        "https://tripgo.ro/stomatologi/iernut/"
+      ]
+    },
+    {
+      "id": "osm-node-10139549644",
+      "name": "Sara Christa Dent",
+      "city": "Iernut",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://iernut.cylex.ro/firma/cabinet%2Bstomatologic%2Biernut%2Bsara%2Bchrista%2Bdent-1333523.html",
+        "https://mapcarta.com/N10139549644",
+        "https://medicisifarmacii.ro/medici/medicina-dentara/mures/iernut/sc-sara-christa-dent-srl",
+        "https://la-dentist.ro/stomatologie-mures/23750-cabinet-stomatologic-sara-christa-dent-iernut-mures"
+      ]
+    },
+    {
+      "id": "osm-node-10139549627",
+      "name": "Stomadent Dana",
+      "city": "Iernut",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.dentists10.com/RO/Iernut/1684083445214263/Stomadent-Dana",
+        "https://www.opendi.ro/iernut/54269.html",
+        "https://iernut.cylex.ro/firma/stomadent%2Bdana-1256996.html",
+        "https://dentalmap.ro/en/clinic/stomadent-dana-iernut"
+      ]
+    },
+    {
+      "id": "osm-node-9481667438",
+      "name": "C.M.I Florea Anca",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "cmi-dr-anca-florea-targu-mures",
+      "sources": [
+        "https://www.stomatologiemures.ro/contact.html",
+        "https://www.stomatologiemures.ro/",
+        "https://denthub.ro/clinica/cmi-florea-anca-cabinet-stomatologie-ortodontie-targu-mures",
+        "https://mapcarta.com/N9481667438"
+      ]
+    },
+    {
+      "id": "osm-node-9481667437",
+      "name": "Denta Aur",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://denthub.ro/clinica/denta-aur-targu-mures",
+        "https://atlasdentar.ro/clinici/mures/targu-mures/denta-aur-f86c0wab",
+        "https://medicisifarmacii.ro/medici/medicina-dentara/mures/targu-mures/sc-denta-aur-srl",
+        "https://www.whatclinic.com/dentists/romania/targu-mures/dentaaur"
+      ]
+    },
+    {
+      "id": "osm-node-10563314138",
+      "name": "Dental Clinic Vajda",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "dental-clinic-vajda-targu-mures",
+      "sources": [
+        "https://www.vajdadent.ro/despre-noi",
+        "https://www.dentists10.com/RO/Targu-Mures/469241996772538/Dental-Clinic-Vajda-Targu-Mures",
+        "https://la-dentist.ro/stomatologie-mures/23973-clinica-stomatologica-dental-clinic-vajda-targu-mures-mures",
+        "https://consultamedic.ro/clinici/dental-clinic-vajda-targu-mures"
+      ]
+    },
+    {
+      "id": "osm-node-9481655907",
+      "name": "Dr. AcsVasile",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N9481655907",
+        "https://tripgo.ro/firma/dr-acsvasile-targu-mures/",
+        "https://consultamedic.ro/clinici/dr-acsvasile-targu-mures",
+        "https://tripgo.ro/stomatologi/targu-mures/"
+      ]
+    },
+    {
+      "id": "osm-node-9481223165",
+      "name": "Eniculescu Adriana",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://strazi-romanesti.openalfa.com/targu-mure%C8%99/s%C4%83n%C4%83tate",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/aleea-constructorilor-22-decembrie-1989-targu-mure%C8%99",
+        "https://consultamedic.ro/clinici/eniculescu-adriana-targu-mures",
+        "https://strazi-romanesti.openalfa.com/mure%C8%99/s%C4%83n%C4%83tate"
+      ]
+    },
+    {
+      "id": "osm-node-10230668438",
+      "name": "Multidental",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.dentists10.com/RO/Targu-Mures/102314362357671/Multidental",
+        "https://targu-mures.cylex.ro/firma/multidental-1314137.html",
+        "https://atlasdentar.ro/clinici/mures/targu-mures/multidental-ycg3gdhv",
+        "https://www.soimiistomatologiei.ro/profile-48101-multidental"
+      ]
+    },
+    {
+      "id": "osm-node-10272229855",
+      "name": "Stoma Ortho Plus",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "stoma-ortho-plus-targu-mures",
+      "sources": [
+        "https://denthub.ro/clinica/stoma-ortho-plus-targu-mures",
+        "https://www.waze.com/live-map/directions/ro/ms/targu-mures/stoma-ortho-plus?to=place.ChIJwyxd4rO3S0cRatMeQhWycE4",
+        "https://stomaorthoplus.ro/",
+        "https://sancraiu-de-mures.cylex.ro/firma/stoma%2Bortho%2Bplus-1470760.html"
+      ]
+    },
+    {
+      "id": "osm-node-7010823155",
+      "name": "Száva Dent",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "szava-dent-targu-mures",
+      "sources": [
+        "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "https://denthub.ro/clinica/szava-dent-targu-mures",
+        "https://www.dentists10.com/RO/Targu-Mures/430783070438901/Sz%C3%A1va-Dent",
+        "https://atlasdentar.ro/clinici/mures/targu-mures/szava-dent-kt8swfzq"
+      ]
+    },
+    {
+      "id": "osm-node-4111714194",
+      "name": "Cabinet Medicină Dentară",
+      "city": "Piatra-Neamț",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://sant.ro/unitati-sanitare/cabinete-medicale?page=5",
+        "https://mapcarta.com/N4111714194",
+        "https://eneamt.ro/post/stomatologie-urgenta-piatra-neamt/",
+        "https://romania-streets.openalfa.com/streets/strada-pictor-grigorescu-piatra-neam%C8%9B-neam%C8%9B"
+      ]
+    },
+    {
+      "id": "osm-node-6536027029",
+      "name": "CMI Dr. Popescu Raluca Ioana",
+      "city": "Ploiești",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/aleea-%C8%98colii-ploie%C8%99ti-ploie%C8%99ti",
+        "https://romania-streets.openalfa.com/prahova/health",
+        "https://www.cabinetemedicaleploiesti.ro/Cabinete-stomatologice/",
+        "https://ploiesti.cylex.ro/carie-4.html"
+      ]
+    },
+    {
+      "id": "osm-node-5344639246",
+      "name": "Dr. Lelik Botond",
+      "city": "Crasna",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N5344639246",
+        "https://agendamed.ro/p/stomatologie/crasna/lelik-botond_14665.html",
+        "https://map24.ro/dentist/salaj/12108",
+        "https://dentalmap.ro/en/clinic/dr-lelik-botond-medic-dentist-crasna"
+      ]
+    },
+    {
+      "id": "osm-node-5594594847",
+      "name": "Viva Med Clinique",
+      "city": "Tășnad",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tasnad.info/institutii/viva-med-clinique-tasnad/",
+        "https://medicisifarmacii.ro/stomatologi/satu-mare/tasnad/sc-viva-med-clinique-srl",
+        "https://www.opendi.ro/tasnad/145699.html",
+        "https://firmania.ro/tasnad/viva-med-clinique-319289"
+      ]
+    },
+    {
+      "id": "osm-node-11089452918",
+      "name": "Cabinet stomatologic Luca Marius",
+      "city": "Sibiu",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N11089452918",
+        "https://ghidfirme.ro/firma/cabinet-stomatologic-dr-luca-marius-sibiu-sb/",
+        "https://www.dentists10.com/RO/Sibiu/1413727228884485/Cabinet-stomatologic-dr.-Luca-Marius",
+        "https://www.medici-stomatologi.ro/cmi-dr-luca-marius"
+      ]
+    },
+    {
+      "id": "osm-node-4312331837",
+      "name": "Dentist Popescu Angela",
+      "city": "Sibiu",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.romedic.ro/medici/medici-stomatologie/sibiu",
+        "https://privabon.ro/harta-strada/sibiu/sibiu/strada-miraslau/",
+        "https://mcgesund.eu/ro-RO/sanatate/sibiu",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-goraslau-hipodrom-ii-sibiu"
+      ]
+    },
+    {
+      "id": "osm-way-431518697",
+      "name": "Dr. Lenghen Isabella Denise",
+      "city": "Sibiu",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-sevi%C8%99-sibiu-sibiu",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-sevi%C8%99-hipodrom-iii-sibiu",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/aleea-sevi%C8%99-hipodrom-iii-sibiu",
+        "https://romania-streets.openalfa.com/streets/strada-rahovei-sibiu-sibiu"
+      ]
+    },
+    {
+      "id": "osm-node-4312326955",
+      "name": "S.C. DENTEX SRL",
+      "city": "Sibiu",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://cislo.info/ro/742427441",
+        "https://privabon.ro/harta-strada/sibiu/sibiu/strada-miraslau/",
+        "https://www.dentex.ro/pagina/termeni-si-conditii-returnarea-produselor",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/aleea-biruin%C8%9Bei-hipodrom-ii-sibiu"
+      ]
+    },
+    {
+      "id": "osm-way-600437960",
+      "name": "Clinica Stomatologică Light Smile",
+      "city": "Șura Mică",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://romania-streets.openalfa.com/streets/strada-teilor-%C8%98ura-mica-%C8%98ura-mica",
+        "https://undei.ro/sura-mica/sanatate",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-bisericii-%C8%98ura-mica-sibiu",
+        "https://la-dentist.ro/cauta-un-medic-cabinet-stomatologic?category_filtering_type=exclusive&catids%5B0%5D=9&catids%5B1%5D=15&catids%5B2%5D=53&start=6380"
+      ]
+    },
+    {
+      "id": "osm-node-12124379955",
+      "name": "Interdental Botnaru",
+      "city": "Moșnița Nouă",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://firmania.ro/mosnita-noua/interdental-botnaru-srl-370999",
+        "https://la-dentist.ro/stomatologie-timis/23282-cabinet-stomatologic-interdental-botnaru-mosnita-noua-timis",
+        "https://www.romedic.ro/medic/botnaru-druta-mariana-021904",
+        "https://www.soimiistomatologiei.ro/profile-85340-interdental-botnaru"
+      ]
+    },
+    {
+      "id": "osm-node-13665113301",
+      "name": "Cabinet Stomatologic Dr. Stochescu Hogea Cristina",
+      "city": "Timișoara",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://consultamedic.ro/clinici/cabinet-stomatologic-dr-stochescu-hogea-cristina-timisoara",
+        "https://undei.ro/timisoara/elisabetin/cabinete-stomatologice",
+        "https://tripgo.ro/firma/cabinet-stomatologic-dr-stochescu-hogea-cristina-timisoara/",
+        "https://romania-streets.openalfa.com/timi%C8%99/health"
+      ]
+    },
+    {
+      "id": "osm-node-11177463413",
+      "name": "Pavelescu Dental",
+      "city": "Drăgășani",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N11177463413",
+        "https://mapcarta.com/N11177463413",
+        "https://firmania.ro/dragasani/pavelescu-dental-clinic-239155",
+        "https://am-gasit.ro/pavelescu-dental-clinic-strada-doctor-dumitru-bagdazar-2-dragasani-245700/"
+      ]
+    },
+    {
+      "id": "osm-node-13198124264",
+      "name": "C.M.I Dr. Dan Ioana Andreea",
+      "city": "Râmnicu Vâlcea",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/c-m-i-dr-dan-ioana-andreea-ramnicu-valcea/",
+        "https://www.soimiistomatologiei.ro/county-22-valcea",
+        "https://strazi-romanesti.openalfa.com/valcea/s%C4%83n%C4%83tate",
+        "https://romania-streets.openalfa.com/streets/aleea-randunelelor-ramnicu-valcea-valcea"
+      ]
+    },
+    {
+      "id": "osm-node-13204800428",
+      "name": "Cabinet Stomatologie Dr. Alexandra Luiza Galan",
+      "city": "Râmnicu Vâlcea",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/cabinet-stomatologie-dr-alexandra-luiza-galan-ramnicu-valcea/",
+        "https://romania-streets.openalfa.com/streets/strada-carol-i-centrul-istoric-ramnicu-valcea",
+        "https://romania-streets.openalfa.com/streets/strada-carol-i-ramnicu-valcea-valcea",
+        "https://romania-streets.openalfa.com/streets/strada-carol-i-1-mai-ramnicu-valcea"
+      ]
+    },
+    {
+      "id": "osm-node-13247689591",
+      "name": "Fao Clinic",
+      "city": "Râmnicu Vâlcea",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://ramnicu-valcea.cylex.ro/firma/fao%2Bclinic-1244513.html",
+        "https://denthub.ro/clinica/fao-clinic-ramnicu-valcea",
+        "https://firmania.ro/ramnicu-valcea/fao-clinic-241445",
+        "https://atlasdentar.ro/clinici/valcea/ramnicu-valcea/fao-clinic-xgckenzn"
+      ]
+    },
+    {
+      "id": "osm-node-10923529279",
+      "name": "Zip Dent",
+      "city": "Râmnicu Vâlcea",
+      "checked": "2026-12-31",
+      "method": "name_address_phone_lead",
+      "result": "first_party_profile_documented",
+      "profile_id": "zip-dent-ramnicu-valcea",
+      "sources": [
+        "https://zipdent.ro/contact-zip-dent/",
+        "https://zipdent.ro/",
+        "https://denthub.ro/clinica/zip-dent-clinica-stomatologica-ramnicu-valcea",
+        "https://atlasdentar.ro/clinici/valcea/ramnicu-valcea/zip-dent-clinica-stomatologica-j5qzt91s"
+      ]
+    },
+    {
+      "id": "osm-node-4524262790",
+      "name": "Clinica Stomatologica Odontovita",
+      "city": "Ocna Mureș",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://ocna-mures.cylex.ro/firma/odontovita-1265896.html",
+        "https://ocna-mures.cylex.ro/stomatologi-%C5%9Fi-cabinete-stomatologice/",
+        "https://ocna-mures.cylex.ro/clinic%C4%83%2Bde%2Bstomatologie.html",
+        "https://ocna-mures.cylex.ro/stomatolog.html"
+      ]
+    },
+    {
+      "id": "osm-node-10603866609",
+      "name": "Crisdent",
+      "city": "Sebeș",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.waze.com/live-map/directions/ro/ab/sebes/crisdent?to=place.ChIJcZkSuVUeTEcRVelQfVQqEUQ",
+        "https://denthub.ro/clinica/crisdent-sebes",
+        "https://www.medici-stomatologi.ro/crisdent-consulting",
+        "https://dentalmap.ro/clinica/crisdent-sebes"
+      ]
+    },
+    {
+      "id": "osm-node-5838912685",
+      "name": "CMI Dr. Pantelimon",
+      "city": "Arad",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N5838912685",
+        "https://tripgo.ro/firma/cmi-dr-pantelimon-arad/",
+        "https://mapcarta.com/N5838912685",
+        "https://www.soimiistomatologiei.ro/profile-5358-cmi-dr-pantelimon"
+      ]
+    },
+    {
+      "id": "osm-node-13756295858",
+      "name": "Urgențe Stomatologice Non Stop",
+      "city": "Arad",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://dentalmap.ro/urgente-stomatologice-arad",
+        "https://www.cabinet-stomatologic.com/cabinet-stomatologic-dr-carabas-andreea/",
+        "https://dentalmap.ro/en/clinic/urgente-stomatologice-non-stop-arad",
+        "https://atlasdentar.ro/clinici/arad/arad/urgente-stomatologice-non-stop-2j32fewd"
+      ]
+    },
+    {
+      "id": "osm-node-4171860536",
+      "name": "Teddy Care",
+      "city": "Pitești",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://portal.spitalulmarghita.ro/Furnizori-Medicali/j/AG/t/CAB/p/14",
+        "https://portal.spitalulmarghita.ro/Furnizori-Medicali/j/AG/p/23",
+        "https://m.ghidul.ro/128991/P1Tstomatologia-pediatrica",
+        "https://www.sfatulmedicului.ro/clinici/teddy-care-cabinet-stomatologie-copii_2668/contact"
+      ]
+    },
+    {
+      "id": "osm-node-3895802588",
+      "name": "FIRST Ortho Dent",
+      "city": "Brașov",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://brasoveni.ro/firme/first-ortho-dent/",
+        "https://tripgo.ro/firma/first-ortho-dent-brasov/",
+        "https://mapcarta.com/N3895802588",
+        "https://craiova.ro/firme/first-ortho-dent-srl"
+      ]
+    },
+    {
+      "id": "osm-node-5864909347",
+      "name": "Sanodent",
+      "city": "Brașov",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://stomatologiebrasov.ro/listing/sanodent-brasov",
+        "https://tripgo.ro/firma/sanodent-brasov/",
+        "https://mapcarta.com/ro/N5864909347",
+        "https://cautadoctor.ro/unitate/brasov/sanodent-831ly4"
+      ]
+    },
+    {
+      "id": "osm-node-11929170248",
+      "name": "Viziodent",
+      "city": "Brașov",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "source_scope_noted",
+      "sources": [
+        "https://viziodent.ro/contactati-ne/",
+        "https://viziodent.ro/",
+        "https://viziodent.ro/pentru-pacienti/",
+        "https://brasoveni.ro/firme/viziodent/"
+      ]
+    },
+    {
+      "id": "osm-node-9999553695",
+      "name": "Cabinet Stomatologic",
+      "city": "Hărman",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://medatlas.ro/clinici/cabinet-stomatologic-individual-gherman-horatiu-cluj-napoca",
+        "https://ro.linkedin.com/posts/marian-lerner-616abb172_hbomedical-h%C4%83rman-c%C4%83ut%C4%83m-medic-stomatolog-activity-7540077034564136960-y1yQ",
+        "https://la-dentist.ro/stomatologie-cluj/20266-cabinet-stomatologic-dr-gherman-horatiu-cluj-napoca-cluj",
+        "https://www.opendi.ro/harman/"
+      ]
+    },
+    {
+      "id": "osm-node-12128443366",
+      "name": "Advanced Dentistry",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "advanced-dentistry-bucuresti",
+      "sources": [
+        "https://smile.ro/contact/",
+        "https://smile.ro/media/89b1f7b9-7006-5473-a369-82b33c534178/frontent-v1-283fe6f18b2bb816-smileestet-imagine-principala-w1600.webp",
+        "https://kompas.ro/afaceri/bucuresti/clinici-dentare/advanced-dentistry",
+        "https://atlasdentar.ro/clinici/bucuresti/bucuresti/advanced-dentistry-sq1sxjsk"
+      ]
+    },
+    {
+      "id": "osm-node-2614716083",
+      "name": "Biodentix - cabinet stomatologic",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapy.com/ro/?id=1099123098&source=osm",
+        "https://mapcarta.com/ro/N2614716083",
+        "https://cityindex.ro/firme/biodentix-cabinet-stomatologic-sectorul-4-7687fb/",
+        "https://cenumar.ro/numar/0722489177"
+      ]
+    },
+    {
+      "id": "osm-node-4470940789",
+      "name": "Cabinet stomatologic, laborator",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://cabinetstomasan.ro/Contact/",
+        "https://cabinetstomasan.ro/index.html",
+        "https://cityindex.ro/firme/cabinet-stomatologic-laborator-sectorul-2-ce84f0/",
+        "https://www.dentistonline.ro/Cabinete-Stomatologice/BUCURESTI/Rana-Art-Dent.html"
+      ]
+    },
+    {
+      "id": "osm-node-1756131618",
+      "name": "CMI Dr.Costin Radu",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N1756131618",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-doamna-ghica-doamna-ghica-colentina-sector-2-bucure%C8%99ti",
+        "https://romania-streets.openalfa.com/streets/strada-doamna-ghica-doamna-ghica-colentina-sector-2-bucharest",
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/10/"
+      ]
+    },
+    {
+      "id": "osm-node-4209266192",
+      "name": "CMI Dr. Mihai Andrei Cațan",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/20/",
+        "https://tripgo.ro/stomatologi/bucuresti/sector-4/",
+        "https://consultamedic.ro/clinici/cmi-dr-mihai-andrei-catan-bucuresti",
+        "https://romania-streets.openalfa.com/streets/strada-capitan-gheorghe-preo%C8%9Bescu-bucure%C8%99ti-sector-3"
+      ]
+    },
+    {
+      "id": "osm-way-1545459472",
+      "name": "DeltaSmile",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/deltasmile-bucuresti/",
+        "https://mapcarta.com/W1545459472",
+        "https://listafirme.ro/delta-smile-srl-34174818/",
+        "https://directindex.org/r/deltasmile.ro"
+      ]
+    },
+    {
+      "id": "osm-node-12616232010",
+      "name": "Dental Diamonds Studio – Clinică Dentară",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.waze.com/live-map/directions/ro/bucuresti/bucuresti/dental-diamonds-studio-clinica-dentara?to=place.ChIJu79kyiICskAR9o56pNQp4JM",
+        "https://consultamedic.ro/clinici/dental-diamonds-studio-clinica-dentara-bucuresti",
+        "https://www.ghidul.ro/vanzari-produse-servicii/punti-dentare-din-ceramica/",
+        "https://www.ghidul.ro/vanzari-produse-servicii/extractii-stomatologice/"
+      ]
+    },
+    {
+      "id": "osm-node-5425460737",
+      "name": "EMMA DENTAL CARE",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N5425460737",
+        "https://www.romedic.ro/emma-dental-care",
+        "https://tripgo.ro/firma/emma-dental-care-bucuresti/",
+        "https://www.medici-stomatologi.ro/emma-dental-care"
+      ]
+    },
+    {
+      "id": "osm-node-1808646522",
+      "name": "Imagedent Stomatologie-Radiologie",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N1808646522",
+        "https://megam.ro/mall/prosper-mall/imagedent-stomatologie-radiologie",
+        "https://consultamedic.ro/clinici/imagedent-stomatologie-radiologie-bucuresti",
+        "https://directindex.org/r/imagedent.ro"
+      ]
+    },
+    {
+      "id": "osm-node-3932107833",
+      "name": "Imperial Dent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.imperialdent.ro/contact/",
+        "https://www.imperialdent.ro/",
+        "https://www.imperialdent.ro/programare-stomatolog/",
+        "https://www.imperialdent.ro/odontologie/"
+      ]
+    },
+    {
+      "id": "osm-node-5722816421",
+      "name": "Intermedica",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "intermedica-high-care-bucuresti",
+      "sources": [
+        "https://highcare.ro/contact/",
+        "https://highcare.ro/echipa/",
+        "https://highcare.ro/programare/",
+        "https://highcare.ro/"
+      ]
+    },
+    {
+      "id": "osm-node-12638014801",
+      "name": "Jikodent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://consultamedic.ro/clinici/jikodent-bucuresti",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-sibiu-bucure%C8%99ti-sector-3",
+        "https://tripgo.ro/stomatologi/bucuresti/sector-6/",
+        "https://tripgo.ro/stomatologi/bucuresti/pagina/16/"
+      ]
+    },
+    {
+      "id": "osm-way-1100701113",
+      "name": "M3 Dent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "source_scope_noted",
+      "sources": [
+        "https://m3dent.ro/",
+        "https://mapcarta.com/ro/W1100701113",
+        "https://mapcarta.com/W1100701113",
+        "https://consultamedic.ro/clinici/m3-dent-bucuresti"
+      ]
+    },
+    {
+      "id": "osm-node-12214811169",
+      "name": "Orizont Dental Clinic",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://bucuresti.cylex.ro/firma/orizont%2Bdental%2Bclinic-802737.html",
+        "https://la-dentist.ro/stomatologie-sector-6-bucuresti/1294-orizont-dental-clinic-cabinet-stomatologic-sector-6",
+        "https://la-dentist.ro/stomatologie-sector-3-bucuresti/1066-orizont-dental-clinic-cabinet-stomatologic-sector-3",
+        "https://deincredere.ro/businesses/Bucure%C8%99ti/orizont-dental-clinic-bucuresti"
+      ]
+    },
+    {
+      "id": "osm-node-8026543707",
+      "name": "Soladent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "soladent-bucuresti",
+      "sources": [
+        "https://www.soladent.ro/contact/",
+        "https://www.soladent.ro/servicii/",
+        "https://soladent.ro/despre-noi/",
+        "https://soladent.ro/tarife/preturi-consultatie-stomatologica-bucuresti/"
+      ]
+    },
+    {
+      "id": "osm-node-11821977814",
+      "name": "Swed Clinic",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://bucuresti.cylex.ro/firma/swed%2Bclinic-1422507.html",
+        "https://www.soimiistomatologiei.ro/profile-84015-swed-clinic",
+        "https://www.findhealthclinics.org/RO/Bucharest/151436561395220/Swed-Clinic",
+        "https://www.firmadeaur.ro/company/swed-clinic-4368001"
+      ]
+    },
+    {
+      "id": "osm-node-12042408796",
+      "name": "Zambet Dent",
+      "city": "București",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.zambet360.ro/contact",
+        "https://mapcarta.com/ro/N12042408796",
+        "https://www.dentists10.com/RO/Bucure%C5%9Fti-Sectorul-6/103302831498910/Cabinet-Dentar-ZambetDent",
+        "https://tripgo.ro/firma/zambet-dent-bucuresti/"
+      ]
+    },
+    {
+      "id": "osm-node-8257484111",
+      "name": "Arial Dent",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "arial-dent-cluj-napoca",
+      "sources": [
+        "https://arialdent.com/",
+        "https://www.zahnarzt-ausland.com/",
+        "https://cluj-napoca.cylex.ro/firma/arial%2Bdent-898116.html",
+        "https://www.sfatulmedicului.ro/clinici/arial-dent_3005/contact"
+      ]
+    },
+    {
+      "id": "osm-node-8257938810",
+      "name": "Dentavision",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://la-dentist.ro/stomatologie-cluj/20569-clinica-stomatologica-dentavision-cluj-napoca-cluj",
+        "https://medatlas.ro/clinici/clinica-stomatologica-dentavision-cluj-napoca",
+        "https://mapcarta.com/N8257938810",
+        "https://www.soimiistomatologiei.ro/profile-7081-dentavision"
+      ]
+    },
+    {
+      "id": "osm-node-6356373118",
+      "name": "Dr. Ardelean Emil",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "dr-emil-ardelean-cluj-napoca",
+      "sources": [
+        "https://emilardelean.ro/",
+        "https://m.ghidul.ro/cabinet-stomatologic-maseluta/P1JclujMf",
+        "https://medicisifarmacii.ro/stomatologi/cluj/cluj-napoca/cabinet-medical-medicina-dentara-3",
+        "https://m.ghidul.ro/cabinet-stomatologic-maseluta/video/P1MvTmedic-stomatolog"
+      ]
+    },
+    {
+      "id": "osm-node-3406137493",
+      "name": "Kreativ Dental Urania",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://atlasdentar.ro/clinici/cluj/cluj-napoca/kreativ-dental-urania-qs3e98dw",
+        "https://la-dentist.ro/stomatologie-cluj/20607-clinica-stomatologica-kreativ-dental-urania-cluj-napoca-cluj",
+        "https://www.dentists10.com/RO/Cluj-Napoca/1757407221140976/CMI-Dr-Minteuan-Cristina",
+        "https://www.doctori.biz/cluj/doctor-kreativ-dental-urania-srl-cui37899934.html"
+      ]
+    },
+    {
+      "id": "osm-node-11357704315",
+      "name": "M-Estetic",
+      "city": "Cluj-Napoca",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://undei.ro/cluj-napoca/gruia/cabinete-stomatologice",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/podul-horea-centru-cluj-napoca",
+        "https://privabon.ro/harta-strada/cluj/cluj-napoca/strada-horea/",
+        "https://romania-streets.openalfa.com/streets/horea-bridge-centru-cluj-napoca"
+      ]
+    },
+    {
+      "id": "osm-node-8010209653",
+      "name": "Centrul Medical Cermed",
+      "city": "Constanța",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "source_scope_noted",
+      "sources": [
+        "https://cermed.ro/",
+        "https://www.sfatulmedicului.ro/clinici/centrul-medical-cermed_350/contact",
+        "https://mapcarta.com/N8010209653",
+        "https://www.sfatulmedicului.ro/clinici/centrul-medical-cermed_350/produse"
+      ]
+    },
+    {
+      "id": "osm-node-8290432794",
+      "name": "tudent",
+      "city": "Constanța",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/tudent-constanta/",
+        "https://denthub.ro/clinica/tudent-constanta",
+        "https://cautadoctor.ro/unitate/constanta/tudent-ktpplw",
+        "https://atlasdentar.ro/clinici/constanta/constanta/tudent-7age7h27"
+      ]
+    },
+    {
+      "id": "osm-node-9287972847",
+      "name": "Stomatologia DOTA DENT Fogászat",
+      "city": "Sfântu Gheorghe",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N9287972847",
+        "https://tripgo.ro/firma/stomatologia-dota-dent-fogaszat-sfantu-gheorghe/",
+        "https://mapcarta.com/N9287972847",
+        "https://map24.ro/dentist/covasna/41422"
+      ]
+    },
+    {
+      "id": "osm-node-10209533723",
+      "name": "W&H Dent",
+      "city": "Craiova",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "wh-dent-craiova",
+      "sources": [
+        "https://whdentstoma.com/cabinete/",
+        "https://whdentstoma.com/",
+        "https://www.craiova.ro/firme/w-h-dent-s-r-l",
+        "https://firmania.ro/craiova/wh-dent-srl-291418"
+      ]
+    },
+    {
+      "id": "osm-node-3175072318",
+      "name": "Vitaldent",
+      "city": "Odorheiu Secuiesc",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://denthub.ro/clinica/vitaldent-fogaszat-szekelyudvarhely-stomatologie-odorhei-odorheiu-secuiesc",
+        "https://odorheiu-secuiesc.cylex.ro/firma/vitaldent%2Bsrl-902152.html",
+        "https://dentalmap.ro/en/clinic/vitaldent-fogaszat-szekelyudvarhely-stomatologie-odorhei-odorheiu-secuiesc",
+        "https://la-dentist.ro/stomatologie-harghita/22159-cabinet-stomatologic-vitaldent-odorheiu-secuiesc-harghita"
+      ]
+    },
+    {
+      "id": "osm-way-334681247",
+      "name": "Dentist Iasi",
+      "city": "Iași",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://neosmile.ro/",
+        "https://mosnegutuemilia.ro/",
+        "https://denthub.ro/clinica/dentist-iasi-dr-mihai-irina-cabinet-stomatologic-iasi-iasi",
+        "https://dentalmap.ro/en/clinic/dentist-iasi-dr-mihai-irina-cabinet-stomatologic-iasi-iasi"
+      ]
+    },
+    {
+      "id": "osm-node-4090008724",
+      "name": "SADIGHIAN Dental Clinic",
+      "city": "Pipera",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://la-dentist.ro/stomatologie-ilfov/22859-cabinet-stomatologic-sadighian-dental-clinic-voluntari-ilfov",
+        "https://mapcarta.com/N4090008724",
+        "https://emol.ro/pluginfile.php/1/local_emol/documenthcl/52794/Hotarare%20Consiliu%20Judetean%20Ilfov%20Zambeste.pdf#page=17",
+        "https://www.anuntul.ro/firma-ghidul/sadighian"
+      ]
+    },
+    {
+      "id": "osm-node-9481223139",
+      "name": "Dentexpert",
+      "city": "Târgu Mureș",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentexpert-targu-mures",
+      "sources": [
+        "https://dentexpert.ro/",
+        "https://dentexpert.ro/contact/",
+        "https://targu-mures.cylex.ro/firma/dentexpert%2Bsrl-901820.html",
+        "https://www.romedic.ro/dentexpert"
+      ]
+    },
+    {
+      "id": "osm-node-14394778801",
+      "name": "Dr. DUMITRESCU Codruț Cătălin - Cabinet stomatologic (S.c. Alligator Dent S.r.l.)",
+      "city": "Slatina",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/ro/N14394778801",
+        "https://mapcarta.com/N14394778801",
+        "https://tripgo.ro/stomatologi/slatina/",
+        "https://romania-streets.openalfa.com/streets/strada-trandafirilor-slatina-slatina"
+      ]
+    },
+    {
+      "id": "osm-node-13006850462",
+      "name": "Simetria Kids",
+      "city": "Ploiești",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "simetria-ploiesti",
+      "sources": [
+        "https://tripgo.ro/firma/simetria-kids-ploiesti/",
+        "https://mapcarta.com/N13006850462",
+        "https://medatlas.ro/clinici/centrul-medical-simetria-kids-medical-clinic-ploiesti",
+        "https://www.zf.ro/afaceri-de-la-zero/afaceri-zero-alexandra-boza-mariuca-barbieru-au-inceput-lucreze-intr-22218956"
+      ]
+    },
+    {
+      "id": "osm-node-7415397538",
+      "name": "Wiessdental",
+      "city": "Satu Mare",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/wiessdental-satu-mare/",
+        "https://carei.ro/loc/wiessdental-satu-mare",
+        "https://mapcarta.com/N7415397538",
+        "https://atlasdentar.ro/clinici/satu-mare/satu-mare/wiessdental-vs1b0qsg"
+      ]
+    },
+    {
+      "id": "osm-node-620038725",
+      "name": "Cabinetul de medicină dentară și chirurgie orală și maxilo-faciala Făgețan",
+      "city": "Sibiu",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://mapcarta.com/N620038725",
+        "https://undei.ro/sibiu/trei-stejari/sanatate",
+        "https://medatlas.ro/clinici/cabinet-stomatologic-dinu-fagetan-cluj-napoca",
+        "https://doctor-online.ro/dr/cabinet-stomatologic-dinu-fagetan-cluj-napoca/"
+      ]
+    },
+    {
+      "id": "osm-node-2688242423",
+      "name": "Cabinet de medicina dentara Dr. Rosca Marcela",
+      "city": "Timișoara",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://timisoara.cylex.ro/firma/cabinet%2Bde%2Bmedicina%2Bdentara%2C%2Bdr.%2Brosca%2Bmarcela-1210227.html",
+        "https://mapcarta.com/ro/N2688242423",
+        "https://undei.ro/timisoara/cabinete-stomatologice",
+        "https://timisoara.cylex.ro/clinic%C4%83%2Bstomatologic%C4%83-13.html"
+      ]
+    },
+    {
+      "id": "osm-node-4370305896",
+      "name": "Cabinet Stomatologic Deodent",
+      "city": "Timișoara",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.yes-timisoara.ro/firme/cabinet-stomatologic-deodent/",
+        "https://www.yes-timisoara.ro/firme/bardan-adina-doctor/",
+        "https://undei.ro/timisoara/cabinete-stomatologice",
+        "https://www.timisoreni.ro/despre/bardan-adina-doctor/"
+      ]
+    },
+    {
+      "id": "osm-node-2720476636",
+      "name": "Cabinet stomatologic Dr. Osman Mohamad",
+      "city": "Timișoara",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://www.yes-timisoara.ro/firme/cabinet-stomatologic-dr-osman-mohamad/",
+        "https://www.timisoreni.ro/despre/cabinet-stomatologic-dr-osman-mohamad/",
+        "https://dentalmap.ro/en/clinic/cabinet-stomatologic-dr-osman-mohamad-timisoara",
+        "https://consultamedic.ro/clinici/cabinet-stomatologic-dr-osman-mohamad-timisoara"
+      ]
+    },
+    {
+      "id": "osm-node-4397493694",
+      "name": "DENTAPPLE",
+      "city": "Timișoara",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "dentapple-timisoara",
+      "sources": [
+        "https://www.dentapple.ro/",
+        "https://www.top-rated.online/cities/Timi%C5%9Foara/place/p/13458408/DentApple",
+        "https://www.medici-stomatologi.ro/dentapple-clinica-de-stomatologie-si-ortodontie",
+        "https://www.soimiistomatologiei.ro/profile-7071-dentapple-clinic"
+      ]
+    },
+    {
+      "id": "osm-node-5935692585",
+      "name": "Dentist-Tim",
+      "city": "Timișoara",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://tripgo.ro/firma/dentist-tim-timisoara/",
+        "https://www.dentists10.com/RO/Timisoara/1765260887055200/Dentist-Tim",
+        "https://mapcarta.com/N5935692585",
+        "https://firmania.ro/timisoara/dentist-tim-205602"
+      ]
+    },
+    {
+      "id": "osm-node-13808559400",
+      "name": "Clinica Dentară Victoria",
+      "city": "Râmnicu Vâlcea",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "first_party_profile_documented",
+      "profile_id": "clinica-dentara-victoria-ramnicu-valcea",
+      "sources": [
+        "https://clinicavictoria.ro/ramnicu-valcea/contact/",
+        "https://clinicavictoria.ro/ramnicu-valcea/",
+        "https://clinicavictoria.ro/",
+        "https://clinicavictoria.ro/ramnicu-valcea/odontoterapie/"
+      ]
+    },
+    {
+      "id": "osm-node-13147561768",
+      "name": "Silverdental",
+      "city": "Râmnicu Vâlcea",
+      "checked": "2026-12-31",
+      "method": "name_based_recheck",
+      "result": "no_new_verified_point_of_care",
+      "sources": [
+        "https://undei.ro/ramnicu-valcea/cabinete-stomatologice",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-bogdan-amaru-sud-ramnicu-valcea",
+        "https://romania-streets.openalfa.com/streets/strada-bogdan-amaru-sud-ramnicu-valcea",
+        "https://strazi-romanesti.openalfa.com/str%C4%83zi/strada-doctor-sabin-sud-ramnicu-valcea"
+      ]
+    }
+  ],
+  "cas_name_candidates_audit": {
+    "method": "Normalized exact token name and same county, unique registry entity only; candidates not proof of point of care or current contract.",
+    "docs": [
+      {
+        "id": "exq-clinic-cluj-napoca",
+        "name": "EXQ Clinic",
+        "county": "Cluj",
+        "source": "https://exqclinic.ro/contact",
+        "website": "https://exqclinic.ro/contact",
+        "candidates": [
+          {
+            "name": "EXQ CLINIC",
+            "county": "Cluj"
+          }
+        ]
+      },
+      {
+        "id": "estetical-dentis-dr-vesa-oradea",
+        "name": "Estetical Dentis Dr. Vesa",
+        "county": "Bihor",
+        "source": "https://esteticaldentis.ro/programari/",
+        "website": "https://esteticaldentis.ro/programari/",
+        "candidates": [
+          {
+            "name": "ESTETICAL DENTIS DR,VESA",
+            "county": "Bihor"
+          }
+        ]
+      },
+      {
+        "id": "sys-dental-bistrita",
+        "name": "SYS Dental",
+        "county": "Bistrița-Năsăud",
+        "source": "https://www.sysdental.ro/contact",
+        "website": "https://www.sysdental.ro/contact",
+        "candidates": [
+          {
+            "name": "SYS DENTAL",
+            "county": "Bistrița-Năsăud"
+          }
+        ]
+      },
+      {
+        "id": "para-luxadent-timisoara",
+        "name": "PARA-LUXADENT",
+        "county": "Timiș",
+        "source": "https://paraluxadent.ro/en/contact/",
+        "website": "https://paraluxadent.ro/en/contact/",
+        "candidates": [
+          {
+            "name": "S.C. PARA-LUXADENT S.R.L.",
+            "county": "Timiș"
+          }
+        ]
+      },
+      {
+        "id": "clinica-biomed-slobozia",
+        "name": "Clinica Biomed",
+        "county": "Ialomița",
+        "source": "https://www.biomed.com.ro/contact/",
+        "website": "https://www.biomed.com.ro/contact/",
+        "candidates": [
+          {
+            "name": "SC BIOMED SRL",
+            "county": "Ialomița"
+          }
+        ]
+      },
+      {
+        "id": "periodont-targu-mures",
+        "name": "Periodont",
+        "county": "Mureș",
+        "source": "https://periodont.ro/en/index.html",
+        "website": "https://periodont.ro/en/index.html",
+        "candidates": [
+          {
+            "name": "S.C.PERIODONT S.R.L",
+            "county": "Mureș"
+          }
+        ]
+      }
+    ],
+    "maps": [
+      {
+        "id": "osm-node-8671930819",
+        "name": "Dr. Fărcuțiu Adrian",
+        "county": "Arad",
+        "candidates": [
+          {
+            "name": "CMI DR FARCUTIU ADRIAN",
+            "county": "Arad"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-2578482302",
+        "name": "Cmi dr nistor ovidiu",
+        "county": "Arad",
+        "candidates": [
+          {
+            "name": "CMI DR NISTOR OVIDIU",
+            "county": "Arad"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13713043410",
+        "name": "CMI Maizel Diana-Elena",
+        "county": "Bacău",
+        "candidates": [
+          {
+            "name": "CMI MAIZEL C. DIANA ELENA",
+            "county": "Bacău"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-9943203778",
+        "name": "Dr. Oros Dorina",
+        "county": "Bihor",
+        "candidates": [
+          {
+            "name": "CMI DR.OROS DORINA",
+            "county": "Bihor"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-7670897981",
+        "name": "SYS DENTAL",
+        "county": "Bistrița-Năsăud",
+        "candidates": [
+          {
+            "name": "SYS DENTAL",
+            "county": "Bistrița-Năsăud"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-12075967109",
+        "name": "Clinica Implant Eladent",
+        "county": "București",
+        "candidates": [
+          {
+            "name": "CLINICA IMPLANT ELADENT SRL",
+            "county": "București"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-11222883627",
+        "name": "Mident Style",
+        "county": "București",
+        "candidates": [
+          {
+            "name": "MIDENT STYLE SRL",
+            "county": "București"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13238352213",
+        "name": "Vivenda Smile",
+        "county": "București",
+        "candidates": [
+          {
+            "name": "VIVENDA SMILE S.R.L.",
+            "county": "București"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-10594516015",
+        "name": "EXQ Clinic",
+        "county": "Cluj",
+        "candidates": [
+          {
+            "name": "EXQ CLINIC",
+            "county": "Cluj"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-2811073192",
+        "name": "Confidens Art",
+        "county": "Cluj",
+        "candidates": [
+          {
+            "name": "SC CONFIDENS ART S.R.L.",
+            "county": "Cluj"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-660285682",
+        "name": "Nicoleta Dental",
+        "county": "Hunedoara",
+        "candidates": [
+          {
+            "name": "NICOLETA DENTAL SRL",
+            "county": "Hunedoara"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-920666570",
+        "name": "Estetic Dental",
+        "county": "Iași",
+        "candidates": [
+          {
+            "name": "SC ESTETIC DENTAL SRL",
+            "county": "Iași"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-10139549644",
+        "name": "Sara Christa Dent",
+        "county": "Mureș",
+        "candidates": [
+          {
+            "name": "SC SARA CHRISTA DENT S.R.L.",
+            "county": "Mureș"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-9481667437",
+        "name": "Denta Aur",
+        "county": "Mureș",
+        "candidates": [
+          {
+            "name": "S.C. DENTA AUR S.R.L.",
+            "county": "Mureș"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-5594594847",
+        "name": "Viva Med Clinique",
+        "county": "Satu Mare",
+        "candidates": [
+          {
+            "name": "VIVA MED CLINIQUE SRL",
+            "county": "Satu Mare"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13652902801",
+        "name": "Clinica PARA-LUXADENT",
+        "county": "Timiș",
+        "candidates": [
+          {
+            "name": "S.C. PARA-LUXADENT S.R.L.",
+            "county": "Timiș"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13203804514",
+        "name": "Dr. Claudia Isac",
+        "county": "Timiș",
+        "candidates": [
+          {
+            "name": "CABINET STOMATOLOGIC DR. CLAUDIA ISAC",
+            "county": "Timiș"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13227504529",
+        "name": "Ortho Select",
+        "county": "Timiș",
+        "candidates": [
+          {
+            "name": "SC ORTHO SELECT SRL",
+            "county": "Timiș"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13536677901",
+        "name": "Ademina Dent",
+        "county": "Vâlcea",
+        "candidates": [
+          {
+            "name": "SC ADEMINA DENT S.R.L.",
+            "county": "Vâlcea"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13147561765",
+        "name": "Cabinet Stomatologie Dr. Tomescu Dinu",
+        "county": "Vâlcea",
+        "candidates": [
+          {
+            "name": "TOMESCU DINU",
+            "county": "Vâlcea"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-13247689591",
+        "name": "Fao Clinic",
+        "county": "Vâlcea",
+        "candidates": [
+          {
+            "name": "S.C. SC FAO CLINIC SRL S.R.L.",
+            "county": "Vâlcea"
+          }
+        ]
+      },
+      {
+        "id": "osm-node-10923529279",
+        "name": "Zip Dent",
+        "county": "Vâlcea",
+        "candidates": [
+          {
+            "name": "SC ZIP DENT S.R.L.",
+            "county": "Vâlcea"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Scope notes distinguish non-treatment consultation and uncertain branch. All nonmatched CAS rows remain historical only."
+  ]
+}

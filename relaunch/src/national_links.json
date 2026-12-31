@@ -182,5 +182,65 @@
   "osm-node-12318869854": {
     "official_id": "lyrdent-orhideea-bucuresti",
     "evidence": "Identitate, domeniu, adresă Orhideelor 19 și telefon identice."
+  },
+  "osm-node-13825273281": {
+    "official_id": "dentone-campulung",
+    "evidence": "Nume, adresă exactă și număr de telefon coincid cu pagina clinicii."
+  },
+  "osm-node-11793072270": {
+    "official_id": "dentarbre-dental-clinic-bucuresti",
+    "evidence": "Nume, adresă exactă și număr de telefon coincid."
+  },
+  "osm-node-13008507488": {
+    "official_id": "dinfinity-dealu-bradului-bucuresti",
+    "evidence": "Nume, strada și număr de telefon identice; operatorul are altă filială pe altă stradă."
+  },
+  "osm-node-12042408794": {
+    "official_id": "dentvision-moinesti-bucuresti",
+    "evidence": "Medicul este în echipa oficială, același telefon individual și adresă Moinești 8 la L2."
+  },
+  "osm-node-2288470853": {
+    "official_id": "qmed-resita-bucuresti",
+    "evidence": "Nume, adresă exactă și număr comun de programări identice."
+  },
+  "osm-node-9734227962": {
+    "official_id": "borhanci-dental-cluj-napoca",
+    "evidence": "Nume, adresă exactă și telefon identice."
+  },
+  "osm-node-9481667438": {
+    "official_id": "cmi-dr-anca-florea-targu-mures",
+    "evidence": "Nume medic, adresa exactă și telefon identice."
+  },
+  "osm-node-7010823155": {
+    "official_id": "szava-dent-targu-mures",
+    "evidence": "Denumire din titlul paginii proprii și adresă Bolyai 16 coincid; telefonul oficial diferă."
+  },
+  "osm-node-10923529279": {
+    "official_id": "zip-dent-ramnicu-valcea",
+    "evidence": "Nume, stradă și telefon identice; locația Frâncești este într-o altă localitate."
+  },
+  "osm-node-10563314138": {
+    "official_id": "dental-clinic-vajda-targu-mures",
+    "evidence": "Nume, adresă exactă și telefon identice."
+  },
+  "osm-node-8500256218": {
+    "official_id": "soladent-bucuresti",
+    "evidence": "Nume, adresă exactă 150A și orar coincid cu sursa clinicii."
+  },
+  "osm-node-9481223139": {
+    "official_id": "dentexpert-targu-mures",
+    "evidence": "Nume, adresă exactă și număr OSM confirmat în politica de confidențialitate oficială."
+  },
+  "osm-node-4397493694": {
+    "official_id": "dentapple-timisoara",
+    "evidence": "Nume, stradă și telefon identice pe noul site.ro; vechiul domeniu .com este neasociat."
+  },
+  "osm-node-10272229855": {
+    "official_id": "stoma-ortho-plus-targu-mures",
+    "evidence": "Nume și adresa exactă Secerei 35, publicată în harta integrată pe pagina oficială; telefonul afișat este cel actual publicat."
+  },
+  "osm-node-10209533723": {
+    "official_id": "wh-dent-craiova",
+    "evidence": "Nume și localitate unice; coordonatele publicate de operator sunt la circa 64 m de punctul OSM, fără adresă contradictorie. Numărul public actual diferă."
   }
 }

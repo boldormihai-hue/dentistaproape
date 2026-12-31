@@ -52,6 +52,16 @@ def main():
   data.append(row);by[row['id']]=row
  for r in data:r['county']=r.get('county') or COUNTY_BY_CITY[slug(r['city'])]
  write(ROOT/'curated.json',data)
+ # Maintain reverse links only when the exact historical name and county match a documented entity.
+ cnas=read(ROOT/'cnas_snapshot.json')
+ for d in data:
+  cs=d.get('cas_snapshot')
+  if not cs:continue
+  matches=[r for r in cnas['records'] if r['name']==cs['provider'] and r['county']==cs['county']]
+  assert len(matches)==1 and matches[0].get('profile_id') in (None,d['id'])
+  assert cs['date']=='2026-03-31' and cs['entity_source'].startswith('https://')
+  matches[0]['profile_id']=d['id']
+ write(ROOT/'cnas_snapshot.json',cnas)
  # Normalize city spellings only where the source county confirms the mapping.
  raw=read(a.raw);legacy={d['id']:d['path'] for d in read(ROOT/'legacy.json')}
  mapped_before=read(ROOT/'osm_map.json')['records'];links=read(ROOT/'national_links.json')
@@ -78,6 +88,8 @@ def main():
  for r in out['records']:
   if r['id'] in oldmap and oldmap[r['id']].get('official_path') and not r.get('official_path') and not r.get('source_conflict'):
    r['official_path']=oldmap[r['id']]['official_path'];r.pop('possible_overlap',None)
+  if r['id'] in oldmap and oldmap[r['id']].get('source_annotation') and not r.get('official_path'):
+   r['source_annotation']=oldmap[r['id']]['source_annotation']
  out['stats']['official_location_matches']=sum(bool(r.get('official_path')) for r in out['records'])
  out['stats']['possible_official_location_matches']=sum(bool(r.get('possible_overlap')) for r in out['records'])
  write(ROOT/'osm_map.json',out)

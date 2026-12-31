@@ -19,7 +19,9 @@ fields=('name','city','county','address','phone','website','hours','services','e
 entries=[]
 for d in rows:
  states={k:('documented' if d.get(k) else 'not_confirmed') for k in fields}
- entries.append({'id':d['id'],'type':'official','source':d['source'],'review_status':d['review_status'],'fields':states})
+ entry={'id':d['id'],'type':'official','source':d['source'],'review_status':d['review_status'],'fields':states}
+ if d.get('cas_snapshot'):entry['historical_entity_association']=d['cas_snapshot'];entry['current_contract']='not_confirmed'
+ entries.append(entry)
 for d in m['records']:
  states={k:('mapped_unconfirmed' if d.get(k) else 'not_available_in_source') for k in fields}
  states['geo']='mapped_unconfirmed'
@@ -32,10 +34,11 @@ for d in m['records']:
    if s.get(k):states[k]='first_party_documented'
   states['website']='first_party_documented'
   entry['supplement_source']=s['source'];entry['review_status']='radiology_official_details'
+ if d.get('source_annotation'):entry['source_annotation']=d['source_annotation']
  entries.append(entry)
 for r in cnas['records']:
  rid='cas-'+hashlib.sha256((r['county']+'\0'+r['name'].casefold()).encode()).hexdigest()[:16]
- entries.append({'id':rid,'type':'cas','source':cnas['source'],'fields':{k:('historical_documented' if k in ('name','county') else 'not_in_registry') for k in fields},'current_contract':'not_confirmed'})
+ entries.append({'id':rid,'type':'cas','source':cnas['source'],'fields':{k:('historical_documented' if k in ('name','county') else 'not_in_registry') for k in fields},'current_contract':'not_confirmed',**({'profile_id':r['profile_id']} if r.get('profile_id') else {})})
 counts=dict(collections.Counter(e['type'] for e in entries))
 summary=read(REVIEW/'summary.json')
 assert counts==summary['source_rows'],(counts, summary['source_rows'])
@@ -46,10 +49,25 @@ assert summary['documented_profile_fields']=={k:sum(bool(d.get(k)) for d in rows
 assert summary['map_address_conflicts']==sum(bool(d.get('source_conflict')) for d in m['records'])
 assert summary['map_possible_overlap']==sum(bool(d.get('possible_overlap')) for d in m['records'])
 assert summary['map_radiology_first_party_details']==len(supp)
+assert summary['map_source_annotations']==sum(bool(d.get('source_annotation')) for d in m['records'])
+assert summary['historical_entity_links']==sum(bool(d.get('cas_snapshot')) for d in rows)==sum(bool(d.get('profile_id')) for d in cnas['records'])
+profile_ids={d['id']:d for d in rows}
+for rr in cnas['records']:
+ if rr.get('profile_id'):
+  assoc=profile_ids[rr['profile_id']]['cas_snapshot']
+  assert (rr['name'],rr['county'])==(assoc['provider'],assoc['county'])
+  assert assoc['date']=='2026-03-31' and assoc['entity_source'].startswith('https://')
+for d in m['records']:
+ if d.get('source_annotation'):
+  assert not d.get('official_path') and d['source_annotation']['source'].startswith('https://') and d['source_annotation']['note']
+review=read(REVIEW/'recovery-round5-2026-12-31.json')['source_review']
+assert len(review)==summary['additional_source_searches']==len({r['id'] for r in review})
+assert {r['id'] for r in review}<= {d['id'] for d in m['records']}
+print('PASS: historic entity associations, scope annotations and',len(review),'additional source searches with editorial dispositions')
 queue={'date':date,'records':[]}
 for e in entries:
  item={'id':e['id'],'type':e['type'],'missing':[k for k,v in e['fields'].items() if v in ('not_confirmed','not_available_in_source','not_in_registry')]}
- for k in ('review_status','supplement_source'):
+ for k in ('review_status','supplement_source','historical_entity_association','current_contract','profile_id','source_annotation'):
   if e.get(k):item[k]=e[k]
  if e.get('possible_overlap'):item['possible_overlap']=True
  queue['records'].append(item)

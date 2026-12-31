@@ -425,6 +425,22 @@
       "service_sources": {
         "Stomatologie copii": "https://dentestet.ro/contact"
       }
+    },
+    "estetical-dentis-dr-vesa-oradea": {
+      "cas_snapshot": {
+        "provider": "ESTETICAL DENTIS DR,VESA",
+        "county": "Bihor",
+        "date": "2026-03-31",
+        "entity_source": "https://esteticaldentis.ro/politica-de-confidentialitate/"
+      }
+    },
+    "para-luxadent-timisoara": {
+      "cas_snapshot": {
+        "provider": "S.C. PARA-LUXADENT S.R.L.",
+        "county": "Timiș",
+        "date": "2026-03-31",
+        "entity_source": "https://paraluxadent.ro/termeni-si-conditii/"
+      }
     }
   },
   "new": [
@@ -1755,6 +1771,675 @@
       "email": "office@leahudental.ro",
       "booking_source": "https://leahudental.ro/contact/",
       "services": []
+    },
+    {
+      "id": "dentone-campulung",
+      "name": "DentOne Clinic",
+      "city": "Câmpulung",
+      "county": "Argeș",
+      "address": "Str. Maior Giurăscu 3",
+      "phone": "0799009390",
+      "source": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+      "email": "receptie@dentoneclinic.ro",
+      "hours": "Luni–joi 09:00–19:00; vineri–duminică închis",
+      "services": [
+        "Radiologie dentară",
+        "Tratament carii",
+        "Endodonție",
+        "Protetică",
+        "Chirurgie dentară",
+        "Implantologie",
+        "Parodontologie",
+        "Stomatologie copii",
+        "Ortodonție",
+        "Profilaxie"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Tratament carii": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Endodonție": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Protetică": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Chirurgie dentară": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Implantologie": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Parodontologie": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Stomatologie copii": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Ortodonție": "https://dentoneclinic.ro/contact/index.php?pag=contact",
+        "Profilaxie": "https://dentoneclinic.ro/contact/index.php?pag=contact"
+      }
+    },
+    {
+      "id": "clever-dental-bucuresti",
+      "name": "Clever Dental",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Jiului 15, sector 1",
+      "phone": "0750847798",
+      "source": "https://www.cleverdental.ro/",
+      "email": "cleverdentalclinic@gmail.com",
+      "hours": "Luni–vineri 09:00–21:00",
+      "services": []
+    },
+    {
+      "id": "dentarbre-dental-clinic-bucuresti",
+      "name": "DentArbre Dental Clinic",
+      "city": "București",
+      "county": "București",
+      "address": "Șos. Colentina 16, bl. A1, sector 2",
+      "phone": "0787877799",
+      "source": "https://www.dentarbre.com/ro/contacte",
+      "email": "contact@dentarbre.com",
+      "hours": "Luni, marți, joi 12:30–20:30; miercuri și vineri 09:30–17:30",
+      "price_source": "https://www.dentarbre.com/ro/preturi-servicii-stomatologice",
+      "services": [
+        "Implantologie",
+        "Profilaxie",
+        "Chirurgie dentară",
+        "Ortodonție",
+        "Estetică dentară",
+        "Protetică",
+        "Tratament carii",
+        "Endodonție",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Implantologie": "https://www.dentarbre.com/ro/servicii",
+        "Profilaxie": "https://www.dentarbre.com/ro/servicii",
+        "Chirurgie dentară": "https://www.dentarbre.com/ro/servicii",
+        "Ortodonție": "https://www.dentarbre.com/ro/servicii",
+        "Estetică dentară": "https://www.dentarbre.com/ro/servicii",
+        "Protetică": "https://www.dentarbre.com/ro/servicii",
+        "Tratament carii": "https://www.dentarbre.com/ro/servicii",
+        "Endodonție": "https://www.dentarbre.com/ro/servicii",
+        "Stomatologie copii": "https://www.dentarbre.com/ro/servicii"
+      }
+    },
+    {
+      "id": "dinfinity-dealu-bradului-bucuresti",
+      "name": "Dinfinity – Dealul Bradului",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Dealul Bradului 97, bl. S7, parter, sector 4",
+      "phone": "0755157313",
+      "source": "https://dinfinity.ro/contact/",
+      "phone_note": "Număr public de contact al clinicii, confirmă locația",
+      "email": "contact@dinfinity.ro",
+      "hours": "Program publicat pe pagina comună: L–V 08:00–21:00; S 08:00–14:00, confirmați pentru locație",
+      "booking_source": "https://dinfinity.ro/contact/",
+      "services": []
+    },
+    {
+      "id": "dinfinity-jilavei-bucuresti",
+      "name": "Dinfinity – Jilavei",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Jilavei 72, parter, sector 4",
+      "phone": "0755157313",
+      "source": "https://dinfinity.ro/contact/",
+      "phone_note": "Număr public de contact al clinicii, confirmă locația",
+      "email": "contact@dinfinity.ro",
+      "hours": "Program publicat pe pagina comună: L–V 08:00–21:00; S 08:00–14:00, confirmați pentru locație",
+      "booking_source": "https://dinfinity.ro/contact/",
+      "services": []
+    },
+    {
+      "id": "dentvision-drumul-taberei-bucuresti",
+      "name": "DentVision L1",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Taberei 71, bl. TD42, sector 6",
+      "phone": "0723156293",
+      "source": "https://www.dentvision.ro/",
+      "email": "radutiu_bogdan@yahoo.com",
+      "hours": "Luni–vineri 10:00–20:00",
+      "services": []
+    },
+    {
+      "id": "dentvision-moinesti-bucuresti",
+      "name": "DentVision L2",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Moinești 8, bl. 202",
+      "phone": "0724507886",
+      "source": "https://www.dentvision.ro/",
+      "email": "radutiu_bogdan@yahoo.com",
+      "hours": "Luni–vineri 13:00–21:00",
+      "services": []
+    },
+    {
+      "id": "qmed-brancoveanu-bucuresti",
+      "name": "Qmed – Brâncoveanu",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Iarba Câmpului 2, sector 4",
+      "phone": "0766349559",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "office@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": []
+    },
+    {
+      "id": "qmed-resita-bucuresti",
+      "name": "Qmed – Reșița",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Reșița 37, bl. A5, sc. J, ap. 136, sector 4",
+      "phone": "0214507283",
+      "source": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+      "email": "resita@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": [
+        "Stomatologie generală",
+        "Protetică",
+        "Ortodonție",
+        "Urgențe stomatologice"
+      ],
+      "service_sources": {
+        "Stomatologie generală": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "Protetică": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "Ortodonție": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/",
+        "Urgențe stomatologice": "https://www.qmed.ro/clinica-stomatologica/cabinet-stomatologic-strada-resita-sector-4-bucuresti/"
+      }
+    },
+    {
+      "id": "qmed-radiologie-bucuresti",
+      "name": "Qmed – Petrolului",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Petrolului 2A, sector 4",
+      "phone": "0216830828",
+      "source": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+      "email": "radiologie@qmed.ro",
+      "hours": "Luni–vineri 08:00–20:30",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": [
+        "Radiologie dentară",
+        "Ortodonție",
+        "Parodontologie",
+        "Stomatologie generală",
+        "Implantologie",
+        "Endodonție",
+        "Chirurgie dentară"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Ortodonție": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Parodontologie": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Stomatologie generală": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Implantologie": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Endodonție": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/",
+        "Chirurgie dentară": "https://www.qmed.ro/clinica-stomatologica/radiografie-dentara-bucuresti-sector-4/"
+      }
+    },
+    {
+      "id": "qmed-oltenitei-popesti-leordeni",
+      "name": "Qmed – Olteniței",
+      "city": "Popești-Leordeni",
+      "county": "Ilfov",
+      "address": "Str. Olteniței 66, et. 1 și 2",
+      "phone": "0786108873",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "popesti@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": []
+    },
+    {
+      "id": "qmed-fermei-popesti-leordeni",
+      "name": "Qmed – Drumul Fermei",
+      "city": "Popești-Leordeni",
+      "county": "Ilfov",
+      "address": "Drumul Fermei 80",
+      "phone": "0744425730",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "popesti.nou@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": []
+    },
+    {
+      "id": "qmed-tineretului-bucuresti",
+      "name": "Qmed – Tineretului",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Constantin Rădulescu-Motru 13, sector 4",
+      "phone": "0752291532",
+      "source": "https://www.qmed.ro/clinica-stomatologica/",
+      "email": "office@qmed.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://www.qmed.ro/programare/",
+      "services": []
+    },
+    {
+      "id": "borhanci-dental-cluj-napoca",
+      "name": "Borhanci Dental",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Bocskai István 4, spațiul comercial 2",
+      "phone": "0771286062",
+      "source": "https://borhancidental.ro/",
+      "services": []
+    },
+    {
+      "id": "cmi-dr-anca-florea-targu-mures",
+      "name": "CMI Dr. Anca Florea",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Bd. 1 Decembrie 1918 nr. 223, ap. 1",
+      "phone": "0745017058",
+      "source": "https://www.stomatologiemures.ro/contact.html",
+      "email": "ancaflorea2000@yahoo.com",
+      "services": [
+        "Ortodonție",
+        "Profilaxie",
+        "Tratament carii",
+        "Parodontologie",
+        "Chirurgie dentară",
+        "Protetică",
+        "Estetică dentară",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.stomatologiemures.ro/",
+        "Profilaxie": "https://www.stomatologiemures.ro/",
+        "Tratament carii": "https://www.stomatologiemures.ro/",
+        "Parodontologie": "https://www.stomatologiemures.ro/",
+        "Chirurgie dentară": "https://www.stomatologiemures.ro/",
+        "Protetică": "https://www.stomatologiemures.ro/",
+        "Estetică dentară": "https://www.stomatologiemures.ro/",
+        "Stomatologie copii": "https://www.stomatologiemures.ro/"
+      }
+    },
+    {
+      "id": "szava-dent-targu-mures",
+      "name": "Száva Dent",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Str. Bolyai 16, ap. 6",
+      "phone": "0728024983",
+      "source": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+      "email": "office@chirodermatologie.ro",
+      "services": [
+        "Estetică dentară",
+        "Ortodonție",
+        "Stomatologie copii",
+        "Parodontologie",
+        "Endodonție",
+        "Protetică",
+        "Tratament carii",
+        "Profilaxie"
+      ],
+      "service_sources": {
+        "Estetică dentară": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Ortodonție": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Stomatologie copii": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Parodontologie": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Endodonție": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Protetică": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Tratament carii": "https://chirodermatologie.ro/stomatologie-targu-mures/",
+        "Profilaxie": "https://chirodermatologie.ro/stomatologie-targu-mures/"
+      }
+    },
+    {
+      "id": "zip-dent-ramnicu-valcea",
+      "name": "ZIP DENT",
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "address": "Str. Eugen Ciorăscu 100, parter",
+      "phone": "0759831762",
+      "source": "https://zipdent.ro/contact-zip-dent/",
+      "email": "office@zipdent.ro",
+      "contact_source": "https://zipdent.ro/servicii/",
+      "hours": "Luni–vineri 09:00–19:00",
+      "hours_source": "https://zipdent.ro/servicii/",
+      "services_directory": "https://zipdent.ro/servicii/",
+      "services": [
+        "Radiologie dentară"
+      ],
+      "service_sources": {
+        "Radiologie dentară": "https://zipdent.ro/servicii/"
+      }
+    },
+    {
+      "id": "zip-dent-francesti",
+      "name": "ZIP DENT",
+      "city": "Frâncești",
+      "county": "Vâlcea",
+      "address": "Dispensarul Uman, etaj 1, comuna Frâncești",
+      "phone": "0759831762",
+      "source": "https://zipdent.ro/contact-zip-dent/",
+      "phone_note": "Număr public de contact al clinicii ZIP DENT din Râmnicu Vâlcea; solicitați confirmarea programării la Frâncești",
+      "email": "office@zipdent.ro",
+      "contact_source": "https://zipdent.ro/servicii/",
+      "services": []
+    },
+    {
+      "id": "dental-clinic-vajda-targu-mures",
+      "name": "Dental Clinic Vajda",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Str. Armoniei 45",
+      "phone": "0265249077",
+      "source": "https://www.vajdadent.ro/contact",
+      "email": "vajdaorsolya2000@yahoo.com",
+      "services": [
+        "Endodonție",
+        "Protetică",
+        "Tratament carii",
+        "Igienizare dentară",
+        "Albire dentară",
+        "Stomatologie copii",
+        "Ortodonție",
+        "Estetică dentară"
+      ],
+      "service_sources": {
+        "Endodonție": "https://www.vajdadent.ro/despre-noi",
+        "Protetică": "https://www.vajdadent.ro/despre-noi",
+        "Tratament carii": "https://www.vajdadent.ro/despre-noi",
+        "Igienizare dentară": "https://www.vajdadent.ro/despre-noi",
+        "Albire dentară": "https://www.vajdadent.ro/despre-noi",
+        "Stomatologie copii": "https://www.vajdadent.ro/despre-noi",
+        "Ortodonție": "https://www.vajdadent.ro/despre-noi",
+        "Estetică dentară": "https://www.vajdadent.ro/despre-noi"
+      }
+    },
+    {
+      "id": "soladent-bucuresti",
+      "name": "Soladent",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Ion Mihalache 150A, ap. 1, sector 1",
+      "phone": "0722289110",
+      "source": "https://www.soladent.ro/contact/",
+      "email": "contact@soladent.ro",
+      "hours": "Luni–vineri 09:00–19:00",
+      "price_source": "https://www.soladent.ro/tarife/",
+      "services": [
+        "Ortodonție",
+        "Estetică dentară",
+        "Protetică",
+        "Implantologie",
+        "Parodontologie",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.soladent.ro/",
+        "Estetică dentară": "https://www.soladent.ro/",
+        "Protetică": "https://www.soladent.ro/",
+        "Implantologie": "https://www.soladent.ro/",
+        "Parodontologie": "https://www.soladent.ro/",
+        "Stomatologie copii": "https://www.soladent.ro/"
+      }
+    },
+    {
+      "id": "intermedica-high-care-bucuresti",
+      "name": "Intermedica High Care",
+      "city": "București",
+      "county": "București",
+      "address": "Calea Vitan 28, et. 5, sector 3",
+      "phone": "0730005687",
+      "source": "https://highcare.ro/contact/",
+      "email": "clinica@highcare.ro",
+      "hours": "Luni, miercuri, vineri 09:00–17:00; marți și joi 11:00–19:00",
+      "booking_source": "https://highcare.ro/programare/",
+      "services": []
+    },
+    {
+      "id": "dr-emil-ardelean-cluj-napoca",
+      "name": "Dr. Emil Ardelean",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Calea Dorobanților 102",
+      "phone": "0745268761",
+      "source": "https://emilardelean.ro/contact/",
+      "email": "ardelean.emil@gmail.com",
+      "hours": "Luni, miercuri și vineri 09:30–14:00; marți și joi 13:30–19:00",
+      "services": [
+        "Tratament carii",
+        "Endodonție",
+        "Parodontologie",
+        "Chirurgie dentară",
+        "Implantologie",
+        "Albire dentară"
+      ],
+      "service_sources": {
+        "Tratament carii": "https://emilardelean.ro/",
+        "Endodonție": "https://emilardelean.ro/",
+        "Parodontologie": "https://emilardelean.ro/",
+        "Chirurgie dentară": "https://emilardelean.ro/",
+        "Implantologie": "https://emilardelean.ro/",
+        "Albire dentară": "https://emilardelean.ro/"
+      }
+    },
+    {
+      "id": "arial-dent-cluj-napoca",
+      "name": "Arial Dent",
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "address": "Str. Vasile Lupu 14",
+      "phone": "0264550048",
+      "source": "https://arialdent.com/",
+      "services": [
+        "Stomatologie generală",
+        "Chirurgie dentară",
+        "Ortodonție"
+      ],
+      "service_sources": {
+        "Stomatologie generală": "https://arialdent.com/",
+        "Chirurgie dentară": "https://arialdent.com/",
+        "Ortodonție": "https://arialdent.com/"
+      }
+    },
+    {
+      "id": "wh-dent-craiova",
+      "name": "W&H Dent",
+      "city": "Craiova",
+      "county": "Dolj",
+      "address": "Bd. Decebal 9, parter",
+      "phone": "0799033569",
+      "source": "https://whdentstoma.com/cabinete/",
+      "hours": "Luni–vineri 09:00–19:00; sâmbătă 10:00–14:00",
+      "geo": {
+        "lat": 44.31485511941563,
+        "lon": 23.832754540571578,
+        "source": "https://whdentstoma.com/cabinete/"
+      },
+      "services": []
+    },
+    {
+      "id": "wh-dent-branesti-gorj",
+      "name": "W&H Dent",
+      "city": "Brănești",
+      "county": "Gorj",
+      "address": "Str. Eroilor 2A (DN 66)",
+      "phone": "0758284518",
+      "source": "https://whdentstoma.com/cabinet-branesti/",
+      "hours": "Luni–vineri 09:00–19:00",
+      "cas_snapshot": {
+        "provider": "W&H DENT S.R.L.",
+        "county": "Gorj",
+        "date": "2026-03-31",
+        "entity_source": "https://whdentstoma.com/noutati/"
+      },
+      "services": []
+    },
+    {
+      "id": "dentapple-timisoara",
+      "name": "DentApple Clinic",
+      "city": "Timișoara",
+      "county": "Timiș",
+      "address": "Calea Bogdăneștilor 22",
+      "phone": "0720061509",
+      "source": "https://www.dentapple.ro/",
+      "email": "clinica@dentapple.ro",
+      "services": [
+        "Ortodonție"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.dentapple.ro/"
+      }
+    },
+    {
+      "id": "advanced-dentistry-bucuresti",
+      "name": "Advanced Dentistry",
+      "city": "București",
+      "county": "București",
+      "address": "Bd. Libertății 12",
+      "phone": "0314338311",
+      "source": "https://smile.ro/contact/",
+      "hours": "Luni–joi 11:00–22:00; vineri 11:00–19:00",
+      "booking_source": "https://smile.ro/contact/",
+      "services": []
+    },
+    {
+      "id": "clinica-dentara-victoria-ramnicu-valcea",
+      "name": "Clinica Dentară Victoria",
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "address": "Str. Știrbei Vodă 7",
+      "phone": "0350419555",
+      "source": "https://clinicavictoria.ro/ramnicu-valcea/contact/",
+      "email": "rmvalcea@clinicavictoria.ro",
+      "hours": "Luni 12:00–20:00; marți–joi 08:00–20:00; vineri 08:00–16:00",
+      "services": []
+    },
+    {
+      "id": "dentexpert-targu-mures",
+      "name": "DentExpert",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Bd. 1848 nr. 20E, ap. 1–2",
+      "phone": "0728304084",
+      "source": "https://dentexpert.ro/contact/",
+      "email": "dentexpert@dentexpert.ro",
+      "hours": "Luni–vineri 08:30–20:00",
+      "booking_source": "https://dentexpert.ro/contact/",
+      "cas_snapshot": {
+        "provider": "DENTEXPERT",
+        "county": "Mureș",
+        "date": "2026-03-31",
+        "entity_source": "https://dentexpert.ro/gdpr/"
+      },
+      "services": [
+        "Profilaxie",
+        "Estetică dentară",
+        "Stomatologie copii",
+        "Tratament carii",
+        "Ortodonție",
+        "Implantologie",
+        "Albire dentară"
+      ],
+      "service_sources": {
+        "Profilaxie": "https://dentexpert.ro/servicii/",
+        "Estetică dentară": "https://dentexpert.ro/servicii/",
+        "Stomatologie copii": "https://dentexpert.ro/servicii/",
+        "Tratament carii": "https://dentexpert.ro/servicii/",
+        "Ortodonție": "https://dentexpert.ro/servicii/",
+        "Implantologie": "https://dentexpert.ro/servicii/",
+        "Albire dentară": "https://dentexpert.ro/servicii/"
+      }
+    },
+    {
+      "id": "simetria-orthodontics-bucuresti",
+      "name": "Simetria Orthodontics",
+      "city": "București",
+      "county": "București",
+      "address": "Str. Giacomo Puccini 8A, et. 3",
+      "phone": "0759572215",
+      "source": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala",
+      "email": "office@simetria-medical.ro",
+      "services": [
+        "Ortodonție",
+        "Stomatologie generală",
+        "Stomatologie copii"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala",
+        "Stomatologie generală": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala",
+        "Stomatologie copii": "https://www.simetria-medical.ro/bucuresti/servicii/stomatologie-generala"
+      }
+    },
+    {
+      "id": "simetria-ploiesti",
+      "name": "Simetria Family Medical Clinic",
+      "city": "Ploiești",
+      "county": "Prahova",
+      "address": "Str. Vlad Țepeș 37, et. 1",
+      "phone": "0726300444",
+      "source": "https://www.simetria-medical.ro/servicii/stomatologie-generala",
+      "email": "office@simetria-medical.ro",
+      "price_source": "https://www.simetria-medical.ro/medici/monica-stavar",
+      "services": [
+        "Stomatologie generală"
+      ],
+      "service_sources": {
+        "Stomatologie generală": "https://www.simetria-medical.ro/servicii/stomatologie-generala"
+      }
+    },
+    {
+      "id": "excel-dent-drumul-taberei-bucuresti",
+      "name": "ExcelDent",
+      "city": "București",
+      "county": "București",
+      "address": "Drumul Taberei 120, bl. OD1",
+      "phone": "0217453384",
+      "source": "https://exceldent.clinic/contact/",
+      "hours": "Luni–vineri 09:00–20:00; sâmbătă 09:00–14:00",
+      "price_source": "https://exceldent.clinic/lista-de-preturi/",
+      "services": [
+        "Stomatologie copii",
+        "Ortodonție",
+        "Estetică dentară",
+        "Parodontologie",
+        "Protetică",
+        "Endodonție",
+        "Profilaxie",
+        "Implantologie",
+        "Chirurgie dentară"
+      ],
+      "service_sources": {
+        "Stomatologie copii": "https://exceldent.clinic/",
+        "Ortodonție": "https://exceldent.clinic/",
+        "Estetică dentară": "https://exceldent.clinic/",
+        "Parodontologie": "https://exceldent.clinic/",
+        "Protetică": "https://exceldent.clinic/",
+        "Endodonție": "https://exceldent.clinic/",
+        "Profilaxie": "https://exceldent.clinic/",
+        "Implantologie": "https://exceldent.clinic/",
+        "Chirurgie dentară": "https://exceldent.clinic/"
+      }
+    },
+    {
+      "id": "stoma-ortho-plus-targu-mures",
+      "name": "Stoma Ortho Plus",
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "address": "Str. Secerei 35",
+      "phone": "0770558499",
+      "source": "https://stomaorthoplus.ro/contact/",
+      "email": "office@stomaorthoplus.ro",
+      "hours": "Luni–vineri 09:00–21:00",
+      "booking_source": "https://stomaorthoplus.ro/contact/",
+      "services": [
+        "Ortodonție",
+        "Protetică",
+        "Profilaxie",
+        "Tratament carii",
+        "Endodonție",
+        "Chirurgie dentară",
+        "Implantologie"
+      ],
+      "service_sources": {
+        "Ortodonție": "https://stomaorthoplus.ro/",
+        "Protetică": "https://stomaorthoplus.ro/",
+        "Profilaxie": "https://stomaorthoplus.ro/",
+        "Tratament carii": "https://stomaorthoplus.ro/",
+        "Endodonție": "https://stomaorthoplus.ro/",
+        "Chirurgie dentară": "https://stomaorthoplus.ro/",
+        "Implantologie": "https://stomaorthoplus.ro/"
+      },
+      "address_note": "Adresa provine din harta integrată pe pagina oficială."
     }
   ],
   "confirmed_links": {
@@ -1909,6 +2594,66 @@
     "osm-node-12318869854": {
       "official_id": "lyrdent-orhideea-bucuresti",
       "evidence": "Identitate, domeniu, adresă Orhideelor 19 și telefon identice."
+    },
+    "osm-node-13825273281": {
+      "official_id": "dentone-campulung",
+      "evidence": "Nume, adresă exactă și număr de telefon coincid cu pagina clinicii."
+    },
+    "osm-node-11793072270": {
+      "official_id": "dentarbre-dental-clinic-bucuresti",
+      "evidence": "Nume, adresă exactă și număr de telefon coincid."
+    },
+    "osm-node-13008507488": {
+      "official_id": "dinfinity-dealu-bradului-bucuresti",
+      "evidence": "Nume, strada și număr de telefon identice; operatorul are altă filială pe altă stradă."
+    },
+    "osm-node-12042408794": {
+      "official_id": "dentvision-moinesti-bucuresti",
+      "evidence": "Medicul este în echipa oficială, același telefon individual și adresă Moinești 8 la L2."
+    },
+    "osm-node-2288470853": {
+      "official_id": "qmed-resita-bucuresti",
+      "evidence": "Nume, adresă exactă și număr comun de programări identice."
+    },
+    "osm-node-9734227962": {
+      "official_id": "borhanci-dental-cluj-napoca",
+      "evidence": "Nume, adresă exactă și telefon identice."
+    },
+    "osm-node-9481667438": {
+      "official_id": "cmi-dr-anca-florea-targu-mures",
+      "evidence": "Nume medic, adresa exactă și telefon identice."
+    },
+    "osm-node-7010823155": {
+      "official_id": "szava-dent-targu-mures",
+      "evidence": "Denumire din titlul paginii proprii și adresă Bolyai 16 coincid; telefonul oficial diferă."
+    },
+    "osm-node-10923529279": {
+      "official_id": "zip-dent-ramnicu-valcea",
+      "evidence": "Nume, stradă și telefon identice; locația Frâncești este într-o altă localitate."
+    },
+    "osm-node-10563314138": {
+      "official_id": "dental-clinic-vajda-targu-mures",
+      "evidence": "Nume, adresă exactă și telefon identice."
+    },
+    "osm-node-8500256218": {
+      "official_id": "soladent-bucuresti",
+      "evidence": "Nume, adresă exactă 150A și orar coincid cu sursa clinicii."
+    },
+    "osm-node-9481223139": {
+      "official_id": "dentexpert-targu-mures",
+      "evidence": "Nume, adresă exactă și număr OSM confirmat în politica de confidențialitate oficială."
+    },
+    "osm-node-4397493694": {
+      "official_id": "dentapple-timisoara",
+      "evidence": "Nume, stradă și telefon identice pe noul site.ro; vechiul domeniu .com este neasociat."
+    },
+    "osm-node-10272229855": {
+      "official_id": "stoma-ortho-plus-targu-mures",
+      "evidence": "Nume și adresa exactă Secerei 35, publicată în harta integrată pe pagina oficială; telefonul afișat este cel actual publicat."
+    },
+    "osm-node-10209533723": {
+      "official_id": "wh-dent-craiova",
+      "evidence": "Nume și localitate unice; coordonatele publicate de operator sunt la circa 64 m de punctul OSM, fără adresă contradictorie. Numărul public actual diferă."
     }
   },
   "conflicts": {
@@ -1971,6 +2716,16 @@
       "profile_id": "dentastyle-galati",
       "source": "https://dentastyle.ro/",
       "note": "Pagina cabinetului indică Str. Alexandru Lăpușneanu 28A, nu 39; punctul OSM nu este confirmat."
+    },
+    "osm-node-10743323643": {
+      "profile_id": "clever-dental-bucuresti",
+      "source": "https://www.cleverdental.ro/",
+      "note": "Clinica indică Str. Jiului 15, nu 17; același număr de telefon. Punctul cartografic nu este confirmat."
+    },
+    "osm-node-8026543707": {
+      "profile_id": "soladent-bucuresti",
+      "source": "https://www.soladent.ro/contact/",
+      "note": "Pagina clinicii indică Bd. Ion Mihalache 150A, nu 150; punctul cartografic nu este confirmat."
     }
   }
 }

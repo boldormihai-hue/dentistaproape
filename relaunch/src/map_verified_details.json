@@ -129,5 +129,19 @@
     "identity_evidence": "Nume, domeniu, telefon și aceeași locație; numărul 53/53A diferă între două pagini ale operatorului.",
     "hours": "Luni–vineri 08:00–21:00; sâmbătă 08:00–14:00",
     "hours_source": "https://dentalview.ro/radiografie-dentara-bucurestii-noi/"
+  },
+  "osm-node-13403839753": {
+    "name": "DigiRay – Nicolae Titulescu",
+    "kind": "Radiologie dentară și imagistică",
+    "address": "Bd. Nicolae Titulescu 18, Cluj-Napoca (OSM indică 18A; confirmați accesul)",
+    "phone": "0773376705",
+    "source": "https://digiray.ro/cluj-napoca/",
+    "checked": "2026-12-31",
+    "services": "Radiologie dentară",
+    "hours": "Luni–vineri 08:00–19:30; sâmbătă 09:00–12:30",
+    "hours_source": "https://digiray.ro/cluj-napoca/",
+    "booking_note": "Pentru radiografii nu este nevoie de programare; fotografiile ortodontice și scanările intraorale necesită programare.",
+    "service_source": "https://digiray.ro/cluj-napoca/",
+    "identity_evidence": "Același număr unic al filialei, aceeași stradă; numărul stradal 18/18A diferă. Sursa operatorului indică 18."
   }
 }

@@ -39,3 +39,18 @@ if supp_path.is_file():
   assert d['checked']>='2026-12-31'
  assert 'map-verified-details.json' in (ROOT.parent/'site/profil.php').read_text()
  print('PASS: independent provider documentation for radiology remains outside the dentist profile dataset')
+
+# Historical legal-entity associations are intentionally not current CAS contracts.
+byid={r['id']:r for r in rows}
+for r in cnas:
+ if r.get('profile_id'):
+  cs=byid[r['profile_id']]['cas_snapshot']
+  assert (r['name'],r['county'])==(cs['provider'],cs['county'])
+  assert cs['date']=='2026-03-31' and cs['entity_source'].startswith('https://')
+for r in m['records']:
+ if 'source_annotation' in r:
+  a=r['source_annotation']
+  assert not r.get('official_path') and a['label'] and a['note'] and a['source'].startswith('https://')
+  assert a['checked']=='2026-12-31'
+assert 'source_annotation' in (ROOT.parent/'site/profil.php').read_text()
+print('PASS: exact historical entity references and map scope notices')
